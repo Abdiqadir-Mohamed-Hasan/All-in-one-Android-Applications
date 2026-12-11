@@ -1,462 +1,317 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/regionDetailMain"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/surface_background"
-    tools:context=".features.barodalkaga.RegionDetailActivity">
+    android:background="@color/somalia_background"
+    android:fitsSystemWindows="false">
 
-    <androidx.core.widget.NestedScrollView
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarRegion"
         android:layout_width="match_parent"
-        android:layout_height="match_parent"
-        android:fillViewport="true">
+        android:layout_height="320dp"
+        android:background="@android:color/transparent"
+        android:theme="@style/ThemeOverlay.Material3.Dark">
 
-        <LinearLayout
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:id="@+id/collapsingToolbarRegion"
             android:layout_width="match_parent"
-            android:layout_height="wrap_content"
-            android:orientation="vertical">
+            android:layout_height="match_parent"
+            app:collapsedTitleTextAppearance="@style/TextAppearance.Somalia.CollapsingCollapsed"
+            app:contentScrim="@color/somalia_surface"
+            app:expandedTitleGravity="bottom|start"
+            app:expandedTitleMarginBottom="44dp"
+            app:expandedTitleMarginEnd="24dp"
+            app:expandedTitleMarginStart="20dp"
+            app:expandedTitleTextAppearance="@style/TextAppearance.Somalia.CollapsingExpanded"
+            app:layout_scrollFlags="scroll|exitUntilCollapsed|snap">
 
-            <!-- Hero Image Header with Scrim and Floating Navigation -->
-            <RelativeLayout
-                android:layout_width="match_parent"
-                android:layout_height="270dp">
-
-                <!-- Capital City Hero Image -->
-                <ImageView
-                    android:id="@+id/ivRegionHero"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:contentDescription="Capital City Hero"
-                    android:scaleType="centerCrop"
-                    android:src="@drawable/bg_region_hero_default" />
-
-                <!-- Gradient Scrim overlay -->
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="140dp"
-                    android:layout_alignParentBottom="true"
-                    android:background="@drawable/scrim_gradient_bottom" />
-
-                <!-- Top Floating Action Bar -->
-                <RelativeLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_alignParentTop="true"
-                    android:paddingHorizontal="20dp"
-                    android:paddingTop="20dp">
-
-                    <ImageButton
-                        android:id="@+id/btnBack"
-                        android:layout_width="44dp"
-                        android:layout_height="44dp"
-                        android:layout_alignParentStart="true"
-                        android:background="@drawable/bg_status_pill_ready"
-                        android:contentDescription="@string/back"
-                        android:src="@drawable/ic_arrow_back"
-                        app:tint="@color/color_active_green" />
-
-                    <ImageButton
-                        android:id="@+id/btnShare"
-                        android:layout_width="44dp"
-                        android:layout_height="44dp"
-                        android:layout_alignParentEnd="true"
-                        android:background="@drawable/bg_status_pill_ready"
-                        android:contentDescription="Share"
-                        android:src="@drawable/ic_share"
-                        app:tint="@color/color_active_green" />
-                </RelativeLayout>
-
-                <!-- Floating Bottom Title & Badges on Hero -->
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_alignParentBottom="true"
-                    android:orientation="vertical"
-                    android:paddingHorizontal="20dp"
-                    android:paddingBottom="16dp">
-
-                    <LinearLayout
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:orientation="horizontal">
-
-                        <TextView
-                            android:id="@+id/tvDetailZoneBadge"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:background="@drawable/bg_status_pill_ready"
-                            android:paddingHorizontal="9dp"
-                            android:paddingVertical="3dp"
-                            android:text="Northern Zone"
-                            android:textColor="@color/color_active_green"
-                            android:textSize="11sp"
-                            android:textStyle="bold" />
-
-                        <TextView
-                            android:id="@+id/tvDetailHeroYear"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginStart="8dp"
-                            android:background="@drawable/bg_tag_pill"
-                            android:drawableStart="@drawable/ic_calendar"
-                            android:drawablePadding="4dp"
-                            android:drawableTint="#059669"
-                            android:gravity="center_vertical"
-                            android:paddingHorizontal="9dp"
-                            android:paddingVertical="3dp"
-                            android:text="Est. 1984"
-                            android:textColor="#059669"
-                            android:textSize="11sp"
-                            android:textStyle="bold" />
-                    </LinearLayout>
-
-                    <LinearLayout
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:gravity="center_vertical"
-                        android:orientation="horizontal">
-
-                        <TextView
-                            android:id="@+id/tvDetailRegionName"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="6dp"
-                            android:shadowColor="#CC000000"
-                            android:shadowDx="0"
-                            android:shadowDy="2"
-                            android:shadowRadius="4"
-                            android:text="Awdal"
-                            android:textColor="@color/white"
-                            android:textSize="28sp"
-                            android:textStyle="bold" />
-
-                        <ImageView
-                            android:id="@+id/ivDetailFlag"
-                            android:layout_width="32dp"
-                            android:layout_height="22dp"
-                            android:layout_marginStart="10dp"
-                            android:layout_marginTop="6dp"
-                            android:contentDescription="Region Flag"
-                            android:src="@drawable/ic_somalia_flag" />
-                    </LinearLayout>
-
-                    <TextView
-                        android:id="@+id/tvDetailCapitalBanner"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="2dp"
-                        android:drawableStart="@drawable/ic_location_pin"
-                        android:drawablePadding="4dp"
-                        android:drawableTint="#D1FAE5"
-                        android:gravity="center_vertical"
-                        android:shadowColor="#B3000000"
-                        android:shadowDx="0"
-                        android:shadowDy="1"
-                        android:shadowRadius="3"
-                        android:text="Capital: Borama"
-                        android:textColor="#D1FAE5"
-                        android:textSize="14.5sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
-
-            </RelativeLayout>
-
-            <!-- Content Body Container -->
+            <!-- Clean editorial fallback when no verified photo exists -->
             <LinearLayout
+                android:id="@+id/layoutRegionHeroFallback"
                 android:layout_width="match_parent"
-                android:layout_height="wrap_content"
+                android:layout_height="match_parent"
+                android:background="@color/somalia_primary"
+                android:gravity="center"
                 android:orientation="vertical"
-                android:paddingHorizontal="20dp"
-                android:paddingTop="20dp"
-                android:paddingBottom="28dp">
+                app:layout_collapseMode="parallax">
 
-                <!-- 2x2 Interactive Quick Stats Grid -->
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="16dp"
-                    android:orientation="horizontal">
-
-                    <!-- Stat 1: Capital -->
-                    <com.google.android.material.card.MaterialCardView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginEnd="6dp"
-                        android:layout_weight="1"
-                        app:cardBackgroundColor="@color/card_background"
-                        app:cardCornerRadius="18dp"
-                        app:cardElevation="2dp"
-                        app:strokeColor="@color/card_stroke"
-                        app:strokeWidth="1dp">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            android:padding="14dp">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:drawableStart="@drawable/ic_capitol_building"
-                                android:drawablePadding="6dp"
-                                android:drawableTint="@color/color_active_green"
-                                android:gravity="center_vertical"
-                                android:text="Capital City"
-                                android:textColor="@color/color_active_green"
-                                android:textSize="11.5sp"
-                                android:textStyle="bold" />
-
-                            <TextView
-                                android:id="@+id/tvDetailCapital"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_marginTop="4dp"
-                                android:ellipsize="end"
-                                android:maxLines="1"
-                                android:text="Borama"
-                                android:textColor="@color/text_primary"
-                                android:textSize="16sp"
-                                android:textStyle="bold" />
-                        </LinearLayout>
-                    </com.google.android.material.card.MaterialCardView>
-
-                    <!-- Stat 2: Established -->
-                    <com.google.android.material.card.MaterialCardView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="6dp"
-                        android:layout_weight="1"
-                        app:cardBackgroundColor="@color/card_background"
-                        app:cardCornerRadius="18dp"
-                        app:cardElevation="2dp"
-                        app:strokeColor="@color/card_stroke"
-                        app:strokeWidth="1dp">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            android:padding="14dp">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:drawableStart="@drawable/ic_calendar"
-                                android:drawablePadding="6dp"
-                                android:drawableTint="@color/color_active_green"
-                                android:gravity="center_vertical"
-                                android:text="Established"
-                                android:textColor="@color/color_active_green"
-                                android:textSize="11.5sp"
-                                android:textStyle="bold" />
-
-                            <TextView
-                                android:id="@+id/tvDetailEstablished"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_marginTop="4dp"
-                                android:text="1984"
-                                android:textColor="@color/text_primary"
-                                android:textSize="16sp"
-                                android:textStyle="bold" />
-                        </LinearLayout>
-                    </com.google.android.material.card.MaterialCardView>
-
-                </LinearLayout>
-
-                <!-- Famous For Card -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="16dp"
-                    app:cardBackgroundColor="@color/card_background"
-                    app:cardCornerRadius="20dp"
-                    app:cardElevation="2dp"
-                    app:strokeColor="@color/card_stroke"
-                    app:strokeWidth="1dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="18dp">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:gravity="center_vertical"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1"
-                                android:drawableStart="@drawable/ic_star"
-                                android:drawablePadding="6dp"
-                                android:drawableTint="@color/color_active_green"
-                                android:gravity="center_vertical"
-                                android:text="Famous Attributes"
-                                android:textColor="@color/color_active_green"
-                                android:textSize="14sp"
-                                android:textStyle="bold" />
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:background="@drawable/bg_tag_pill"
-                                android:paddingHorizontal="8dp"
-                                android:paddingVertical="3dp"
-                                android:text="Key Highlights"
-                                android:textColor="#059669"
-                                android:textSize="10.5sp"
-                                android:textStyle="bold" />
-                        </LinearLayout>
-
-                        <TextView
-                            android:id="@+id/tvDetailFamousFor"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="10dp"
-                            android:lineSpacingExtra="4dp"
-                            android:text="Amoud University, agriculture, and the historic ancient port of Zeila"
-                            android:textColor="@color/text_primary"
-                            android:textSize="14.5sp" />
-
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- History & Description Card -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="16dp"
-                    app:cardBackgroundColor="@color/card_background"
-                    app:cardCornerRadius="20dp"
-                    app:cardElevation="2dp"
-                    app:strokeColor="@color/card_stroke"
-                    app:strokeWidth="1dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="18dp">
-
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:drawableStart="@drawable/ic_book_open"
-                            android:drawablePadding="6dp"
-                            android:drawableTint="@color/color_active_green"
-                            android:gravity="center_vertical"
-                            android:text="History &amp; Geography"
-                            android:textColor="@color/color_active_green"
-                            android:textSize="14sp"
-                            android:textStyle="bold" />
-
-                        <TextView
-                            android:id="@+id/tvDetailDescription"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="10dp"
-                            android:lineSpacingExtra="5dp"
-                            android:text="Detailed description of the region goes here..."
-                            android:textColor="@color/text_primary"
-                            android:textSize="14sp" />
-
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Official Sub-Districts Card -->
-                <com.google.android.material.card.MaterialCardView
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_marginBottom="24dp"
-                    app:cardBackgroundColor="@color/card_background"
-                    app:cardCornerRadius="20dp"
-                    app:cardElevation="2dp"
-                    app:strokeColor="@color/card_stroke"
-                    app:strokeWidth="1dp">
-
-                    <LinearLayout
-                        android:layout_width="match_parent"
-                        android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="18dp">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:gravity="center_vertical"
-                            android:orientation="horizontal">
-
-                            <TextView
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1"
-                                android:drawableStart="@drawable/ic_location_pin"
-                                android:drawablePadding="6dp"
-                                android:drawableTint="@color/color_active_green"
-                                android:gravity="center_vertical"
-                                android:text="Sub-districts (Degmooyinka)"
-                                android:textColor="@color/color_active_green"
-                                android:textSize="14sp"
-                                android:textStyle="bold" />
-
-                            <TextView
-                                android:id="@+id/tvDetailDistrictCount"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:background="@drawable/bg_status_pill_ready"
-                                android:paddingHorizontal="8dp"
-                                android:paddingVertical="3dp"
-                                android:text="4 Districts"
-                                android:textColor="@color/color_active_green"
-                                android:textSize="10.5sp"
-                                android:textStyle="bold" />
-                        </LinearLayout>
-
-                        <TextView
-                            android:id="@+id/tvDetailSubDistricts"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:visibility="gone" />
-
-                        <!-- Container for dynamic full-width sub-district cards -->
-                        <LinearLayout
-                            android:id="@+id/layoutDistrictsContainer"
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="12dp"
-                            android:orientation="vertical" />
-
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Action Button: Share Region Information -->
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnShareBottom"
-                    android:layout_width="match_parent"
-                    android:layout_height="54dp"
-                    android:backgroundTint="#059669"
-                    android:elevation="3dp"
-                    android:stateListAnimator="@animator/card_click_animator"
-                    android:text="Share Region Facts"
-                    android:textAllCaps="false"
-                    android:textColor="@color/white"
-                    android:textSize="15sp"
-                    android:textStyle="bold"
-                    app:cornerRadius="16dp"
-                    app:icon="@drawable/ic_share"
-                    app:iconGravity="textStart"
-                    app:iconTint="@color/white" />
-
+                <ImageView
+                    android:id="@+id/ivRegionHeroFallbackFlag"
+                    android:layout_width="96dp"
+                    android:layout_height="64dp"
+                    android:contentDescription="Regional flag"
+                    android:scaleType="centerCrop" />
             </LinearLayout>
 
-        </LinearLayout>
+            <ImageView
+                android:id="@+id/ivRegionHero"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Region hero photo"
+                android:scaleType="centerCrop"
+                android:visibility="gone"
+                app:layout_collapseMode="parallax"
+                app:layout_collapseParallaxMultiplier="0.65" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="112dp"
+                android:background="@drawable/scrim_hero_top"
+                app:layout_collapseMode="parallax" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="190dp"
+                android:layout_gravity="bottom"
+                android:background="@drawable/scrim_hero_bottom"
+                app:layout_collapseMode="parallax" />
+
+            <TextView
+                android:id="@+id/tvDetailCapitalBanner"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|start"
+                android:layout_marginStart="20dp"
+                android:layout_marginBottom="16dp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Caasimadda: Muqdisho"
+                android:textColor="#E6FFFFFF"
+                android:textSize="13.5sp"
+                app:layout_collapseMode="parallax" />
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbarRegion"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:layout_collapseMode="pin"
+                app:navigationIcon="@drawable/ic_arrow_back"
+                app:navigationIconTint="@color/white">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnShareRegion"
+                    style="@style/Widget.Material3.Button.IconButton.Filled.Tonal"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_gravity="end"
+                    android:layout_marginEnd="12dp"
+                    android:contentDescription="Share region info"
+                    app:backgroundTint="#59000000"
+                    app:icon="@drawable/ic_share"
+                    app:iconTint="@color/white" />
+            </com.google.android.material.appbar.MaterialToolbar>
+
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollRegionDetail"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <androidx.constraintlayout.widget.ConstraintLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:padding="16dp">
+
+            <!-- Quick Facts Card -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardRegionFacts"
+                style="@style/Widget.Somalia.Card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                app:cardCornerRadius="20dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toTopOf="parent">
+
+                <androidx.constraintlayout.widget.ConstraintLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:padding="16dp">
+
+                    <ImageView
+                        android:id="@+id/ivRegionFlag"
+                        android:layout_width="44dp"
+                        android:layout_height="30dp"
+                        android:contentDescription="Regional flag"
+                        android:scaleType="centerCrop"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintStart_toStartOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/tvRegionCapitalFact"
+                        style="@style/TextAppearance.Somalia.TitleMedium"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:text="Muqdisho"
+                        android:textColor="@color/somalia_on_surface"
+                        app:layout_constraintEnd_toStartOf="@id/tvRegionDistrictBadge"
+                        app:layout_constraintStart_toEndOf="@id/ivRegionFlag"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                    <TextView
+                        android:id="@+id/tvRegionZoneFact"
+                        style="@style/TextAppearance.Somalia.BodyMedium"
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_marginStart="14dp"
+                        android:layout_marginTop="2dp"
+                        android:text="Koonfur Soomaaliya"
+                        android:textColor="@color/somalia_on_surface_variant"
+                        app:layout_constraintEnd_toStartOf="@id/tvRegionDistrictBadge"
+                        app:layout_constraintStart_toEndOf="@id/ivRegionFlag"
+                        app:layout_constraintTop_toBottomOf="@id/tvRegionCapitalFact" />
+
+                    <TextView
+                        android:id="@+id/tvRegionDistrictBadge"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:background="@drawable/bg_tag_pill"
+                        android:backgroundTint="@color/somalia_secondary_container"
+                        android:fontFamily="@font/inter_medium"
+                        android:paddingHorizontal="12dp"
+                        android:paddingVertical="6dp"
+                        android:text="20 Degmo"
+                        android:textColor="@color/somalia_on_secondary_container"
+                        android:textSize="12sp"
+                        app:layout_constraintBottom_toBottomOf="parent"
+                        app:layout_constraintEnd_toEndOf="parent"
+                        app:layout_constraintTop_toTopOf="parent" />
+
+                </androidx.constraintlayout.widget.ConstraintLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Description -->
+            <TextView
+                android:id="@+id/tvRegionDescLabel"
+                style="@style/TextAppearance.Somalia.TitleLarge"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Faahfaahinta Gobolka"
+                android:textColor="@color/somalia_on_surface"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/cardRegionFacts" />
+
+            <TextView
+                android:id="@+id/tvRegionDescBody"
+                style="@style/TextAppearance.Somalia.BodyLarge"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/somalia_on_surface_variant"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvRegionDescLabel" />
+
+            <!-- Location -->
+            <TextView
+                android:id="@+id/tvRegionLocLabel"
+                style="@style/TextAppearance.Somalia.TitleLarge"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="Goobta Juquraafi"
+                android:textColor="@color/somalia_on_surface"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvRegionDescBody" />
+
+            <TextView
+                android:id="@+id/tvRegionLocBody"
+                style="@style/TextAppearance.Somalia.BodyLarge"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:textColor="@color/somalia_on_surface_variant"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvRegionLocLabel" />
+
+            <!-- Strengths -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardRegionStrengths"
+                style="@style/Widget.Somalia.Card"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                app:cardBackgroundColor="@color/somalia_primary_container"
+                app:cardCornerRadius="20dp"
+                app:strokeWidth="0dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvRegionLocBody">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        style="@style/TextAppearance.Somalia.TitleMedium"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Waxyaabaha Gobolku Ku Fiican Yahay"
+                        android:textColor="@color/somalia_on_primary_container" />
+
+                    <TextView
+                        android:id="@+id/tvRegionStrengthsBody"
+                        style="@style/TextAppearance.Somalia.BodyLarge"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:textColor="@color/somalia_on_primary_container" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Districts Chip Group -->
+            <TextView
+                android:id="@+id/tvRegionDistrictsLabel"
+                style="@style/TextAppearance.Somalia.TitleLarge"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="Degmooyinka Gobolka"
+                android:textColor="@color/somalia_on_surface"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/cardRegionStrengths" />
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupDistricts"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                app:chipSpacingHorizontal="8dp"
+                app:chipSpacingVertical="8dp"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/tvRegionDistrictsLabel" />
+
+            <com.google.android.material.button.MaterialButton
+                android:id="@+id/btnShareRegionBottom"
+                android:layout_width="0dp"
+                android:layout_height="56dp"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="16dp"
+                android:text="La Wadaag Xogta Gobolkan"
+                app:backgroundTint="@color/somalia_primary"
+                app:cornerRadius="16dp"
+                app:icon="@drawable/ic_share"
+                app:layout_constraintBottom_toBottomOf="parent"
+                app:layout_constraintEnd_toEndOf="parent"
+                app:layout_constraintStart_toStartOf="parent"
+                app:layout_constraintTop_toBottomOf="@id/chipGroupDistricts" />
+
+        </androidx.constraintlayout.widget.ConstraintLayout>
     </androidx.core.widget.NestedScrollView>
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>

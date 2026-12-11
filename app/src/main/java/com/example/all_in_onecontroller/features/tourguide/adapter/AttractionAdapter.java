@@ -1,23 +1,24 @@
 package com.example.all_in_onecontroller.features.tourguide.adapter;
 
 import android.content.Context;
+import android.content.res.ColorStateList;
 import android.view.LayoutInflater;
-import android.view.View;
 import android.view.ViewGroup;
-import android.widget.ImageView;
-import android.widget.TextView;
 
 import androidx.annotation.NonNull;
+import androidx.core.content.ContextCompat;
 import androidx.recyclerview.widget.RecyclerView;
 
 import com.example.all_in_onecontroller.R;
+import com.example.all_in_onecontroller.databinding.ItemAttractionBinding;
+import com.example.all_in_onecontroller.features.shared.SomaliaUiUtils;
 import com.example.all_in_onecontroller.features.tourguide.model.Attraction;
 
 import java.util.ArrayList;
 import java.util.List;
 
 /**
- * Adapter for displaying tourist attractions in a clean Material CardView list.
+ * Material 3 Adapter for displaying tourist attractions using ViewBinding, Glide caching, and micro-interactions.
  */
 public class AttractionAdapter extends RecyclerView.Adapter<AttractionAdapter.AttractionViewHolder> {
 
@@ -25,12 +26,10 @@ public class AttractionAdapter extends RecyclerView.Adapter<AttractionAdapter.At
         void onAttractionClick(Attraction attraction);
     }
 
-    private final Context context;
     private final List<Attraction> attractionsList = new ArrayList<>();
     private final OnAttractionClickListener listener;
 
     public AttractionAdapter(Context context, List<Attraction> list, OnAttractionClickListener listener) {
-        this.context = context;
         if (list != null) {
             this.attractionsList.addAll(list);
         }
@@ -48,30 +47,43 @@ public class AttractionAdapter extends RecyclerView.Adapter<AttractionAdapter.At
     @NonNull
     @Override
     public AttractionViewHolder onCreateViewHolder(@NonNull ViewGroup parent, int viewType) {
-        View view = LayoutInflater.from(context).inflate(R.layout.item_attraction, parent, false);
-        return new AttractionViewHolder(view);
+        ItemAttractionBinding binding = ItemAttractionBinding.inflate(
+                LayoutInflater.from(parent.getContext()), parent, false);
+        return new AttractionViewHolder(binding);
     }
 
     @Override
     public void onBindViewHolder(@NonNull AttractionViewHolder holder, int position) {
         Attraction attraction = attractionsList.get(position);
+        holder.binding.tvAttractionName.setText(attraction.getName());
+        holder.binding.tvAttractionLocation.setText(attraction.getLocation());
+        holder.binding.tvAttractionBadge.setText(attraction.getCategory());
+        SomaliaUiUtils.loadImageOfflineCached(holder.binding.ivAttractionThumb, attraction.getImageResource());
 
-        holder.tvAttractionName.setText(attraction.getName());
-        holder.tvAttractionLocation.setText(attraction.getLocation());
-        holder.tvAttractionBadge.setText(attraction.getCategory());
+        boolean saved = SomaliaUiUtils.isBookmarked(holder.itemView.getContext(), attraction.getName());
+        applyBookmarkStyle(holder, saved);
 
-        int imgRes = attraction.getImageResource();
-        if (imgRes != 0) {
-            holder.ivAttractionThumb.setImageResource(imgRes);
-        } else {
-            holder.ivAttractionThumb.setImageResource(R.drawable.liido_beach);
-        }
+        holder.binding.btnAttractionBookmark.setOnClickListener(v -> {
+            boolean nowSaved = SomaliaUiUtils.toggleBookmark(v.getContext(), attraction.getName());
+            applyBookmarkStyle(holder, nowSaved);
+            SomaliaUiUtils.animatePop(v);
+        });
 
-        holder.itemView.setOnClickListener(v -> {
+        holder.binding.getRoot().setOnClickListener(v -> {
+            SomaliaUiUtils.performHapticClick(v);
             if (listener != null) {
                 listener.onAttractionClick(attraction);
             }
         });
+    }
+
+    private void applyBookmarkStyle(AttractionViewHolder holder, boolean saved) {
+        holder.binding.btnAttractionBookmark.setIconResource(
+                saved ? R.drawable.ic_bookmark : R.drawable.ic_bookmark_outline);
+        int tint = ContextCompat.getColor(
+                holder.itemView.getContext(),
+                saved ? R.color.somalia_secondary : R.color.somalia_on_surface_variant);
+        holder.binding.btnAttractionBookmark.setIconTint(ColorStateList.valueOf(tint));
     }
 
     @Override
@@ -80,18 +92,11 @@ public class AttractionAdapter extends RecyclerView.Adapter<AttractionAdapter.At
     }
 
     public static class AttractionViewHolder extends RecyclerView.ViewHolder {
-        ImageView ivAttractionThumb;
-        TextView tvAttractionBadge;
-        TextView tvAttractionName;
-        TextView tvAttractionLocation;
+        final ItemAttractionBinding binding;
 
-        public AttractionViewHolder(@NonNull View itemView) {
-            super(itemView);
-            ivAttractionThumb = itemView.findViewById(R.id.ivAttractionThumb);
-            tvAttractionBadge = itemView.findViewById(R.id.tvAttractionBadge);
-            tvAttractionName = itemView.findViewById(R.id.tvAttractionName);
-            tvAttractionLocation = itemView.findViewById(R.id.tvAttractionLocation);
+        public AttractionViewHolder(ItemAttractionBinding binding) {
+            super(binding.getRoot());
+            this.binding = binding;
         }
     }
 }
-

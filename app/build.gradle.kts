@@ -1,6 +1,15 @@
+import java.util.Properties
+
 plugins {
     alias(libs.plugins.android.application)
 }
+
+val localProps = Properties().apply {
+    val f = rootProject.file("local.properties")
+    if (f.exists()) f.inputStream().use { load(it) }
+}
+val azureSpeechKey: String = localProps.getProperty("AZURE_SPEECH_KEY", "").trim()
+val azureSpeechRegion: String = localProps.getProperty("AZURE_SPEECH_REGION", "eastus").trim()
 
 android {
     namespace = "com.example.all_in_onecontroller"
@@ -16,6 +25,8 @@ android {
         versionName = "1.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
+        buildConfigField("String", "AZURE_SPEECH_KEY", "\"$azureSpeechKey\"")
+        buildConfigField("String", "AZURE_SPEECH_REGION", "\"$azureSpeechRegion\"")
     }
 
     buildTypes {
@@ -25,6 +36,11 @@ android {
             }
         }
     }
+    buildFeatures {
+        viewBinding = true
+        buildConfig = true
+    }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_11
         targetCompatibility = JavaVersion.VERSION_11
@@ -49,7 +65,10 @@ dependencies {
     implementation(libs.activity.ktx)
     implementation(libs.appcompat)
     implementation(libs.constraintlayout)
+    implementation(libs.coordinatorlayout)
+    implementation(libs.viewpager2)
     implementation(libs.material)
+    implementation(libs.glide)
     implementation(libs.camerax.core)
     implementation(libs.camerax.camera2)
     implementation(libs.camerax.lifecycle)

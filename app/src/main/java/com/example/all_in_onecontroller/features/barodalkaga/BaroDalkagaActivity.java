@@ -1,143 +1,129 @@
 package com.example.all_in_onecontroller.features.barodalkaga;
 
-import android.content.Intent;
 import android.os.Bundle;
-import android.widget.ImageButton;
+import android.view.Menu;
 
-import androidx.activity.EdgeToEdge;
-import androidx.activity.SystemBarStyle;
-import android.graphics.Color;
+import androidx.activity.OnBackPressedCallback;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
-import androidx.recyclerview.widget.LinearLayoutManager;
-import androidx.recyclerview.widget.RecyclerView;
+import androidx.fragment.app.Fragment;
 
 import com.example.all_in_onecontroller.R;
-import com.example.all_in_onecontroller.features.barodalkaga.adapter.FeaturedCapitalAdapter;
-import com.example.all_in_onecontroller.features.barodalkaga.data.RegionDatabase;
-import com.example.all_in_onecontroller.features.barodalkaga.model.Region;
-import com.google.android.material.button.MaterialButton;
-import com.google.android.material.card.MaterialCardView;
+import com.example.all_in_onecontroller.databinding.ActivityBaroDalkagaBinding;
+import com.example.all_in_onecontroller.features.barodalkaga.data.BaroPreferences;
+import com.example.all_in_onecontroller.features.barodalkaga.fragments.BaroCultureLearnFragment;
+import com.example.all_in_onecontroller.features.barodalkaga.fragments.BaroHistoryFragment;
+import com.example.all_in_onecontroller.features.barodalkaga.fragments.BaroHomeFragment;
+import com.example.all_in_onecontroller.features.barodalkaga.fragments.BaroRegionsFragment;
+import com.example.all_in_onecontroller.features.barodalkaga.fragments.BaroSettingsFragment;
+import com.example.all_in_onecontroller.features.shared.SomaliaUiUtils;
 
-import java.util.ArrayList;
-import java.util.List;
-
+/**
+ * Main host Activity for Baro Dalkaga ("Learn about Somalia").
+ * Manages 5 Material 3 tabs: Home, Gobollada, Taariikhda, Dhaqanka, and Settings.
+ */
 public class BaroDalkagaActivity extends AppCompatActivity {
 
-    private ImageButton btnBack;
-    private MaterialCardView cardMapContainer;
-    private SomaliaInteractiveMapView ivSomaliaMap;
-    private RecyclerView rvFeaturedCapitals;
-    private MaterialButton btnLearnMore;
-    private MaterialCardView cardLearnSomali;
-    private MaterialCardView cardHistoryCulture;
-    private MaterialCardView card18Gobol;
-    private MaterialCardView cardDhaqanka;
+    private static final String STATE_TAB_ID = "state_baro_tab_id";
 
-    private FeaturedCapitalAdapter featuredAdapter;
+    private ActivityBaroDalkagaBinding binding;
+    private int currentTabId = R.id.nav_baro_home;
 
     @Override
     protected void onCreate(Bundle savedInstanceState) {
+        BaroPreferences.applySavedTheme(this);
         super.onCreate(savedInstanceState);
-        EdgeToEdge.enable(
-            this,
-            SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT),
-            SystemBarStyle.light(Color.TRANSPARENT, Color.TRANSPARENT)
-        );
-        setContentView(R.layout.activity_baro_dalkaga);
+        SomaliaUiUtils.enableAdaptiveEdgeToEdge(this);
 
-        ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.baroMain), (v, insets) -> {
-            Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
-            v.setPadding(systemBars.left, systemBars.top, systemBars.right, systemBars.bottom);
-            return insets;
+        binding = ActivityBaroDalkagaBinding.inflate(getLayoutInflater());
+        setContentView(binding.getRoot());
+
+        ViewCompat.setOnApplyWindowInsetsListener(binding.getRoot(), (v, insets) -> {
+            Insets bars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
+            binding.fragmentContainerBaro.setPadding(bars.left, bars.top, bars.right, 0);
+            binding.bottomNavBaro.setPadding(bars.left, 0, bars.right, bars.bottom);
+            return WindowInsetsCompat.CONSUMED;
         });
 
-        initViews();
-        setupFeaturedCapitals();
-        setupListeners();
+        refreshBottomNavLabels();
+        setupBottomNav();
+        setupBackNavigation();
+
+        if (savedInstanceState != null) {
+            currentTabId = savedInstanceState.getInt(STATE_TAB_ID, R.id.nav_baro_home);
+            binding.bottomNavBaro.setSelectedItemId(currentTabId);
+        } else {
+            loadFragment(new BaroHomeFragment(), R.id.nav_baro_home);
+        }
     }
 
-    private void initViews() {
-        btnBack = findViewById(R.id.btnBack);
-        cardMapContainer = findViewById(R.id.cardMapContainer);
-        ivSomaliaMap = findViewById(R.id.ivSomaliaMap);
-        rvFeaturedCapitals = findViewById(R.id.rvFeaturedCapitals);
-        btnLearnMore = findViewById(R.id.btnLearnMore);
-        cardLearnSomali = findViewById(R.id.cardLearnSomali);
-        cardHistoryCulture = findViewById(R.id.cardHistoryCulture);
-        card18Gobol = findViewById(R.id.card18Gobol);
-        cardDhaqanka = findViewById(R.id.cardDhaqanka);
+    @Override
+    protected void onSaveInstanceState(Bundle outState) {
+        super.onSaveInstanceState(outState);
+        outState.putInt(STATE_TAB_ID, currentTabId);
     }
 
-    private void setupFeaturedCapitals() {
-        featuredAdapter = new FeaturedCapitalAdapter(this, region -> {
-            Intent intent = new Intent(BaroDalkagaActivity.this, RegionDetailActivity.class);
-            intent.putExtra(RegionsListActivity.EXTRA_REGION_NAME, region.getName());
-            startActivity(intent);
-        });
+    public void refreshBottomNavLabels() {
+        if (binding == null) return;
+        Menu menu = binding.bottomNavBaro.getMenu();
+        menu.findItem(R.id.nav_baro_home).setTitle(BaroPreferences.tr(this, "Hoyga", "Home"));
+        menu.findItem(R.id.nav_baro_regions).setTitle(BaroPreferences.tr(this, "Gobollada", "Regions"));
+        menu.findItem(R.id.nav_baro_history).setTitle(BaroPreferences.tr(this, "Taariikhda", "History"));
+        menu.findItem(R.id.nav_baro_culture).setTitle(BaroPreferences.tr(this, "Dhaqanka", "Culture"));
+        menu.findItem(R.id.nav_baro_settings).setTitle(BaroPreferences.tr(this, "Dejinta", "Settings"));
+    }
 
-        rvFeaturedCapitals.setLayoutManager(new LinearLayoutManager(this, LinearLayoutManager.HORIZONTAL, false));
-        rvFeaturedCapitals.setAdapter(featuredAdapter);
-
-        // Curate iconic featured capitals from different zones
-        List<Region> all = RegionDatabase.getAllRegions();
-        List<Region> featured = new ArrayList<>();
-        for (Region r : all) {
-            String id = r.getId();
-            if (id.equals("banaadir") || id.equals("waqooyi_galbeed") || id.equals("bari")
-                    || id.equals("lower_juba") || id.equals("bay") || id.equals("awdal")
-                    || id.equals("nugaal") || id.equals("togdheer") || id.equals("sanaag")) {
-                featured.add(r);
+    private void setupBackNavigation() {
+        getOnBackPressedDispatcher().addCallback(this, new OnBackPressedCallback(true) {
+            @Override
+            public void handleOnBackPressed() {
+                if (currentTabId != R.id.nav_baro_home) {
+                    switchToTab(R.id.nav_baro_home);
+                } else {
+                    setEnabled(false);
+                    getOnBackPressedDispatcher().onBackPressed();
+                }
             }
-        }
-        featuredAdapter.setRegions(featured);
+        });
     }
 
-    private void setupListeners() {
-        btnBack.setOnClickListener(v -> finish());
+    private void setupBottomNav() {
+        binding.bottomNavBaro.setOnItemSelectedListener(item -> {
+            int id = item.getItemId();
+            if (id == currentTabId && getSupportFragmentManager().findFragmentById(R.id.fragmentContainerBaro) != null) {
+                return true;
+            }
+            SomaliaUiUtils.performHapticClick(binding.bottomNavBaro);
 
-        // Navigates to Screen 2: Regions List Screen
-        btnLearnMore.setOnClickListener(v -> {
-            Intent intent = new Intent(BaroDalkagaActivity.this, RegionsListActivity.class);
-            startActivity(intent);
+            if (id == R.id.nav_baro_home) {
+                loadFragment(new BaroHomeFragment(), id);
+            } else if (id == R.id.nav_baro_regions) {
+                loadFragment(new BaroRegionsFragment(), id);
+            } else if (id == R.id.nav_baro_history) {
+                loadFragment(new BaroHistoryFragment(), id);
+            } else if (id == R.id.nav_baro_culture) {
+                loadFragment(new BaroCultureLearnFragment(), id);
+            } else if (id == R.id.nav_baro_settings) {
+                loadFragment(new BaroSettingsFragment(), id);
+            }
+            return true;
         });
-        
-        if (ivSomaliaMap != null) {
-            ivSomaliaMap.setOnRegionClickListener((regionName, regionId) -> {
-                Intent intent = new Intent(BaroDalkagaActivity.this, RegionDetailActivity.class);
-                intent.putExtra(RegionsListActivity.EXTRA_REGION_NAME, regionName);
-                startActivity(intent);
-            });
+    }
+
+    public void switchToTab(int menuItemId) {
+        if (binding != null && binding.bottomNavBaro.getSelectedItemId() != menuItemId) {
+            binding.bottomNavBaro.setSelectedItemId(menuItemId);
         }
-        
-        if (cardLearnSomali != null) {
-            cardLearnSomali.setOnClickListener(v -> {
-                Intent intent = new Intent(BaroDalkagaActivity.this, LearnSomaliActivity.class);
-                startActivity(intent);
-            });
-        }
-        
-        if (cardHistoryCulture != null) {
-            cardHistoryCulture.setOnClickListener(v -> {
-                Intent intent = new Intent(BaroDalkagaActivity.this, HistoryActivity.class);
-                startActivity(intent);
-            });
-        }
-        
-        if (card18Gobol != null) {
-            card18Gobol.setOnClickListener(v -> {
-                Intent intent = new Intent(BaroDalkagaActivity.this, RegionsListActivity.class);
-                startActivity(intent);
-            });
-        }
-        
-        if (cardDhaqanka != null) {
-            cardDhaqanka.setOnClickListener(v -> {
-                Intent intent = new Intent(BaroDalkagaActivity.this, CultureActivity.class);
-                startActivity(intent);
-            });
-        }
+    }
+
+    private void loadFragment(Fragment fragment, int tabId) {
+        currentTabId = tabId;
+        getSupportFragmentManager()
+                .beginTransaction()
+                .setCustomAnimations(android.R.anim.fade_in, android.R.anim.fade_out)
+                .replace(R.id.fragmentContainerBaro, fragment)
+                .commit();
     }
 }

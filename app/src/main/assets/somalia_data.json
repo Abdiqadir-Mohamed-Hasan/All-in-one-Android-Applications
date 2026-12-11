@@ -1,0 +1,1105 @@
+{
+  "app_name": "Learn Somalia App",
+  "language": "Somali (Af-Soomaali)",
+  "version": "1.0",
+  "sections": {
+    "taariikhda_soomaaliya": {
+      "title": "Taariikhda Soomaaliya: Laga Soo Bilaabo Xilligii Hore Ilaa Casrigan",
+      "total_stages": 8,
+      "stages": [
+        {
+          "stage_number": 1,
+          "period": "Ka hor Qarnigii 10aad",
+          "title": "Xilligii Hore, Dhaqanka Xeerka iyo Magaalo-Xeebeedyada",
+          "content": "Taariikhda aadanaha ee dhulka Soomaaliya waxay dib ugu noqotaa in ka badan toban kun oo sano ka hor, taas oo ay si muuqata u caddaynayaan farshaxanka dhagaxa ku xardhan ee Laas Geel ee ku yaalla duleedka magaalada Hargeisa, kaas oo da'diisa lagu qiyaaso 5,000 ilaa 11,000 oo sano. Farshaxankaasi wuxuu muujinayaa lo' la qurxiyay, xoolo-dhaqato, iyo dhaqan reer guuraa oo horumarsan. Xilligii hore ee Faraacinada Masar (gaar ahaan Boqorad Hatshepsut qarnigii 15aad ee miilaadiga ka hor), dhulka Soomaalida waxaa lagu yaqaanay magaca Dhulkii Udugga (Land of Punt), iyadoo maraakiib ganacsi oo waaweyn loo soo diri jiray si ay uga qaataan foox, beeyo, maydi, dahab, fool-maroodi, iyo xawaash udgoon.\n\nBulshada Soomaaliyeed ee miyiga waxay ku dhaqmaysay nidaam bulsho iyo garsoor oo madax-bannaan oo lagu magacaabo Xeer, kaas oo odayaasha dhaqanku (Guurti) ay geed hoostiis ugu xallin jireen khilaafaadka, magta, iyo heshiisyada iyadoo aan loo baahnayn boqor kelitalis ah. Dhanka xeebaha, magaalooyin ganacsi oo qadiimi ah oo ku xusan buuggii Giriigga ee Periplus of the Erythraean Sea (qarnigii 1aad)—sida Saylac (Avalites), Berbera (Malao), Xaafuun (Opone), iyo Muqdisho—ayaa xiriir ganacsi oo ballaaran la lahaa Giriigga, Rooma, Beershiya, Shiinaha, iyo Hindiya.\n\nImaanshaha diinta Islaamka ee dhulka Soomaaliya waxay bilaabatay xilligii Nabiga Muxammad (NNKH) uu noolaa, kaddib hijradii koowaad ee saxaabada ee Geeska Afrika iyo ganacsiga joogtada ah ee Badda Cas. Diinta Islaamku waxay si buuxda u beddeshay dhaqanka, waxbarashada, iyo nolosha bulshada, iyadoo magaalada qadiimiga ah ee Saylac laga dhisay Masjidka Al-Qiblatayn oo leh laba qiblo (Baytul Maqdis iyo Makka), kana mid ah masaajidda ugu faca weyn qaaradda Afrika.",
+          "highlights": [
+            "Laas Geel: Farshaxan dhagax ah oo jira in ka badan 5,000 sano",
+            "Dhulkii Udugga (Land of Punt): Ganacsiga Masar iyo Boqorad Hatshepsut",
+            "Nidaamka Xeer: Garsoor iyo wadatashi bulsho oo madax-bannaan",
+            "Qarnigii 7aad: Imaanshaha Islaamka iyo Masjidka Al-Qiblatayn ee Saylac"
+          ],
+          "sections": [
+            {
+              "heading": "Farshaxanka Laas Geel & Ilbaxnimada Dhulkii Udugga (Land of Punt)",
+              "body": "Taariikhda aadanaha ee dhulka Soomaaliya waxay dib ugu noqotaa in ka badan toban kun oo sano ka hor, taas oo ay si muuqata u caddaynayaan farshaxanka dhagaxa ku xardhan ee Laas Geel ee ku yaalla duleedka magaalada Hargeisa, kaas oo da'diisa lagu qiyaaso 5,000 ilaa 11,000 oo sano. Farshaxankaasi wuxuu muujinayaa lo' la qurxiyay, xoolo-dhaqato, iyo dhaqan reer guuraa oo horumarsan. Xilligii hore ee Faraacinada Masar (gaar ahaan Boqorad Hatshepsut qarnigii 15aad ee miilaadiga ka hor), dhulka Soomaalida waxaa lagu yaqaanay magaca Dhulkii Udugga (Land of Punt), iyadoo maraakiib ganacsi oo waaweyn loo soo diri jiray si ay uga qaataan foox, beeyo, maydi, dahab, fool-maroodi, iyo xawaash udgoon."
+            },
+            {
+              "heading": "Nidaamka Xeerka & Magaalo-Xeebeedyada Ganacsiga Caalamiga",
+              "body": "Bulshada Soomaaliyeed ee miyiga waxay ku dhaqmaysay nidaam bulsho iyo garsoor oo madax-bannaan oo lagu magacaabo Xeer, kaas oo odayaasha dhaqanku (Guurti) ay geed hoostiis ugu xallin jireen khilaafaadka, magta, iyo heshiisyada iyadoo aan loo baahnayn boqor kelitalis ah. Dhanka xeebaha, magaalooyin ganacsi oo qadiimi ah oo ku xusan buuggii Giriigga ee Periplus of the Erythraean Sea (qarnigii 1aad)—sida Saylac (Avalites), Berbera (Malao), Xaafuun (Opone), iyo Muqdisho—ayaa xiriir ganacsi oo ballaaran la lahaa Giriigga, Rooma, Beershiya, Shiinaha, iyo Hindiya."
+            },
+            {
+              "heading": "Imaanshaha Diinta Islaamka & Masjidka Al-Qiblatayn (Qarnigii 7aad)",
+              "body": "Imaanshaha diinta Islaamka ee dhulka Soomaaliya waxay bilaabatay xilligii Nabiga Muxammad (NNKH) uu noolaa, kaddib hijradii koowaad ee saxaabada ee Geeska Afrika iyo ganacsiga joogtada ah ee Badda Cas. Diinta Islaamku waxay si buuxda u beddeshay dhaqanka, waxbarashada, iyo nolosha bulshada, iyadoo magaalada qadiimiga ah ee Saylac laga dhisay Masjidka Al-Qiblatayn oo leh laba qiblo (Baytul Maqdis iyo Makka), kana mid ah masaajidda ugu faca weyn qaaradda Afrika."
+            }
+          ]
+        },
+        {
+          "stage_number": 2,
+          "period": "Qarnigii 10aad – Qarnigii 17aad",
+          "title": "Casrigii Dahabiga ahaa ee Saldanadaha Islaamka",
+          "content": "Kaddib markii diinta Islaamku ku fidday Geeska Afrika, waxaa dhulka Soomaalida ka dhashay saldanado waaweyn oo leh nidaam dowladeed, lacag u gaar ah, iyo ciidamo joogto ah. Saldanaddii Muqdisho waxay noqotay xarun ganacsi oo caalami ah oo caan ku ahayd soo saarista iyo dhoofinta dhar tayo sare leh (Toob Benadir) oo loo diri jiray Masar, Shaam, iyo Hindiya. Sahamiyihii caanka ahaa ee reer Marooko Ibnu Batuuta ayaa Muqdisho booqday sannadkii 1331-kii, wuxuuna ku tilmaamay magaalo weyn oo hodan ah, nidaamsan, leh maxkamad iyo gole wasiirro, oo uu xukumo Suldaan Soomaaliyeed (Suldaan Abubakar bin Sheekh Cumar).\n\nWaqooyiga iyo galbeedka Geeska Afrika, Saldanaddii Adal oo xarunteedu ahayd Saylac iyo markii dambe Harar ayaa awood milatari, ganacsi, iyo aqoon diimeed oo weyn yeelatay. Sannadihii 1529 ilaa 1543, hoggaankii geesiga ahaa ee Imaam Axmed Ibraahim Al-Qaazi (Imaam Axmed Gurey) ayaa mideeyay qabaa'ilkii Soomaaliyeed iyo Muslimiinta gobolka, isagoo ku guulaystay inuu gacanta ku dhigo inta badan dhulka sare ee Itoobiya kana hortago duullaankii boqortooyadii Xabashida iyo xulafadoodii Bortuqiiska.\n\nKoonfurta iyo bartamaha Soomaaliya waxaa ka talinaysay Saldanaddii Ajuuraan, taas oo ahayd boqortooyadii kaliya ee Afrika ee leh nidaam canshuur iyo maamul biyo oo heer sare ah. Waxay dhiseen ceelal dhagax ah oo qoto dheer, qalcado difaac, iyo kanaallo waraab oo ka faa'iidaysta webiyada Jubba iyo Shabeelle. Ciidamadii Ajuuraan waxay si geesinimo leh uga hortageen maraakiibtii dagaalka ee Bortuqiiska (Tristão da Cunha iyo Vasco da Gama) ee rabay inay qabsadaan magaalooyinka xeebaha Banaadir.",
+          "highlights": [
+            "Saldanaddii Muqdisho (Qarnigii 10aad–16aad): Booqashadii Ibnu Batuuta 1331-kii",
+            "Saldanaddii Adal: Hoggaankii Imaam Axmed Gurey (1530-meeyadii)",
+            "Saldanaddii Ajuuraan (Qarnigii 13aad–17aad): Ceelal dhagax & nidaam waraab",
+            "Difaaca xeebaha Banaadir ee ka dhanka ahaa Bortuqiiska"
+          ],
+          "sections": [
+            {
+              "heading": "Saldanaddii Muqdisho & Booqashadii Ibnu Batuuta (Qarnigii 10aad–16aad)",
+              "body": "Kaddib markii diinta Islaamku ku fidday Geeska Afrika, waxaa dhulka Soomaalida ka dhashay saldanado waaweyn oo leh nidaam dowladeed, lacag u gaar ah, iyo ciidamo joogto ah. Saldanaddii Muqdisho waxay noqotay xarun ganacsi oo caalami ah oo caan ku ahayd soo saarista iyo dhoofinta dhar tayo sare leh (Toob Benadir) oo loo diri jiray Masar, Shaam, iyo Hindiya. Sahamiyihii caanka ahaa ee reer Marooko Ibnu Batuuta ayaa Muqdisho booqday sannadkii 1331-kii, wuxuuna ku tilmaamay magaalo weyn oo hodan ah, nidaamsan, leh maxkamad iyo gole wasiirro, oo uu xukumo Suldaan Soomaaliyeed (Suldaan Abubakar bin Sheekh Cumar)."
+            },
+            {
+              "heading": "Saldanaddii Adal & Halgankii Imaam Axmed Gurey (1415–1577)",
+              "body": "Waqooyiga iyo galbeedka Geeska Afrika, Saldanaddii Adal oo xarunteedu ahayd Saylac iyo markii dambe Harar ayaa awood milatari, ganacsi, iyo aqoon diimeed oo weyn yeelatay. Sannadihii 1529 ilaa 1543, hoggaankii geesiga ahaa ee Imaam Axmed Ibraahim Al-Qaazi (Imaam Axmed Gurey) ayaa mideeyay qabaa'ilkii Soomaaliyeed iyo Muslimiinta gobolka, isagoo ku guulaystay inuu gacanta ku dhigo inta badan dhulka sare ee Itoobiya kana hortago duullaankii boqortooyadii Xabashida iyo xulafadoodii Bortuqiiska."
+            },
+            {
+              "heading": "Saldanaddii Ajuuraan: Injineeriyadda Biyaha & Difaaca Xeebaha (Qarnigii 13aad–17aad)",
+              "body": "Koonfurta iyo bartamaha Soomaaliya waxaa ka talinaysay Saldanaddii Ajuuraan, taas oo ahayd boqortooyadii kaliya ee Afrika ee leh nidaam canshuur iyo maamul biyo oo heer sare ah. Waxay dhiseen ceelal dhagax ah oo qoto dheer, qalcado difaac, iyo kanaallo waraab oo ka faa'iidaysta webiyada Jubba iyo Shabeelle. Ciidamadii Ajuuraan waxay si geesinimo leh uga hortageen maraakiibtii dagaalka ee Bortuqiiska (Tristão da Cunha iyo Vasco da Gama) ee rabay inay qabsadaan magaalooyinka xeebaha Banaadir."
+            }
+          ]
+        },
+        {
+          "stage_number": 3,
+          "period": "Qarnigii 18aad – 1950",
+          "title": "Kala Qaybsanaantii Gudaha iyo Gumeysigii Reer Yurub",
+          "content": "Dhammaadkii qarnigii 17aad, kaddib markii saldanadihii waaweynaa daciifeen, waxaa dalka ka dhashay saldanado goboleedyo xooggan sida Saldanaddii Geledi ee Afgooye (oo xukumaysay dooxada Shabeelle iyo ganacsiga koonfurta), Saldanaddii Majeerteen ee waqooyi-bari (oo leh xiriir ganacsi iyo heshiisyo caalami ah), iyo Saldanaddii Hobyo ee bartamaha Soomaaliya.\n\nMarkii la gaaray sannadihii 1880-meeyadii, quwadihii gumeysiga ee Yurub ayaa shirkii Baarliin kaddib u kala qaybiyay dhulka Soomaalida shan qaybood oo aan lagala tashan shacabka: Somaliland oo Ingiriisku qabsaday, Koonfurta iyo Waqooyi-bari oo Talyaanigu qabsaday, Jabuuti oo Faransiisku qabsaday, dhulka Soomaali Galbeed (Ogaden) oo lagu wareejiyay Itoobiya, iyo Gobolka Waqooyi-bari (NFD) oo lagu daray Kenya.\n\nShacabka Soomaaliyeed marnaba ma aqbalin gumeysiga. Sannadkii 1899-kii, Sayid Maxamed Cabdulle Xasan ayaa aasaasay dhaqdhaqaaqii Daraawiishta, isagoo muddo ka badan 20 sano dagaal qaraar kula jiray ciidamada Ingiriiska, Talyaaniga, iyo Itoobiya. Daraawiishtu waxay dhiseen qalcado dhagax ah oo waaweyn sida Silsiladda Taleex, ilaa Ingiriisku markii ugu horreysay qaaradda Afrika u adeegsaday diyaarado dagaal (RAF) si uu u duqeeyo Taleex sannadkii 1920-kii. Koonfurta dalka waxaa iyagana ka jiray kacdoonno culus oo ay hoggaaminayeen Sheekh Xasan Barsane, kacdoonkii Biyamaal ee Marka, iyo halgamayaashii Banaadir.",
+          "highlights": [
+            "Saldanado goboleedyo: Geledi, Majeerteen, iyo Hobyo",
+            "1880-meeyadii: Shirkii Baarliin iyo u kala qaybintii shanta Soomaaliyeed",
+            "1899–1920: Halgankii Daraawiishta ee Sayid Maxamed Cabdulle Xasan",
+            "Kacdoonnadii Koonfurta ee Sheekh Xasan Barsane iyo Banaadir"
+          ],
+          "sections": [
+            {
+              "heading": "Saldanadihii Gobollada: Geledi, Majeerteen, iyo Hobyo",
+              "body": "Dhammaadkii qarnigii 17aad, kaddib markii saldanadihii waaweynaa daciifeen, waxaa dalka ka dhashay saldanado goboleedyo xooggan sida Saldanaddii Geledi ee Afgooye (oo xukumaysay dooxada Shabeelle iyo ganacsiga koonfurta), Saldanaddii Majeerteen ee waqooyi-bari (oo leh xiriir ganacsi iyo heshiisyo caalami ah), iyo Saldanaddii Hobyo ee bartamaha Soomaaliya."
+            },
+            {
+              "heading": "Shirkii Baarliin (1884–1885) & U Kala Qaybintii Shanta Soomaaliyeed",
+              "body": "Markii la gaaray sannadihii 1880-meeyadii, quwadihii gumeysiga ee Yurub ayaa shirkii Baarliin kaddib u kala qaybiyay dhulka Soomaalida shan qaybood oo aan lagala tashan shacabka: Somaliland oo Ingiriisku qabsaday, Koonfurta iyo Waqooyi-bari oo Talyaanigu qabsaday, Jabuuti oo Faransiisku qabsaday, dhulka Soomaali Galbeed (Ogaden) oo lagu wareejiyay Itoobiya, iyo Gobolka Waqooyi-bari (NFD) oo lagu daray Kenya."
+            },
+            {
+              "heading": "Halgankii Daraawiishta (1899–1920) & Kacdoonnadii Koonfurta",
+              "body": "Shacabka Soomaaliyeed marnaba ma aqbalin gumeysiga. Sannadkii 1899-kii, Sayid Maxamed Cabdulle Xasan ayaa aasaasay dhaqdhaqaaqii Daraawiishta, isagoo muddo ka badan 20 sano dagaal qaraar kula jiray ciidamada Ingiriiska, Talyaaniga, iyo Itoobiya. Daraawiishtu waxay dhiseen qalcado dhagax ah oo waaweyn sida Silsiladda Taleex, ilaa Ingiriisku markii ugu horreysay qaaradda Afrika u adeegsaday diyaarado dagaal (RAF) si uu u duqeeyo Taleex sannadkii 1920-kii. Koonfurta dalka waxaa iyagana ka jiray kacdoonno culus oo ay hoggaaminayeen Sheekh Xasan Barsane, kacdoonkii Biyamaal ee Marka, iyo halgamayaashii Banaadir."
+            }
+          ]
+        },
+        {
+          "stage_number": 4,
+          "period": "1943 – 1950",
+          "title": "Dhalashadii Waddaniyadda Casriga ah iyo Halgankii SYL",
+          "content": "Intii lagu jiray Dagaalkii Labaad ee Adduunka (1941), ciidamada Ingiriiska ayaa Talyaaniga ka saaray koonfurta Soomaaliya, taas oo abuurtay fursad siyaasadeed oo dhallinyarada Soomaaliyeed uga faa'iidaysteen mideynta shacabka. Taariikhdu markay ahayd 15-kii May 1943, saddex iyo toban (13) dhallinyaro waddaniyiin ah oo uu maskaxda ka ahaa Cabdulqaadir Sheekh Saqaawuddiin ayaa Muqdisho ku aasaasay Somali Youth Club (SYC). Sannadkii 1947-kii ururku wuxuu isu beddelay xisbiga siyaasadeed ee Somali Youth League (SYL) oo uu xoghaye guud ka noqday Cabdullaahi Ciise Maxamuud.\n\nSYL waxay mamnuucday qabyaaladda, waxayna furtay dugsiyo lagu barto qoraalka iyo wacyigelinta qaranimada iyadoo laamaha xisbiga laga furay dhammaan shanta Soomaaliyeed. Bishii Janaayo 11, 1948, xilli guddiga afarta quwadood ee adduunka (Four Power Commission) uu Muqdisho u yimid si uu u dhagaysto rabitaanka shacabka, waxaa dhacay dibadbaxii taariikhiga ahaa ee Hanoolaato. Intii dibadbaxu socday waxaa ku shahiiday halgamayaal badan oo ay ugu caansanayd Xaawo Cismaan (Xaawo Taako), taas oo dhiiggeedu mideeyay shacabka kuna qasbay beesha caalamka inay aqoonsato rabitaanka gobannimada Soomaaliya.",
+          "highlights": [
+            "1941: Ingiriiska oo Talyaaniga ka saaray Koonfurta Soomaaliya",
+            "15 May 1943: Aasaaskii SYC (13-kii dhallinyaro ee Muqdisho)",
+            "1947: SYL oo noqotay xisbi siyaasadeed (Xoghaye Cabdullaahi Ciise)",
+            "11 Janaayo 1948: Dibadbaxii Hanoolaato iyo shahiidnimadii Xaawo Taako"
+          ],
+          "sections": [
+            {
+              "heading": "Bixitaankii Talyaaniga (1941) & Aasaaskii 13-kii Dhallinyaro ee SYC/SYL (1943)",
+              "body": "Intii lagu jiray Dagaalkii Labaad ee Adduunka (1941), ciidamada Ingiriiska ayaa Talyaaniga ka saaray koonfurta Soomaaliya, taas oo abuurtay fursad siyaasadeed oo dhallinyarada Soomaaliyeed uga faa'iidaysteen mideynta shacabka. Taariikhdu markay ahayd 15-kii May 1943, saddex iyo toban (13) dhallinyaro waddaniyiin ah oo uu maskaxda ka ahaa Cabdulqaadir Sheekh Saqaawuddiin ayaa Muqdisho ku aasaasay Somali Youth Club (SYC). Sannadkii 1947-kii ururku wuxuu isu beddelay xisbiga siyaasadeed ee Somali Youth League (SYL) oo uu xoghaye guud ka noqday Cabdullaahi Ciise Maxamuud."
+            },
+            {
+              "heading": "La-dagaallanka Qabyaaladda & Dibadbaxii Hanoolaato (11 Janaayo 1948)",
+              "body": "SYL waxay mamnuucday qabyaaladda, waxayna furtay dugsiyo lagu barto qoraalka iyo wacyigelinta qaranimada iyadoo laamaha xisbiga laga furay dhammaan shanta Soomaaliyeed. Bishii Janaayo 11, 1948, xilli guddiga afarta quwadood ee adduunka (Four Power Commission) uu Muqdisho u yimid si uu u dhagaysto rabitaanka shacabka, waxaa dhacay dibadbaxii taariikhiga ahaa ee Hanoolaato. Intii dibadbaxu socday waxaa ku shahiiday halgamayaal badan oo ay ugu caansanayd Xaawo Cismaan (Xaawo Taako), taas oo dhiiggeedu mideeyay shacabka kuna qasbay beesha caalamka inay aqoonsato rabitaanka gobannimada Soomaaliya."
+            }
+          ]
+        },
+        {
+          "stage_number": 5,
+          "period": "1950 – 1960",
+          "title": "Wasaayaddii Qaramada Midoobay iyo Maamulkii Daakhiliga",
+          "content": "Sannadkii 1949-kii, Golaha Guud ee Qaramada Midoobay ayaa go'aamiyay in koonfurta Soomaaliya la geliyo toban sano oo wasaayad caalami ah (AFIS) oo uu maamulayo Talyaanigu iyadoo Qaramada Midoobay kormeerayso, si dalka loogu diyaariyo madax-bannaani buuxda 1960-ka. Muddo tobankaas sano ah, Soomaalidu waxay dhistay hay'adaha dowladda, ciidanka booliiska, garsoorka, iyo nidaamka maamulka casriga ah.\n\nXisbigii SYL ayaa si aqlabiyad leh ugu guulaystay doorashooyinkii deegaanka (1954) iyo kuwii baarlamaanka (1956), waxaana sannadkii 1956-kii la dhisay dowladdii ugu horreysay ee maamul daakhili ah oo uu Ra'iisul Wasaare ka noqday Cabdullaahi Ciise Maxamuud, halka Aadan Cabdulle Cismaan loo doortay Guddoomiyaha Baarlamaanka. Dhanka gobollada waqooyi ee Ingiriisku xukumayay, xisbiyo waddani ah sida SNL (Somali National League) oo uu hoggaaminayay Maxamed Xaaji Ibraahim Cigaal iyo USP ayaa dedejiyay in waqooyigu helo madax-bannaani degdeg ah 26-kii June 1960 si ay ula midoobaan koonfurta.",
+          "highlights": [
+            "1949: Go'aankii Qaramada Midoobay ee 10-ka sano (AFIS)",
+            "1956: Maamulkii Daakhiliga & Ra'iisul Wasaare Cabdullaahi Ciise",
+            "Xisbiyada Waqooyiga: SNL iyo USP oo dedejiyay gobannimada"
+          ],
+          "sections": [
+            {
+              "heading": "Wasaayaddii Qaramada Midoobay ee AFIS (1950–1960)",
+              "body": "Sannadkii 1949-kii, Golaha Guud ee Qaramada Midoobay ayaa go'aamiyay in koonfurta Soomaaliya la geliyo toban sano oo wasaayad caalami ah (AFIS) oo uu maamulayo Talyaanigu iyadoo Qaramada Midoobay kormeerayso, si dalka loogu diyaariyo madax-bannaani buuxda 1960-ka. Muddo tobankaas sano ah, Soomaalidu waxay dhistay hay'adaha dowladda, ciidanka booliiska, garsoorka, iyo nidaamka maamulka casriga ah."
+            },
+            {
+              "heading": "Maamulkii Daakhiliga (1956) & Xisbiyada Gobollada Waqooyi",
+              "body": "Xisbigii SYL ayaa si aqlabiyad leh ugu guulaystay doorashooyinkii deegaanka (1954) iyo kuwii baarlamaanka (1956), waxaana sannadkii 1956-kii la dhisay dowladdii ugu horreysay ee maamul daakhili ah oo uu Ra'iisul Wasaare ka noqday Cabdullaahi Ciise Maxamuud, halka Aadan Cabdulle Cismaan loo doortay Guddoomiyaha Baarlamaanka. Dhanka gobollada waqooyi ee Ingiriisku xukumayay, xisbiyo waddani ah sida SNL (Somali National League) oo uu hoggaaminayay Maxamed Xaaji Ibraahim Cigaal iyo USP ayaa dedejiyay in waqooyigu helo madax-bannaani degdeg ah 26-kii June 1960 si ay ula midoobaan koonfurta."
+            }
+          ]
+        },
+        {
+          "stage_number": 6,
+          "period": "1960 – 1969",
+          "title": "Xorriyaddii, Midowgii 1960 iyo Dowladdii Rayidka",
+          "content": "Maalintii 26-kii June 1960, gobollada waqooyi (British Somaliland) ayaa xornimadooda ka qaatay Boqortooyada Ingiriiska, waxaana calanka buluugga ah ee xiddigta shanta gees leh laga taagay magaalada Hargeisa. Afar maalmood kaddib, 1-dii July 1960, gobollada koonfureed ayaa xoroobay, isla maalintaasna labada gobol waxay si shuruud la'aan ah oo walaaltinimo leh ugu midoobeen Jamhuuriyadda Soomaaliya. Aadan Cabdulle Cismaan (Aadan Cadde) ayaa loo doortay Madaxweynihii ugu horreeyay, Cabdirashiid Cali Sharmaarke waxaa loo magacaabay Ra'iisul Wasaare.\n\nMuddo sagaal sano ah (1960–1969), Soomaaliya waxay tusaale u ahayd dimuqraadiyadda, xorriyadda hadalka, iyo ku dhaqanka sharciga. Sannadkii 1967-kii, Soomaaliya waxay taariikhda qaaradda Afrika ku gashay baal dahab ah markii Madaxweyne Aadan Cadde uu si nabad iyo sharaf leh xilka ugu wareejiyay Cabdirashiid Cali Sharmaarke kaddib markii doorashada baarlamaanka lagaga guulaystay—waana hoggaamiyihii ugu horreeyay ee Afrikaan ah ee si nabad ah xukunka uga dega.\n\nDowladdii rayidka ahayd waxay la kulantay caqabado waaweyn oo ay ka mid ahaayeen dagaalkii xuduudda ee Itoobiya (1964), khilaafkii gobolka NFD ee Kenya, iyo doorashadii baarlamaanka ee Maarso 1969 oo ay ka qaybgaleen in ka badan 60 xisbi oo qabiil ku dhisnaa. Xaaladda siyaasadeed waxay qaraxday markii Madaxweyne Cabdirashiid Cali Sharmaarke lagu dilay magaalada Laascaanood 15-kii Oktoobar 1969, taas oo dhabbaha u xaartay afgambigii militariga.",
+          "highlights": [
+            "26 June 1960: Xorriyaddii Gobollada Waqooyi",
+            "1 July 1960: Xorriyaddii Koonfurta & Midowgii Jamhuuriyadda Soomaaliya",
+            "1967: Wareejintii xilka ee ugu horreysay ee nabad ah qaaradda Afrika",
+            "15 Oktoobar 1969: Dilkii Madaxweyne Cabdirashiid Cali Sharmaarke"
+          ],
+          "sections": [
+            {
+              "heading": "26 June & 1 July 1960: Xorriyaddii iyo Midowgii Taariikhiga ahaa",
+              "body": "Maalintii 26-kii June 1960, gobollada waqooyi (British Somaliland) ayaa xornimadooda ka qaatay Boqortooyada Ingiriiska, waxaana calanka buluugga ah ee xiddigta shanta gees leh laga taagay magaalada Hargeisa. Afar maalmood kaddib, 1-dii July 1960, gobollada koonfureed ayaa xoroobay, isla maalintaasna labada gobol waxay si shuruud la'aan ah oo walaaltinimo leh ugu midoobeen Jamhuuriyadda Soomaaliya. Aadan Cabdulle Cismaan (Aadan Cadde) ayaa loo doortay Madaxweynihii ugu horreeyay, Cabdirashiid Cali Sharmaarke waxaa loo magacaabay Ra'iisul Wasaare."
+            },
+            {
+              "heading": "Dimuqraadiyaddii Baarlamaaniga & Doorashadii Nabadgelyada ee 1967",
+              "body": "Muddo sagaal sano ah (1960–1969), Soomaaliya waxay tusaale u ahayd dimuqraadiyadda, xorriyadda hadalka, iyo ku dhaqanka sharciga. Sannadkii 1967-kii, Soomaaliya waxay taariikhda qaaradda Afrika ku gashay baal dahab ah markii Madaxweyne Aadan Cadde uu si nabad iyo sharaf leh xilka ugu wareejiyay Cabdirashiid Cali Sharmaarke kaddib markii doorashada baarlamaanka lagaga guulaystay—waana hoggaamiyihii ugu horreeyay ee Afrikaan ah ee si nabad ah xukunka uga dega."
+            },
+            {
+              "heading": "Caqabadihii & Dilkii Madaxweyne Sharmaarke (15 Oktoobar 1969)",
+              "body": "Dowladdii rayidka ahayd waxay la kulantay caqabado waaweyn oo ay ka mid ahaayeen dagaalkii xuduudda ee Itoobiya (1964), khilaafkii gobolka NFD ee Kenya, iyo doorashadii baarlamaanka ee Maarso 1969 oo ay ka qaybgaleen in ka badan 60 xisbi oo qabiil ku dhisnaa. Xaaladda siyaasadeed waxay qaraxday markii Madaxweyne Cabdirashiid Cali Sharmaarke lagu dilay magaalada Laascaanood 15-kii Oktoobar 1969, taas oo dhabbaha u xaartay afgambigii militariga."
+            }
+          ]
+        },
+        {
+          "stage_number": 7,
+          "period": "1969 – 1991",
+          "title": "Kacaankii Militariga iyo Xukunkii Maxamed Siyaad Barre",
+          "content": "Lix maalmood kaddib dilkii madaxweynaha, 21-kii Oktoobar 1969, ciidamada qalabka sida oo uu hoggaaminayay Sareeye Gaas Maxamed Siyaad Barre ayaa talada dalka kula wareegay afgambi aan dhiig ku daadan, iyagoo dalka u bixiyay Jamhuuriyadda Dimuqraadiga Soomaaliya. Sannadihii hore (1969–1976), dowladda kacaanku waxay gaartay guulo waaweyn oo taariikhi ah: qorista rasmiga ah ee farta Soomaaliga (21 Oktoobar 1972), ololihii ballaarnaa ee waxbarashada reer miyiga (1974–1975) ee kor u qaaday aqoon-qorista dalka, dhismaha waddooyinka waaweyn, dekedaha, warshadaha, iyo ciidan xooggan.\n\nSannadkii 1977-kii, Soomaaliya waxay dagaal la gashay Itoobiya si ay u soo celiso gobolka Soomaali Galbeed (Ogaden). Inkastoo ciidanka Xoogga Dalka Soomaaliyeed uu bilowgii gaaray guulo waaweyn oo uu xoreeyay inta badan dhulkaas, haddana Midowgii Soofiyeeti iyo Kuuba ayaa si lama filaan ah ula saftay Itoobiya iyagoo keenay hub casri ah iyo kumanaan askari. Guuldarradii milatari ee 1978-kii waxay keentay qaxooti malaayiin ah iyo burbur dhaqaale oo ba'an.\n\nKaddib afgambi milatari oo dhicisoobay sannadkii 1978-kii, talisku wuxuu bilaabay cabudhin iyo cadaadis siyaasadeed oo xooggan. Taas waxay dhalisay inay samaysmaan jabhado hubaysan sida SSDF, SNM (oo dagaallo qaraar ku gashay waqooyiga halkaas oo Hargeisa iyo Burco lagu burburiyay 1988-kii), USC, iyo SPM. Ugu dambayn, 26-kii Janaayo 1991, jabhaddii USC ayaa magaalada Muqdisho ka saartay Maxamed Siyaad Barre, taas oo soo afjartay 21 sano oo xukun milatari ah.",
+          "highlights": [
+            "21 Oktoobar 1969: Afgambigii Militariga ee Maxamed Siyaad Barre",
+            "1972: Qorista Farta Soomaaliga & Ololihii Waxbarashada Reer Miyiga",
+            "1977: Dagaalkii Xoraynta Ogaden iyo cawaaqibkiisii dhaqaale",
+            "26 Janaayo 1991: Dhicitaankii taliskii militariga"
+          ],
+          "sections": [
+            {
+              "heading": "Kacaankii 21-kii Oktoobar 1969 & Qorista Farta Soomaaliga (1972)",
+              "body": "Lix maalmood kaddib dilkii madaxweynaha, 21-kii Oktoobar 1969, ciidamada qalabka sida oo uu hoggaaminayay Sareeye Gaas Maxamed Siyaad Barre ayaa talada dalka kula wareegay afgambi aan dhiig ku daadan, iyagoo dalka u bixiyay Jamhuuriyadda Dimuqraadiga Soomaaliya. Sannadihii hore (1969–1976), dowladda kacaanku waxay gaartay guulo waaweyn oo taariikhi ah: qorista rasmiga ah ee farta Soomaaliga (21 Oktoobar 1972), ololihii ballaarnaa ee waxbarashada reer miyiga (1974–1975) ee kor u qaaday aqoon-qorista dalka, dhismaha waddooyinka waaweyn, dekedaha, warshadaha, iyo ciidan xooggan."
+            },
+            {
+              "heading": "Dagaalkii 1977 ee Ogaden & Burburkii Dhaqaalaha",
+              "body": "Sannadkii 1977-kii, Soomaaliya waxay dagaal la gashay Itoobiya si ay u soo celiso gobolka Soomaali Galbeed (Ogaden). Inkastoo ciidanka Xoogga Dalka Soomaaliyeed uu bilowgii gaaray guulo waaweyn oo uu xoreeyay inta badan dhulkaas, haddana Midowgii Soofiyeeti iyo Kuuba ayaa si lama filaan ah ula saftay Itoobiya iyagoo keenay hub casri ah iyo kumanaan askari. Guuldarradii milatari ee 1978-kii waxay keentay qaxooti malaayiin ah iyo burbur dhaqaale oo ba'an."
+            },
+            {
+              "heading": "Cadaadiskii Siyaasadeed, Jabhadihii Hubaysnaa & Dhicitaankii 1991",
+              "body": "Kaddib afgambi milatari oo dhicisoobay sannadkii 1978-kii, talisku wuxuu bilaabay cabudhin iyo cadaadis siyaasadeed oo xooggan. Taas waxay dhalisay inay samaysmaan jabhado hubaysan sida SSDF, SNM (oo dagaallo qaraar ku gashay waqooyiga halkaas oo Hargeisa iyo Burco lagu burburiyay 1988-kii), USC, iyo SPM. Ugu dambayn, 26-kii Janaayo 1991, jabhaddii USC ayaa magaalada Muqdisho ka saartay Maxamed Siyaad Barre, taas oo soo afjartay 21 sano oo xukun milatari ah."
+            }
+          ]
+        },
+        {
+          "stage_number": 8,
+          "period": "1991 – Maanta",
+          "title": "Burburkii Dowladnimada, Dagaalladii Sokeeye iyo Nidaamka Federaalka",
+          "content": "Kaddib bixitaankii Siyaad Barre sannadkii 1991-kii, jabhadihii hubaysnaa way ku heshiin waayeen dhismaha dowlad midaysan, taas oo dalka gelisay dagaallo sokeeye oo ba'an iyo macluushii 1991–1992 ee sababtay faragelintii ciidamada Qaramada Midoobay iyo Mareykanka (UNOSOM). Isla xilligaas, gobollada waqooyi waxay ku dhawaaqeen gooni-isu-taag iyagoo la baxay Somaliland (May 1991), halka gobollada waqooyi-bari ay dhiseen maamulka Puntland sannadkii 1998-kii.\n\nSannadkii 2000, shirkii Carta ee Jabuuti ayaa lagu dhisay Dowladdii Ku-meel-gaarka ahayd (TNG) iyadoo la qaatay nidaamka awood-qaybsiga 4.5, waxaana xigay shirkii Mbagathi (2004) ee lagu dhisay TFG. Sannadkii 2006-dii, Midowgii Maxkamadaha Islaamiga ayaa mideeyay koonfurta iyo bartamaha Soomaaliya ka hor inta aysan ciidamada Itoobiya soo gelin dalka, taas oo dhalisay kooxda Al-Shabaab oo muddo dheer caqabad ku ahayd amniga ilaa ciidamada Soomaaliya iyo Midowga Afrika (AMISOM) ay ka saareen Muqdisho sannadkii 2011-kii.\n\nBishii Agoosto 2012, Soomaaliya waxay ansixisay Dastuurka Ku-meel-gaarka ah, iyadoo u guurtay Jamhuuriyadda Federaalka Soomaaliya oo leh dowlad dhexe iyo dowlad-goboleedyo (Puntland, Jubaland, Koonfur Galbeed, Galmudug, Hirshabeelle). Sannadihii u dambeeyay (2023–2026), Soomaaliya waxay gaartay guulo taariikhi ah oo ay ka mid yihiin cafinta deymaha caalamiga ah (HIPC — in ka badan 4.5 bilyan oo doollar), qaadista cunaqabateyntii hubka ee Qaramada Midoobay (31 sano kaddib), ku biirista Ururka Bulshada Bariga Afrika (EAC), iyo u diyaargarowga doorashooyin qof iyo cod ah.",
+          "highlights": [
+            "1991–1998: Dagaalladii Sokeeye, Somaliland (1991) & Puntland (1998)",
+            "2000 & 2004: Shirarkii Carta (TNG) iyo Mbagathi (TFG)",
+            "Agoosto 2012: Ansixinta Dastuurka & Jamhuuriyadda Federaalka",
+            "2023–2026: Cafinta Deymaha (HIPC), Qaadista Cunaqabateynta & Ku Biirista EAC"
+          ],
+          "sections": [
+            {
+              "heading": "Burburkii 1991, Dagaalladii Sokeeye & Maamullada Gobollada",
+              "body": "Kaddib bixitaankii Siyaad Barre sannadkii 1991-kii, jabhadihii hubaysnaa way ku heshiin waayeen dhismaha dowlad midaysan, taas oo dalka gelisay dagaallo sokeeye oo ba'an iyo macluushii 1991–1992 ee sababtay faragelintii ciidamada Qaramada Midoobay iyo Mareykanka (UNOSOM). Isla xilligaas, gobollada waqooyi waxay ku dhawaaqeen gooni-isu-taag iyagoo la baxay Somaliland (May 1991), halka gobollada waqooyi-bari ay dhiseen maamulka Puntland sannadkii 1998-kii."
+            },
+            {
+              "heading": "Shirarkii Dib-u-heshiisiinta & Dowladaha Ku-meel-gaarka (2000–2012)",
+              "body": "Sannadkii 2000, shirkii Carta ee Jabuuti ayaa lagu dhisay Dowladdii Ku-meel-gaarka ahayd (TNG) iyadoo la qaatay nidaamka awood-qaybsiga 4.5, waxaana xigay shirkii Mbagathi (2004) ee lagu dhisay TFG. Sannadkii 2006-dii, Midowgii Maxkamadaha Islaamiga ayaa mideeyay koonfurta iyo bartamaha Soomaaliya ka hor inta aysan ciidamada Itoobiya soo gelin dalka, taas oo dhalisay kooxda Al-Shabaab oo muddo dheer caqabad ku ahayd amniga ilaa ciidamada Soomaaliya iyo Midowga Afrika (AMISOM) ay ka saareen Muqdisho sannadkii 2011-kii."
+            },
+            {
+              "heading": "Jamhuuriyadda Federaalka & Guulaha Casriga ah (2012–2026)",
+              "body": "Bishii Agoosto 2012, Soomaaliya waxay ansixisay Dastuurka Ku-meel-gaarka ah, iyadoo u guurtay Jamhuuriyadda Federaalka Soomaaliya oo leh dowlad dhexe iyo dowlad-goboleedyo (Puntland, Jubaland, Koonfur Galbeed, Galmudug, Hirshabeelle). Sannadihii u dambeeyay (2023–2026), Soomaaliya waxay gaartay guulo taariikhi ah oo ay ka mid yihiin cafinta deymaha caalamiga ah (HIPC — in ka badan 4.5 bilyan oo doollar), qaadista cunaqabateyntii hubka ee Qaramada Midoobay (31 sano kaddib), ku biirista Ururka Bulshada Bariga Afrika (EAC), iyo u diyaargarowga doorashooyin qof iyo cod ah."
+            }
+          ]
+        }
+      ]
+    },
+    "halgamaayaasha_gobannimo_doonka": {
+      "title": "Halgamaayaashii Gobannimo-doonka Soomaaliyeed",
+      "total_heroes": 5,
+      "heroes": [
+        {
+          "name": "Imaam Axmed Ibraahim Al-Qaazi (Imaam Axmed Gurey)",
+          "era": "1506 – 1543",
+          "biography": "Imaam Axmed Ibraahim Al-Qaazi (oo loo yaqaanay Imaam Axmed Gurey) wuxuu ahaa hoggaamiye milatari, caalim iyo amiirkii Saldanaddii Adal qarnigii 16aad. Wuxuu mideeyay qabaa'ilkii Soomaaliyeed iyo shucuubtii Muslimiinta ahayd ee Geeska Afrika, isagoo guulo taariikhi ah ka gaaray dagaallo waaweyn sannadihii 1529–1543.",
+          "highlights": [
+            "Dhashay qiyaastii 1506 deegaanka Saylac / Hubat ee Saldanaddii Adal",
+            "Mideeyay qabaa'ilkii Soomaaliyeed iyo Muslimiinta Geeska Afrika",
+            "Ku guulaystay Dagaalkii Shimbra Kure (1529) iyo gacan ku haynta dhulka sare ee Xabashida",
+            "Ku shahiiday Dagaalkii Wayna Daga 21-kii Febraayo 1543"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada, Barbaarinta & Cilmiga",
+              "body": "Imaam Axmed Ibraahim Al-Qaazi wuxuu dhashay qiyaastii sannadkii 1506-kii deegaanka Hubat ee u dhow Saylac iyo Harar oo ka tirsanaa Saldanaddii Adal. Waxaa loo bixiyay naanaysta 'Gurey' maadaama uu ahaa gacan-bidixle aad u xirfad badan adeegsiga seefta iyo fardaha. Yaraantiisii wuxuu ku barbaaray deegaan diini iyo cilmi leh, isagoo bartay Qur'aanka, fiqhiga, iyo tabaha dagaalka, waxaana lagu yaqaanay geesinimo, caddaalad iyo daacadnimo uu bulshada kula dhaqmi jiray."
+            },
+            {
+              "heading": "Hoggaaminta Saldanaddii Adal & Midnimada Bulshada",
+              "body": "Markii uu weynaaday, Saldanaddii Adal waxaa ka jiray khilaaf gudaha ah iyo cadaadis kaga imaanayay Boqortooyadii Xabashida. Imaam Axmed wuxuu xilka hoggaanka ciidanka iyo maamulka la wareegay isagoo dib u habeeyay nidaamka ciidanka, joojiyay khilaafkii gudaha, kuna guulaystay inuu hal calan hoostiisa isugu keeno qabaa'ilkii Soomaaliyeed, Canfarta, Harariyiinta iyo Muslimiinta Geeska Afrika. Wuxuu sidoo kale xoojiyay xiriirka diblomaasiyadeed iyo ganacsi ee dekadda Saylac iyo Boqortooyadii Cusmaaniyiinta."
+            },
+            {
+              "heading": "Dagaalkii Shimbra Kure & Guulihii Waaweynaa (1529–1542)",
+              "body": "Bishii Maarso 1529, Imaam Axmed Gurey wuxuu ciidankiisii ku hoggaamiyay Dagaalkii caanka ahaa ee Shimbra Kure, halkaas oo ay guul weyn kaga gaareen ciidankii Boqor Dawit II (Lebna Dengel). Intii u dhaxaysay 1529 ilaa 1542, ciidamada Imaamka waxay gacanta ku dhigeen inta badan dhulka sare ee Itoobiya — laga bilaabo Dawaro, Shawa, Amxaara ilaa Tigray. Xilligan waxaa diiwaangeliyay taariikhyahankii Shihaabuddiin (Carab Faqiih) kitaabkiisa caanka ah ee 'Futuh al-Habasha'."
+            },
+            {
+              "heading": "Soo Gelitaankii Bortuqiiska & Shahiidnimadii Wayna Daga (1543)",
+              "body": "Markii Boqortooyadii Xabashidu awoodi wayday inay keligeed iska difaacdo, waxay garab weydiisatay Boqortooyadii Bortuqiiska oo soo dirtay ciidan hubaysan oo uu hoggaaminayay Cristóvão da Gama (wiilkii Vasco da Gama) sannadkii 1541. Imaam Axmed wuxuu ka adkaaday ciidankii Bortuqiiska Dagaalkii Wofla (1542) halkaas oo lagu dilay Cristóvão da Gama. Hase yeeshee, 21-kii Febraayo 1543, Dagaalkii Wayna Daga ee u dhow Harada Tana, rasaas ay rideen ciidamadii isbahaysiga Xabashida iyo Bortuqiiska ayaa haleeshay Imaamka, halkaas ayuuna ku shahiiday isagoo safka hore ka dagaallamaya."
+            },
+            {
+              "heading": "Dhaxalka & Xusuusta Taariikhiga ah",
+              "body": "Imaam Axmed Gurey wuxuu weli yahay mid ka mid ah astaamaha ugu waaweyn ee geesinimada, midnimada iyo waddaniyadda Soomaaliyeed. Muqdisho waxaa laga taagay taallada caanka ah ee Imaam Axmed Gurey, magaciisana waxaa loogu magac daray dugsiyo, waddooyin iyo goobo taariikhi ah. Sheekadiisu waxay tusaale u tahay sida midnimada iyo hoggaanka hufani ay u beddeli karaan taariikhda gobol dhan."
+            }
+          ]
+        },
+        {
+          "name": "Sayid Maxamed Cabdulle Xasan",
+          "era": "1856 – 1920",
+          "biography": "Sayid Maxamed Cabdulle Xasan wuxuu ahaa aasaasihii iyo hoggaamiyihii Dhaqdhaqaaqii Daraawiishta (1899–1920), gabayaa weyn iyo caalim diimeed oo muddo 21 sano ah la dagaallamay gumeystayaashii Ingiriiska, Talyaaniga iyo Itoobiya.",
+          "highlights": [
+            "Dhashay 7-dii Abriil 1856 ceelka Sacmadeeqo (agagaarka Buuhoodle)",
+            "Aasaasay Dhaqdhaqaaqii Daraawiishta sannadkii 1899-kii",
+            "Dhisay qalcadaha taariikhiga ah ee Taleex (Silsiladda) iyo Eyl",
+            "Hoggaamiyay halgankii ugu dheeraa ee gumeysi-diidka qaaradda Afrika (21 sano)",
+            "Geeriyooday 21-kii Diseembar 1920 magaalada Iimey"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada, Barbaarinta & Safarkii Cilmiga",
+              "body": "Sayid Maxamed Cabdulle Xasan wuxuu ku dhashay 7-dii Abriil 1856-kii ceelka Sacmadeeqo oo u dhow Buuhoodle. Yaraantiisii wuxuu xifdiyay Qur'aanka Kariimka isagoo 11 jir ah, kaddibna wuxuu cilmiga diinta u raadsaday Xamar, Harar, Suudaan iyo Makka. Sannadkii 1894-kii wuxuu tegay Xajka, halkaas oo uu kula kulmay Sheekh Maxamed Saalax, wuxuuna ku soo laabtay Berbera sannadkii 1895-kii isagoo ah caalim diimeed oo ka damqaday gumeysiga iyo faafinta kirishtaannimada ee gumeystayaashu ka wadeen xeebaha Soomaaliya."
+            },
+            {
+              "heading": "Aasaaskii Daraawiishta & Bilowgii Halganka (1899)",
+              "body": "Sannadkii 1899-kii, markii gumeystayaashii Ingiriiska, Talyaaniga iyo Itoobiya ay qaybsadeen dhulka Soomaalida, Sayid Maxamed wuxuu ku dhawaaqay halgan hubaysan oo xorriyad-doon ah. Wuxuu aasaasay Dowladdii iyo Ciidankii Daraawiishta oo ka koobnaa dhallinyaro iyo odayaal ka kala yimid gobollada Soomaaliyeed. Daraawiishtu waxay lahaayeen nidaam maamul oo habaysan (Khusuusi), ciidan fardooley ah, iyo xeerar adag oo ku dhisan walaaltinimo iyo diidmada qabyaaladda."
+            },
+            {
+              "heading": "Dagaalladii Waaweynaa & Qalcaddii Taleex",
+              "body": "Intii u dhaxaysay 1900 ilaa 1920, Daraawiishtu waxay Ingiriiska iyo xulafadiisa kula galeen in ka badan 40 dagaal. Kuwa ugu caansan waxaa ka mid ahaa Dagaalkii Cagaarweyne (1903), Dagaalkii Daratoole, iyo Dagaalkii Dulmadoobe (1913) oo lagu dilay taliyihii Ingiriiska Richard Corfield — kaas oo Sayidku ka tiriyay gabayga caanka ah ee 'Koofil'. Si ay u yeeshaan xarun difaac oo adag, Daraawiishtu waxay dhiseen qalcado dhagax ah oo cajiib ah sida Silsiladda Taleex, Daawad, iyo Eyl."
+            },
+            {
+              "heading": "Suugaanta & Hoggaanka Gabayga",
+              "body": "Sayid Maxamed Cabdulle Xasan wuxuu ahaa afmaal iyo gabayaa aan laga daba hadlin. Wuxuu gabayga u adeegsaday sidii warbaahin iyo hub siyaasadeed oo uu ku mideynayay shacabka, ku dhiirrigelinayay ciidanka, uguna jawaabayay cadawga. Gabayadiisa sida 'Koofil', 'Xiin Finiin', 'Dardaaran' iyo 'Gudban' waxay ilaa maanta ka mid yihiin tiirarka ugu waaweyn ee suugaanta iyo taariikhda Af-Soomaaliga."
+            },
+            {
+              "heading": "Duqayntii Diyaaradaha (1920) & Geeridiisii",
+              "body": "Kaddib markii ciidamada dhulka ee Ingiriisku ku guul-darraysteen inay jebiyaan Daraawiishta, Boqortooyadii Ingiriisku waxay bilowgii 1920-kii markii ugu horreysay qaaradda Afrika u adeegsatay diyaarado dagaal (RAF) oo si arxan-darro ah u duqeeyay qalcaddii Taleex iyo xarumihii Daraawiishta. Sayidku wuxuu u guuray dhinaca galbeed ilaa uu gaaray Iimey, halkaas oo uu xanuun ugu geeriyooday 21-kii Diseembar 1920. Waxaa lagu xusuustaa inuu ahaa aabbaha halganka hubaysan ee gumeysi-diidka Soomaaliyeed."
+            }
+          ]
+        },
+        {
+          "name": "Sheekh Xasan Barsane",
+          "era": "1853 – 1928",
+          "biography": "Sheekh Xasan Barsane wuxuu ahaa caalim diimeed iyo hoggaamiye geesi ah oo koonfurta Soomaaliya (gaar ahaan Shabeellaha Dhexe) ka hoggaamiyay kacdoonkii hubaysnaa ee ka dhanka ahaa gumeysigii Faashiistaha Talyaaniga sannadihii 1920-meeyadii.",
+          "highlights": [
+            "Dhashay sannadkii 1853 tuulada Ubaadi ee gobolka Shabeellaha Dhexe",
+            "Diiday amarkii gumeysiga Talyaaniga ee hub-ka-dhigista iyo shaqada qasabka ah",
+            "Hoggaamiyay ciidan kumanaan ah dagaalladii Ceel-Buur, Buulo-Burte iyo Shabeellaha Dhexe",
+            "Lagu xiray xabsiga Muqdisho, halkaas oo uu ku geeriyooday 1928-kii"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada & Barashada Diinta",
+              "body": "Sheekh Xasan Nuur (oo caan ku ahaa Sheekh Xasan Barsane) wuxuu ku dhashay sannadkii 1853-kii tuulada Ubaadi ee gobolka Shabeellaha Dhexe. Wuxuu ka soo jeeday qoys culimo ah, wuxuuna yaraantiisii bartay Qur'aanka iyo culuumta Islaamka. Markii uu weynaaday wuxuu u safray Makka si uu u soo xajiyo uguna sii kordhisto cilmiga diinta, isagoo markii uu soo laabtay noqday hoggaamiye ruuxi ah oo si weyn looga qaddariyo dhulka Shabeelle."
+            },
+            {
+              "heading": "Diidmadii Gumeysiga Faashiistaha Talyaaniga",
+              "body": "Sannadkii 1923-kii markii Cesare Maria De Vecchi uu noqday badhasaabkii Faashiistaha Talyaaniga ee Koonfurta Soomaaliya, wuxuu soo saaray amarro adag oo shacabka hubka looga dhigayo, dhulka beeralayda ahna lagu boobayo iyadoo dadka lagu qasbayo shaqo addoonsi ah. Sheekh Xasan Barsane wuxuu u diray De Vecchi warqad taariikhi ah oo uu si cad ugu diiday amarkaas, isagoo u sheegay in aysan marnaba u hoggaansami doonin gumeysi dhulkooda ku soo duulay."
+            },
+            {
+              "heading": "Kacdoonkii Hubaysnaa & Dagaalladii Shabeellaha Dhexe",
+              "body": "Sheekh Xasan Barsane wuxuu abaabulay shirar wadatashi ah oo uu ku mideeyay beelaha iyo culimada deegaanka, isagoo dhisay ciidan geesiyaal ah oo difaaca gobolka. Sannadkii 1924-kii waxaa dhacay dagaallo qaraar oo u dhexeeyay ciidamadii Sheekha iyo ciidamada gumeysiga Talyaaniga oo watay hub culus iyo madaafiic. Inkasta oo ciidamada Sheekhu ay wateen hub fudud, haddana waxay muujiyeen adkaysi iyo geesinimo layaab leh oo khasaare gaarsiisay gumeystaha."
+            },
+            {
+              "heading": "Xariggii, Maxkamaddii & Shahiidnimadiisii (1928)",
+              "body": "Kaddib markii ciidamada Talyaanigu adeegsadeen awood ciidan oo xad-dhaaf ah oo ay gubeen tuulooyin badan si ay shacabka u cabsi-geliyaan, Sheekh Xasan Barsane waxaa gacanta ku dhigay gumeystaha isagoo loo taxaabay xabsi ku yaalla Muqdisho. Maxkamad gumeysi ayaa ku xukuntay xabsi daa'im. Wuxuu ku geeriyooday xabsiga Muqdisho sannadkii 1928-kii isagoo aan marnaba ka tanaasulin mabda'iisii gobannimo-doonka."
+            },
+            {
+              "heading": "Dhaxalka & Maamuuska Qaranka",
+              "body": "Sheekh Xasan Barsane waxaa loo aqoonsan yahay mid ka mid ah tiirarka ugu waaweyn ee halganka gumeysi-diidka Koonfurta Soomaaliya. Muqdisho waxaa loogu magac daray dugsiyo iyo goobo waxbarasho, taariikhdiisana waxaa lagu baraa jiilalka cusub tusaale u ah ku-dhaganaanta xorriyadda iyo sharafta diinta iyo dalka."
+            }
+          ]
+        },
+        {
+          "name": "Xaawo Cismaan (Xaawo Taako)",
+          "era": "Geeriyootay 1948",
+          "biography": "Xaawo Cismaan (Xaawo Taako) waxay ahayd haweeney waddaniyad ah oo ka tirsanayd ururkii SYL, taas oo 11-kii Janaayo 1948 ku shahiiday dibadbaxii taariikhiga ahaa ee Hanoolaato ee Muqdisho, iyadoo noqotay astaanta geesinimada haweenka Soomaaliyeed.",
+          "highlights": [
+            "Xubin firfircoon oo ka tirsanayd ururkii gobannimo-doonka ee SYL",
+            "Ka qayb gashay dibadbaxii taariikhiga ahaa ee Hanoolaato (11 Janaayo 1948)",
+            "Ku shahiiday Muqdisho iyadoo difaacaysa xuquuqda iyo xorriyadda shacabka",
+            "Astaanta koowaad ee halganka iyo geesinimada haweenka Soomaaliyeed"
+          ],
+          "sections": [
+            {
+              "heading": "Nolosheedii & Ku Biiritaankii Halganka SYL",
+              "body": "Xaawo Cismaan, oo shacabka Soomaaliyeed u yaqaannaan Xaawo Taako, waxay ku noolayd magaalada Muqdisho xilligii ay xoogaysanaysay dhaqdhaqaaqii gobannimo-doonka ee 1940-meeyadii. Waxay ku biirtay ururkii Somali Youth League (SYL), iyadoo ka mid ahayd haweenkii ugu horreeyay ee si muuqata uga qayb qaata abaabulka bulshada, wacyigelinta waddaniyadda, iyo taageerada dhallinyaradii u taagnayd madax-bannaanida Soomaaliya."
+            },
+            {
+              "heading": "Xaaladdii Siyaasadeed ee Janaayo 1948",
+              "body": "Kaddib Dagaalkii Labaad ee Adduunka, quwadihii adduunka (Mareykanka, Ingiriiska, Faransiiska iyo Midowgii Soofiyeeti) waxay Muqdisho u soo direen guddi xaqiiqo-raadin ah (Four Power Commission) si ay u ogaadaan rabitaanka shacabka Soomaaliyeed. Ururka SYL wuxuu dalbaday xorriyad degdeg ah iyo midnimada dhulka Soomaalida, halka kooxo taageersanaa Talyaanigu ay doonayeen in gumeysigii Talyaanigu dib u soo laabto."
+            },
+            {
+              "heading": "Dibadbaxii Hanoolaato & Geesinimadii 11-kii Janaayo 1948",
+              "body": "11-kii Janaayo 1948, kumanaan shacab Soomaaliyeed ah oo uu hoggaaminayay ururka SYL ayaa Muqdisho ka dhigay dibadbax nabadeed oo ballaaran oo loo bixiyay 'Hanoolaato' si ay guddiga caalamiga ah ugu muujiyaan inay diidan yihiin soo laabashada gumeysiga Talyaaniga. Kooxo hubaysan oo taageersanaa gumeysiga ayaa weerar ku qaaday shacabkii dibadbaxayay. Xaawo Taako waxay si geesinimo leh u dhex gashay goobta iyadoo dhiirrigelinaysa dhallinyarada kuna dhawaaqaysa hal-ku-dhigyada xorriyadda."
+            },
+            {
+              "heading": "Shahiidnimadeedii & Saamayntii Dhacdada",
+              "body": "Intii uu socday iska-horimaadkii 11-kii Janaayo 1948 ee u dhow xaruntii SYL ee Muqdisho, Xaawo Taako waxaa haleelay leeb (fallaar) iyo dhaawac culus iyadoo difaacaysa shacabka iyo calanka halganka, halkaas ayayna ku shahiiday. Geerideedu waxay ruxday quluubta dhammaan shacabka Soomaaliyeed, waxayna midaysay dadweynihii Muqdisho iyo gobollada kale, iyadoo adkaysay go'aankii ah in Soomaaliya ay noqoto dal xor ah."
+            },
+            {
+              "heading": "Taallada & Dhaxalka Haweenka Soomaaliyeed",
+              "body": "Xusuusta Xaawo Taako waxay noqotay calaamad u taagan doorka aan la illoobi karin ee haweenka Soomaaliyeed ku lahaayeen xorriyadda dalka. Bartamaha magaalada Muqdisho waxaa laga taagay Taallada caanka ah ee Xaawo Taako oo muujinaysa iyadoo gacanta ku haysa dhagax iyo ilmo, magaceedana waxaa loo bixiyay dugsiyo, ururro haween, iyo waddooyin badan."
+            }
+          ]
+        },
+        {
+          "name": "Cabdulqaadir Sheekh Saqaawuddiin & 13-kii Dhallinyaro ee SYL",
+          "era": "1943 – 1960",
+          "biography": "Cabdulqaadir Sheekh Saqaawuddiin iyo 12-kii dhallinyaro ee la aasaasay ururkii SYC/SYL 15-kii May 1943 waxay dhigeen aasaaska qarannimada casriga ah ee Soomaaliya, iyagoo horseeday xorriyaddii iyo midowgii 1-da July 1960.",
+          "highlights": [
+            "Aasaaseen Somali Youth Club (SYC) 15-kii May 1943 magaalada Muqdisho",
+            "Cabdulqaadir Sheekh Saqaawuddiin (guddoomiyihii 1aad) & Yaasiin Xaaji Cismaan (xoghayihii 1aad)",
+            "Sannadkii 1947 u beddeleen xisbi siyaasadeed oo qaran: Somali Youth League (SYL)",
+            "La dagaallameen qabyaaladda, kor u qaadeen waxbarashada, kuna guulaysteen xorriyadda 1960"
+          ],
+          "sections": [
+            {
+              "heading": "Fikraddii & Aasaaskii 15-kii May 1943",
+              "body": "Taariikhdu markay ahayd 15-kii May 1943, 13 dhallinyaro Soomaaliyeed ah oo uu fikirka lahaa Cabdulqaadir Sheekh Saqaawuddiin (oo ku dhashay Tiyeeglow, Bakool) ayaa ku kulmay magaalada Muqdisho, halkaas oo ay kaga dhawaaqeen aasaaska ururkii Somali Youth Club (SYC). Dhallinyaradaasi waxay ka kala yimaadeen gobollo iyo beelo kala duwan, waxayna ku heshiiyeen inay meesha ka saaraan qabyaaladda oo ay u midoobaan danta guud ee ummadda Soomaaliyeed."
+            },
+            {
+              "heading": "Magacyada 13-kii Aasaase ee SYL",
+              "body": "13-kii halgamaa ee taariikhda galay waxay kala ahaayeen: (1) Cabdulqaadir Sheekh Saqaawuddiin, (2) Yaasiin Xaaji Cismaan Sharmaarke, (3) Maxamed Xirsi Nuur (Siidii), (4) Xaaji Maxamed Xuseen, (5) Cismaan Geeddi Raage, (6) Dheere Xaaji Dheere, (7) Daahir Xaaji Cismaan (Dhegaweyne), (8) Cali Xasan Maslax (Berduuro), (9) Maxamed Cali Nuur, (10) Maxamed Faarax Hilowle, (11) Xaaji Maxamed Cabdullaahi (Xayeesi), (12) Huudow Macallin Cabdullaahi, iyo (13) Maxamed Cismaan Baarbe."
+            },
+            {
+              "heading": "Ujeeddooyinka & Istaraatiijiyadda Halganka",
+              "body": "Sannadkii 1947-kii ururku wuxuu isu beddelay xisbi siyaasadeed oo rasmi ah oo la yiraahdo Somali Youth League (SYL). Afarta tiir ee ugu waaweyn barnaamijka SYL waxay ahaayeen: (1) In la mideeyo dhammaan dadka Soomaaliyeed, (2) In laga hortago lagana ciribtiro qabyaaladda iyo kala qaybsanaanta, (3) In la dhiirrigeliyo waxbarashada casriga ah iyo barashada Af-Soomaaliga, iyo (4) In loo halgamo madax-bannaanida buuxda ee Soomaaliya iyadoo loo marayo dariiq nabadeed iyo diblomaasiyad caalami ah."
+            },
+            {
+              "heading": "Halgan Siyaasadeed & Diblomaasiyadda Qaramada Midoobay",
+              "body": "SYL waxay si degdeg ah xafiisyo uga furatay dhammaan gobollada Soomaaliya iyo deegaannada Soomaalidu degto. Wufuud ka socotay SYL sida Cabdullaahi Ciise Maxamuud waxay u safreen Qaramada Midoobay (New York) si ay caalamka uga dhaadhiciyaan in Soomaaliya la siiyo xorriyad. Halgan adag kaddib, Qaramada Midoobay waxay go'aamisay 10 sano oo xilli-wareejin ah (1950–1960), taas oo horseedday in SYL ku guulaysato doorashooyinkii baarlamaanka oo ay dhisto xukuumaddii daakhiliga ahayd 1956-kii."
+            },
+            {
+              "heading": "Midhihii Halganka: 1-dii July 1960 & Maalinta Dhallinyarada",
+              "body": "In kasta oo Cabdulqaadir Sheekh Saqaawuddiin iyo Yaasiin Xaaji Cismaan ay geeriyoodeen ka hor xorriyadda, riyadii iyo halgankii 13-kaas dhallinyaro wuxuu midho dhalay 26-kii Juun iyo 1-dii July 1960 markii ay midoobeen Waqooyi iyo Koonfur oo ay dhalatay Jamhuuriyadda Soomaaliya. Sannad kasta 15-ka May waxaa Soomaaliya oo dhan looga dabaaldegaa Maalinta Dhallinyarada Soomaaliyeed si loo maamuuso 13-kii SYL."
+            }
+          ]
+        }
+      ]
+    },
+    "madaxweynayaashii_soomaaliya": {
+      "title": "Madaxweynayaashii Soo Maray Soomaaliya (1960 – Maanta)",
+      "total_presidents": 10,
+      "presidents": [
+        {
+          "order": 1,
+          "name": "Aadan Cabdulle Cismaan (Aadan Cadde)",
+          "term": "1960 – 1967",
+          "highlights": [
+            "Dhalashada: 1908, Beledweyne (Gobolka Hiiraan)",
+            "Madaxweynihii 1aad ee Jamhuuriyadda Soomaaliya (1 July 1960 – 10 June 1967)",
+            "Hoggaamiyihii ugu horreeyay ee Afrikaan ah ee si nabad ah xilka u wareejiya (1967)",
+            "Geerida: 8 June 2007, Nairobi, Kenya (da'da 99 jir)"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada, Barbaarinta & Waxbarashada (1908–1943)",
+              "body": "Aadan Cabdulle Cismaan (Aadan Cadde) wuxuu ku dhashay magaalada Beledweyne ee gobolka Hiiraan sannadkii 1908-dii. Yaraantiisii wuxuu waxbarashadiisa Qur'aanka iyo aqoonta aasaasiga ah ku qaatay deegaankiisa, kaddibna wuxuu u soo guuray Muqdisho halkaas oo uu ka bartay maamulka, xisaabaadka, iyo afka Talyaaniga, isagoo ka shaqeeyay xafiisyada maamulka iyo ganacsiga."
+            },
+            {
+              "heading": "Halgankii SYL & Guddoomiyihii Baarlamaanka (1944–1960)",
+              "body": "Sannadkii 1944-kii ayuu ku biiray ururkii waddaniga ahaa ee SYL, wuxuuna si degdeg ah uga mid noqday hoggaamiyeyaasha ugu miisaanka culus isagoo hoggaaminayay laanta Beledweyne kaddibna noqday Guddoomiyaha guud ee SYL (1954–1956). Sannadkii 1956-kii waxaa loo doortay Guddoomiyaha Golaha Shacabka (Baarlamaankii ugu horreeyay ee Soomaaliya), wuxuuna door hoggaamineed ka qaatay diyaarinta dastuurka iyo midnimada gobollada waqooyi iyo koonfur."
+            },
+            {
+              "heading": "Madaxweynihii 1aad & Taariikhdii Dimuqraadiyadda (1960–1967)",
+              "body": "Maalintii 1-dii July 1960, markii ay midoobeen gobollada waqooyi iyo koonfur, Aadan Cadde waxaa loo doortay Madaxweynihii ugu horreeyay ee Jamhuuriyadda Soomaaliya. Intii uu xilka hayay (1960–1967), wuxuu dhidibbada u taagay hay'adaha dowladnimada, ku dhaqanka sharciga, iyo dimuqraadiyadda baarlamaaniga ah. Bishii June 1967, kaddib markii uu doorashada baarlamaanka kaga guulaystay Cabdirashiid Cali Sharmaarke, Aadan Cadde wuxuu si nabad, sharaf, iyo ixtiraam leh xilka ugu wareejiyay—isagoo noqday hoggaamiyihii ugu horreeyay qaaradda Afrika ee si dimuqraadi ah xukunka uga dega."
+            },
+            {
+              "heading": "Noloshii Xilka Kaddib & Geeridiisa (1967–2007)",
+              "body": "Xilka kaddib, Aadan Cadde wuxuu ku noolaa nolol deggan isagoo beeraleey ka noqday degmada Janaale ee Shabeellaha Hoose. Sannadkii 1990-kii wuxuu ka mid ahaa odayaashii saxiixay baaqii Manifesto ee lagu dalbanayay dib-u-heshiisiin qaran, taas oo muddo gaaban loogu xiray. Wuxuu ku geeriyooday isbitaal ku yaalla magaalada Nairobi ee dalka Kenya taariikhdu markay ahayd 8-dii June 2007 isagoo jira 99 sano, waxaana loo sameeyay aas qaran iyadoo loogu magac daray Garoonka Caalamiga ah ee Aadan Cadde ee Muqdisho."
+            }
+          ],
+          "biography": "Aadan Cabdulle Cismaan (Aadan Cadde) wuxuu ku dhashay magaalada Beledweyne ee gobolka Hiiraan sannadkii 1908-dii. Yaraantiisii wuxuu waxbarashadiisa Qur'aanka iyo aqoonta aasaasiga ah ku qaatay deegaankiisa, kaddibna wuxuu u soo guuray Muqdisho halkaas oo uu ka bartay maamulka, xisaabaadka, iyo afka Talyaaniga, isagoo ka shaqeeyay xafiisyada maamulka iyo ganacsiga.\n\nSannadkii 1944-kii ayuu ku biiray ururkii waddaniga ahaa ee SYL, wuxuuna si degdeg ah uga mid noqday hoggaamiyeyaasha ugu miisaanka culus isagoo hoggaaminayay laanta Beledweyne kaddibna noqday Guddoomiyaha guud ee SYL (1954–1956). Sannadkii 1956-kii waxaa loo doortay Guddoomiyaha Golaha Shacabka (Baarlamaankii ugu horreeyay ee Soomaaliya), wuxuuna door hoggaamineed ka qaatay diyaarinta dastuurka iyo midnimada gobollada waqooyi iyo koonfur.\n\nMaalintii 1-dii July 1960, markii ay midoobeen gobollada waqooyi iyo koonfur, Aadan Cadde waxaa loo doortay Madaxweynihii ugu horreeyay ee Jamhuuriyadda Soomaaliya. Intii uu xilka hayay (1960–1967), wuxuu dhidibbada u taagay hay'adaha dowladnimada, ku dhaqanka sharciga, iyo dimuqraadiyadda baarlamaaniga ah. Bishii June 1967, kaddib markii uu doorashada baarlamaanka kaga guulaystay Cabdirashiid Cali Sharmaarke, Aadan Cadde wuxuu si nabad, sharaf, iyo ixtiraam leh xilka ugu wareejiyay—isagoo noqday hoggaamiyihii ugu horreeyay qaaradda Afrika ee si dimuqraadi ah xukunka uga dega.\n\nXilka kaddib, Aadan Cadde wuxuu ku noolaa nolol deggan isagoo beeraleey ka noqday degmada Janaale ee Shabeellaha Hoose. Sannadkii 1990-kii wuxuu ka mid ahaa odayaashii saxiixay baaqii Manifesto ee lagu dalbanayay dib-u-heshiisiin qaran, taas oo muddo gaaban loogu xiray. Wuxuu ku geeriyooday isbitaal ku yaalla magaalada Nairobi ee dalka Kenya taariikhdu markay ahayd 8-dii June 2007 isagoo jira 99 sano, waxaana loo sameeyay aas qaran iyadoo loogu magac daray Garoonka Caalamiga ah ee Aadan Cadde ee Muqdisho."
+        },
+        {
+          "order": 2,
+          "name": "Cabdirashiid Cali Sharmaarke",
+          "term": "1967 – 1969",
+          "highlights": [
+            "Dhalashada: 16 Oktoobar 1919, Xarardheere (Gobolka Mudug)",
+            "Ra'iisul Wasaarihii 1aad ee Soomaaliya (1960–1964)",
+            "Madaxweynihii 2aad ee Soomaaliya (10 June 1967 – 15 Oktoobar 1969)",
+            "Geerida: 15 Oktoobar 1969, Laascaanood (toogasho lagu dilay)"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada & Waxbarashada Sare (1919–1958)",
+              "body": "Cabdirashiid Cali Sharmaarke wuxuu ku dhashay degmada Xarardheere ee gobolka Mudug taariikhdu markay ahayd 16-kii Oktoobar 1919. Wuxuu waxbarashada Qur'aanka iyo dugsiga hoose ku qaatay Muqdisho, isagoo 1943-kii ku biiray ururkii SYL. Kaddib markii uu dhammeeyay dugsiga maamulka ee Muqdisho, wuxuu waxbarasho sare u aaday dalka Talyaaniga isagoo 1958-kii shahaadada PhD ee cilmiga siyaasadda ka qaatay Jaamacadda La Sapienza ee magaalada Roma."
+            },
+            {
+              "heading": "Ra'iisul Wasaarihii 1aad ee Soomaaliya (1960–1964)",
+              "body": "Markii Soomaaliya xornimada qaadatay 1-dii July 1960, Madaxweyne Aadan Cadde wuxuu Cabdirashiid Cali Sharmaarke u magacaabay Ra'iisul Wasaarihii ugu horreeyay ee Jamhuuriyadda Soomaaliya. Intii uu xilka hayay (1960–1964), wuxuu si xooggan u difaacay qadiyadda midnimada shanta Soomaaliyeed, wuxuuna xiriir diblomaasiyadeed oo xooggan la sameeyay waddamada reer Galbeedka, Midowgii Soofiyeeti, Shiinaha, iyo dalalka Carabta."
+            },
+            {
+              "heading": "Madaxweynihii 2aad & Geeridiisii Naxdinta Lahayd (1967–1969)",
+              "body": "Bishii June 1967, baarlamaanka Soomaaliya ayaa Cabdirashiid Cali Sharmaarke u doortay Madaxweynaha labaad ee dalka, isagoo Ra'iisul Wasaare u magacaabay Maxamed Xaaji Ibraahim Cigaal. Nasiib darro, xilli uu booqasho ku marayay gobollada waqooyi si uu u eego xaaladda abaaraha, waxaa toogasho ku dilay mid ka mid ah ilaaladiisa magaalada Laascaanood taariikhdu markay ahayd 15-kii Oktoobar 1969 isagoo jira 49 sano. Dilkiisii wuxuu gilgilay dalka, lix maalmood kaddibna waxaa dhacay afgambigii militariga."
+            }
+          ],
+          "biography": "Cabdirashiid Cali Sharmaarke wuxuu ku dhashay degmada Xarardheere ee gobolka Mudug taariikhdu markay ahayd 16-kii Oktoobar 1919. Wuxuu waxbarashada Qur'aanka iyo dugsiga hoose ku qaatay Muqdisho, isagoo 1943-kii ku biiray ururkii SYL. Kaddib markii uu dhammeeyay dugsiga maamulka ee Muqdisho, wuxuu waxbarasho sare u aaday dalka Talyaaniga isagoo 1958-kii shahaadada PhD ee cilmiga siyaasadda ka qaatay Jaamacadda La Sapienza ee magaalada Roma.\n\nMarkii Soomaaliya xornimada qaadatay 1-dii July 1960, Madaxweyne Aadan Cadde wuxuu Cabdirashiid Cali Sharmaarke u magacaabay Ra'iisul Wasaarihii ugu horreeyay ee Jamhuuriyadda Soomaaliya. Intii uu xilka hayay (1960–1964), wuxuu si xooggan u difaacay qadiyadda midnimada shanta Soomaaliyeed, wuxuuna xiriir diblomaasiyadeed oo xooggan la sameeyay waddamada reer Galbeedka, Midowgii Soofiyeeti, Shiinaha, iyo dalalka Carabta.\n\nBishii June 1967, baarlamaanka Soomaaliya ayaa Cabdirashiid Cali Sharmaarke u doortay Madaxweynaha labaad ee dalka, isagoo Ra'iisul Wasaare u magacaabay Maxamed Xaaji Ibraahim Cigaal. Nasiib darro, xilli uu booqasho ku marayay gobollada waqooyi si uu u eego xaaladda abaaraha, waxaa toogasho ku dilay mid ka mid ah ilaaladiisa magaalada Laascaanood taariikhdu markay ahayd 15-kii Oktoobar 1969 isagoo jira 49 sano. Dilkiisii wuxuu gilgilay dalka, lix maalmood kaddibna waxaa dhacay afgambigii militariga."
+        },
+        {
+          "order": 3,
+          "name": "Maxamed Siyaad Barre",
+          "term": "1969 – 1991",
+          "highlights": [
+            "Dhalashada: 6 Oktoobar 1919, Shilabo / Garbahaarey",
+            "Taliyihii Ciidanka Xoogga Dalka & Hoggaamiyihii Kacaanka 21 Oktoobar 1969",
+            "Hirgeliyay Qorista Farta Soomaaliga (1972) & Ololihii Waxbarashada",
+            "Geerida: 2 Janaayo 1995, Lagos, Nigeria (da'da 75 jir)"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada & Shaqadii Ciidanka (1919–1969)",
+              "body": "Maxamed Siyaad Barre wuxuu dhashay sannadkii 1919-kii (waana wiil ku barbaaray nolol reer guuraa ah kaddib markii waalidkiis geeriyoodeen isagoo yar). Sannadihii 1940-meeyadii ayuu ku biiray ciidanka booliiska ee maamulkii Ingiriiska iyo kaddibna Talyaaniga, isagoo waxbarasho milatari ku soo qaatay dalka Talyaaniga. Markii Soomaaliya xoroobay 1960-kii, wuxuu noqday Ku-xigeenka Taliyaha Ciidanka Xoogga Dalka, sannadkii 1965-tiina wuxuu noqday Taliyaha guud ee ciidanka (Sareeye Gaas)."
+            },
+            {
+              "heading": "Kacaankii 1969, Qorista Farta & Guulihii Hore (1969–1977)",
+              "body": "Taariikhdu markay ahayd 21-kii Oktoobar 1969, lix maalmood kaddib dilkii Madaxweyne Sharmaarke, Maxamed Siyaad Barre iyo saraakiisha ciidanka ayaa talada la wareegay. Sannadihii hore xukunkiisu wuxuu hirgeliyay qorista farta Soomaaliga (1972), ololihii horumarinta reer miyiga (1974–1975), dhismaha waddooyinka iyo kaabayaasha dhaqaalaha, iyo ku biirista Jaamacadda Carabta (1974)."
+            },
+            {
+              "heading": "Dagaalkii 1977, Kacdoonnadii & Geeridiisa (1977–1995)",
+              "body": "Guuldarradii Dagaalkii 1977 ee Itoobiya, burburkii dhaqaalaha, iyo kelitalisnimada sii korortay ayaa dhalisay jabhado hubaysan (SSDF, SNM, USC, SPM) kuwaas oo dagaallo qaraar kula galay dowladda ilaa 26-kii Janaayo 1991 laga saaray magaalada Muqdisho. Kaddib muddo uu ku sugnaa gobolka Gedo iyo Kenya, wuxuu magangelyo siyaasadeed u aaday dalka Nigeria, halkaas oo uu ku geeriyooday magaalada Lagos taariikhdu markay ahayd 2-dii Janaayo 1995 isagoo jira 75 sano, waxaana lagu aasay Garbahaarey."
+            }
+          ],
+          "biography": "Maxamed Siyaad Barre wuxuu dhashay sannadkii 1919-kii (waana wiil ku barbaaray nolol reer guuraa ah kaddib markii waalidkiis geeriyoodeen isagoo yar). Sannadihii 1940-meeyadii ayuu ku biiray ciidanka booliiska ee maamulkii Ingiriiska iyo kaddibna Talyaaniga, isagoo waxbarasho milatari ku soo qaatay dalka Talyaaniga. Markii Soomaaliya xoroobay 1960-kii, wuxuu noqday Ku-xigeenka Taliyaha Ciidanka Xoogga Dalka, sannadkii 1965-tiina wuxuu noqday Taliyaha guud ee ciidanka (Sareeye Gaas).\n\nTaariikhdu markay ahayd 21-kii Oktoobar 1969, lix maalmood kaddib dilkii Madaxweyne Sharmaarke, Maxamed Siyaad Barre iyo saraakiisha ciidanka ayaa talada la wareegay. Sannadihii hore xukunkiisu wuxuu hirgeliyay qorista farta Soomaaliga (1972), ololihii horumarinta reer miyiga (1974–1975), dhismaha waddooyinka iyo kaabayaasha dhaqaalaha, iyo ku biirista Jaamacadda Carabta (1974).\n\nGuuldarradii Dagaalkii 1977 ee Itoobiya, burburkii dhaqaalaha, iyo kelitalisnimada sii korortay ayaa dhalisay jabhado hubaysan (SSDF, SNM, USC, SPM) kuwaas oo dagaallo qaraar kula galay dowladda ilaa 26-kii Janaayo 1991 laga saaray magaalada Muqdisho. Kaddib muddo uu ku sugnaa gobolka Gedo iyo Kenya, wuxuu magangelyo siyaasadeed u aaday dalka Nigeria, halkaas oo uu ku geeriyooday magaalada Lagos taariikhdu markay ahayd 2-dii Janaayo 1995 isagoo jira 75 sano, waxaana lagu aasay Garbahaarey."
+        },
+        {
+          "order": 4,
+          "name": "Cali Mahdi Maxamed",
+          "term": "1991 – 1997",
+          "highlights": [
+            "Dhalashada: 1 Janaayo 1939, Jowhar (Shabeellaha Dhexe)",
+            "Xildhibaan Baarlamaan (1969) & Ganacsade caan ah (Hotel Maka Al-Mukarama)",
+            "Madaxweynihii 4aad ee Ku-meel-gaarka (Janaayo 1991 – 1997)",
+            "Geerida: 10 Maarso 2021, Nairobi, Kenya (da'da 82 jir)"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada, Ganacsiga & Siyaasadda Hore (1939–1990)",
+              "body": "Cali Mahdi Maxamed wuxuu ku dhashay degmada Jowhar ee gobolka Shabeellaha Dhexe 1-dii Janaayo 1939. Wuxuu wax ku bartay Muqdisho iyo Qaahira (Masar), wuxuuna sannadkii 1969-kii noqday xildhibaankii ugu da'da yaraa ee baarlamaanka Soomaaliya. Xilligii dowladdii militariga wuxuu noqday ganacsade waaweyn oo dhisay Hoteelka caanka ah ee Maka Al-Mukarama, isagoo 1990-kii ka mid ahaa aasaasayaashii baaqii Manifesto ee dib-u-heshiisiinta."
+            },
+            {
+              "heading": "Madaxweynaha Ku-meel-gaarka & Caqabadihii 1990-meeyada (1991–1997)",
+              "body": "Isla markii uu dhacay taliskii Siyaad Barre bishii Janaayo 1991, garab ka mid ah ururkii USC ayaa Cali Mahdi u doortay Madaxweynaha ku-meel-gaarka ah, taas oo markii dambe lagu xaqiijiyay shirkii Jabuuti (July 1991). Xukunkiisu wuxuu ku soo beegmay xilli adag oo khilaaf hubaysan u dhexeeyay garabyadii USC (isaga iyo Jeneraal Maxamed Faarax Caydiid), taas oo keentay in dowladdiisu awoodi weydo inay maamusho guud ahaan dalka inkastoo uu ka qaybgalay shirar badan oo nabadeyn ah."
+            },
+            {
+              "heading": "Noloshii Dambe & Geeridiisa (2000–2021)",
+              "body": "Sannadkii 2000 wuxuu taageeray shirkii Carta ee Jabuuti, wuxuuna 2007-dii guddoomiyay shirkii dib-u-heshiisiinta qaran ee Muqdisho. Cali Mahdi Maxamed wuxuu ku geeriyooday magaalada Nairobi ee dalka Kenya taariikhdu markay ahayd 10-kii Maarso 2021 isagoo jira 82 sano, waxaana meydkiisa la keenay Muqdisho iyadoo loo sameeyay aas qaran."
+            }
+          ],
+          "biography": "Cali Mahdi Maxamed wuxuu ku dhashay degmada Jowhar ee gobolka Shabeellaha Dhexe 1-dii Janaayo 1939. Wuxuu wax ku bartay Muqdisho iyo Qaahira (Masar), wuxuuna sannadkii 1969-kii noqday xildhibaankii ugu da'da yaraa ee baarlamaanka Soomaaliya. Xilligii dowladdii militariga wuxuu noqday ganacsade waaweyn oo dhisay Hoteelka caanka ah ee Maka Al-Mukarama, isagoo 1990-kii ka mid ahaa aasaasayaashii baaqii Manifesto ee dib-u-heshiisiinta.\n\nIsla markii uu dhacay taliskii Siyaad Barre bishii Janaayo 1991, garab ka mid ah ururkii USC ayaa Cali Mahdi u doortay Madaxweynaha ku-meel-gaarka ah, taas oo markii dambe lagu xaqiijiyay shirkii Jabuuti (July 1991). Xukunkiisu wuxuu ku soo beegmay xilli adag oo khilaaf hubaysan u dhexeeyay garabyadii USC (isaga iyo Jeneraal Maxamed Faarax Caydiid), taas oo keentay in dowladdiisu awoodi weydo inay maamusho guud ahaan dalka inkastoo uu ka qaybgalay shirar badan oo nabadeyn ah.\n\nSannadkii 2000 wuxuu taageeray shirkii Carta ee Jabuuti, wuxuuna 2007-dii guddoomiyay shirkii dib-u-heshiisiinta qaran ee Muqdisho. Cali Mahdi Maxamed wuxuu ku geeriyooday magaalada Nairobi ee dalka Kenya taariikhdu markay ahayd 10-kii Maarso 2021 isagoo jira 82 sano, waxaana meydkiisa la keenay Muqdisho iyadoo loo sameeyay aas qaran."
+        },
+        {
+          "order": 5,
+          "name": "Cabdiqaasim Salaad Xasan",
+          "term": "2000 – 2004",
+          "highlights": [
+            "Dhalashada: 1 Janaayo 1941, Dhuusamareeb (Galguduud)",
+            "Wasiir soo qabtay xilal badan (Arrimaha Gudaha, Warfaafinta, Dhallinyarada)",
+            "Madaxweynihii 5aad & Madaxweynihii 1aad ee TNG (Shirkii Carta, 2000)",
+            "Xaaladda Maanta: Nool, ku nool Qaahira, Masar"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada, Waxbarashada & Xilalkii Wasiirnimo (1941–1991)",
+              "body": "Cabdiqaasim Salaad Xasan wuxuu ku dhashay degmada Dhuusamareeb ee gobolka Galguduud sannadkii 1941-kii. Wuxuu waxbarashadiisa jaamacadeed ee cilmiga Bayoolojiga (Biology) ku soo qaatay Jaamacadda Moscow ee Midowgii Soofiyeeti (1965). Kaddib markii uu dalka ku soo noqday, wuxuu muddo dheer ka soo shaqeeyay dowladdii dhexe isagoo soo noqday Wasiirka Warshadaha, Wasiirka Warfaafinta, Wasiirka Dhallinyarada iyo Ciyaaraha, iyo Wasiirka Arrimaha Gudaha (1989–1991)."
+            },
+            {
+              "heading": "Shirkii Carta & Dowladdii TNG (2000–2004)",
+              "body": "Kaddib toban sano oo Soomaaliya dowlad la'aan ahayd, shirkii taariikhiga ahaa ee Carta (Jabuuti) ayaa bishii Agoosto 2000 Cabdiqaasim Salaad Xasan u doortay Madaxweynaha Dowladdii Ku-meel-gaarka ahayd (TNG). Wuxuu dib u soo nooleeyay calanka, kursiga Qaramada Midoobay, Midowga Afrika, iyo Jaamacadda Carabta ee Soomaaliya, isagoo dalka ku soo laabtay Muqdisho inkastoo uu caqabado xooggan kala kulmay hoggaamiye-kooxeedyadii xilligaas."
+            },
+            {
+              "heading": "Noloshii Xilka Kaddib (2004–Maanta)",
+              "body": "Markii muddo-xileedkiisu dhammaaday sannadkii 2004-tii, wuxuu si nabad ah xilka ugu wareejiyay Cabdullaahi Yuusuf Axmed. Cabdiqaasim Salaad Xasan waa nool yahay wuxuuna ku nool yahay magaalada Qaahira ee dalka Masar, isagoo mar walba baaqyo nabadeed iyo talooyin qaran u dira shacabka Soomaaliyeed."
+            }
+          ],
+          "biography": "Cabdiqaasim Salaad Xasan wuxuu ku dhashay degmada Dhuusamareeb ee gobolka Galguduud sannadkii 1941-kii. Wuxuu waxbarashadiisa jaamacadeed ee cilmiga Bayoolojiga (Biology) ku soo qaatay Jaamacadda Moscow ee Midowgii Soofiyeeti (1965). Kaddib markii uu dalka ku soo noqday, wuxuu muddo dheer ka soo shaqeeyay dowladdii dhexe isagoo soo noqday Wasiirka Warshadaha, Wasiirka Warfaafinta, Wasiirka Dhallinyarada iyo Ciyaaraha, iyo Wasiirka Arrimaha Gudaha (1989–1991).\n\nKaddib toban sano oo Soomaaliya dowlad la'aan ahayd, shirkii taariikhiga ahaa ee Carta (Jabuuti) ayaa bishii Agoosto 2000 Cabdiqaasim Salaad Xasan u doortay Madaxweynaha Dowladdii Ku-meel-gaarka ahayd (TNG). Wuxuu dib u soo nooleeyay calanka, kursiga Qaramada Midoobay, Midowga Afrika, iyo Jaamacadda Carabta ee Soomaaliya, isagoo dalka ku soo laabtay Muqdisho inkastoo uu caqabado xooggan kala kulmay hoggaamiye-kooxeedyadii xilligaas.\n\nMarkii muddo-xileedkiisu dhammaaday sannadkii 2004-tii, wuxuu si nabad ah xilka ugu wareejiyay Cabdullaahi Yuusuf Axmed. Cabdiqaasim Salaad Xasan waa nool yahay wuxuuna ku nool yahay magaalada Qaahira ee dalka Masar, isagoo mar walba baaqyo nabadeed iyo talooyin qaran u dira shacabka Soomaaliyeed."
+        },
+        {
+          "order": 6,
+          "name": "Cabdullaahi Yuusuf Axmed",
+          "term": "2004 – 2008",
+          "highlights": [
+            "Dhalashada: 15 Diseembar 1934, Gaalkacyo (Gobolka Mudug)",
+            "Aasaasihii & Madaxweynihii 1aad ee Puntland (1998–2004)",
+            "Madaxweynihii 6aad & Madaxweynihii 1aad ee TFG (2004–2008)",
+            "Geerida: 23 Maarso 2012, Abu Dhabi, UAE (da'da 77 jir)"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada, Ciidanka & Halgankii Siyaasadeed (1934–1998)",
+              "body": "Cabdullaahi Yuusuf Axmed wuxuu ku dhashay magaalada Gaalkacyo ee gobolka Mudug 15-kii Diseembar 1934. Wuxuu ku biiray ciidanka Soomaaliya sannadkii 1950-kii, isagoo tababar sarkaalnimo ku soo qaatay Talyaaniga iyo Midowgii Soofiyeeti, wuxuuna ka qaybgalay dagaalladii 1964 iyo 1977 (isagoo gaaray darajada Korneyl). Sannadkii 1978-kii wuxuu aasaasay jabhaddii SSDF, waxaana 1998-kii loo doortay Madaxweynihii ugu horreeyay ee maamul-goboleedka Puntland."
+            },
+            {
+              "heading": "Dowladdii Federaalka Ku-meel-gaarka ee TFG (2004–2008)",
+              "body": "Bishii Oktoobar 2004, shirkii Mbagathi ee dalka Kenya ayaa Cabdullaahi Yuusuf Axmed u doortay Madaxweynaha Dowladda Federaalka Ku-meel-gaarka ah (TFG). Intii uu xilka hayay wuxuu ku guulaystay inuu dowladda u soo raro gudaha dalka (Jowhar, Baydhabo, iyo ugu dambayn Muqdisho), inkastoo xilligiisii ay dhaceen dagaallo culus oo u dhexeeyay dowladda iyo Midowgii Maxkamadaha Islaamiga. Bishii Diseembar 2008 wuxuu si iskii ah isaga casilay xilka madaxweynaha."
+            },
+            {
+              "heading": "Noloshii Dambe & Geeridiisa (2008–2012)",
+              "body": "Is-casilaaddiisii kaddib wuxuu ku noolaa Yemen iyo Imaaraadka Carabta isagoo qoray buuggiisii taariikhiga ahaa ee 'Halgan iyo Hagardaamo'. Cabdullaahi Yuusuf Axmed wuxuu ku geeriyooday isbitaal ku yaalla Abu Dhabi 23-kii Maarso 2012 isagoo jira 77 sano, waxaana loo sameeyay aas qaran iyadoo lagu aasay magaalada Gaalkacyo."
+            }
+          ],
+          "biography": "Cabdullaahi Yuusuf Axmed wuxuu ku dhashay magaalada Gaalkacyo ee gobolka Mudug 15-kii Diseembar 1934. Wuxuu ku biiray ciidanka Soomaaliya sannadkii 1950-kii, isagoo tababar sarkaalnimo ku soo qaatay Talyaaniga iyo Midowgii Soofiyeeti, wuxuuna ka qaybgalay dagaalladii 1964 iyo 1977 (isagoo gaaray darajada Korneyl). Sannadkii 1978-kii wuxuu aasaasay jabhaddii SSDF, waxaana 1998-kii loo doortay Madaxweynihii ugu horreeyay ee maamul-goboleedka Puntland.\n\nBishii Oktoobar 2004, shirkii Mbagathi ee dalka Kenya ayaa Cabdullaahi Yuusuf Axmed u doortay Madaxweynaha Dowladda Federaalka Ku-meel-gaarka ah (TFG). Intii uu xilka hayay wuxuu ku guulaystay inuu dowladda u soo raro gudaha dalka (Jowhar, Baydhabo, iyo ugu dambayn Muqdisho), inkastoo xilligiisii ay dhaceen dagaallo culus oo u dhexeeyay dowladda iyo Midowgii Maxkamadaha Islaamiga. Bishii Diseembar 2008 wuxuu si iskii ah isaga casilay xilka madaxweynaha.\n\nIs-casilaaddiisii kaddib wuxuu ku noolaa Yemen iyo Imaaraadka Carabta isagoo qoray buuggiisii taariikhiga ahaa ee 'Halgan iyo Hagardaamo'. Cabdullaahi Yuusuf Axmed wuxuu ku geeriyooday isbitaal ku yaalla Abu Dhabi 23-kii Maarso 2012 isagoo jira 77 sano, waxaana loo sameeyay aas qaran iyadoo lagu aasay magaalada Gaalkacyo."
+        },
+        {
+          "order": 7,
+          "name": "Shariif Sheekh Axmed",
+          "term": "2009 – 2012",
+          "highlights": [
+            "Dhalashada: 25 July 1964, Mahadaay (Shabeellaha Dhexe)",
+            "Guddoomiyihii Midowgii Maxkamadaha Islaamiga (2006)",
+            "Madaxweynihii 7aad (2009–2012): Ansixinta Dastuurka Federaalka & Saaristii Al-Shabaab ee Muqdisho (2011)",
+            "Xaaladda Maanta: Nool, hoggaamiye siyaasadeed oo firfircoon"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada, Waxbarashada & Midowgii Maxkamadaha (1964–2008)",
+              "body": "Shariif Sheekh Axmed wuxuu ku dhashay degmada Mahadaay ee gobolka Shabeellaha Dhexe taariikhdu markay ahayd 25-kii July 1964. Wuxuu waxbarashadiisa jaamacadeed ee sharciga iyo juquraafiga ku soo qaatay dalalka Suudaan (Jaamacadda Kordofan) iyo Liibiya (Jaamacadda Open University of Tripoli). Kaddib markii uu ku soo noqday dalka wuxuu macallin ka noqday Jowhar, wuxuuna 2006-dii noqday Guddoomiyihii Midowgii Maxkamadaha Islaamiga."
+            },
+            {
+              "heading": "Madaxweynihii 7aad & Dhammaadkii Ku-meel-gaarka (2009–2012)",
+              "body": "Bishii Janaayo 2009, shirkii dib-u-heshiisiinta Jabuuti ayaa Shariif Sheekh Axmed u doortay Madaxweynaha 7aad ee Soomaaliya. Intii uu xilka hayay, ciidamada dowladda iyo kuwa Midowga Afrika (AMISOM) waxay kooxda Al-Shabaab ka saareen magaalada Muqdisho sannadkii 2011-kii. Wuxuu ku guulaystay inuu soo gebagebeeyo xilligii ku-meel-gaarka, isagoo dalka gaarsiiyay ansixinta Dastuurka Federaalka (Agoosto 2012) iyo doorashadii nabadgelyada ahayd ee Sebtembar 2012."
+            },
+            {
+              "heading": "Xil-wareejintii & Xaaladda Maanta (2012–Maanta)",
+              "body": "Shariif Sheekh Axmed wuxuu si nabad ah oo sharaf leh xilka ugu wareejiyay Xasan Sheekh Maxamuud sannadkii 2012-kii. Wuxuu aasaasay xisbiga Himilo Qaran, waa nool yahay, wuxuuna weli ka mid yahay hoggaamiyeyaasha siyaasadeed ee ugu saamaynta badan Soomaaliya."
+            }
+          ],
+          "biography": "Shariif Sheekh Axmed wuxuu ku dhashay degmada Mahadaay ee gobolka Shabeellaha Dhexe taariikhdu markay ahayd 25-kii July 1964. Wuxuu waxbarashadiisa jaamacadeed ee sharciga iyo juquraafiga ku soo qaatay dalalka Suudaan (Jaamacadda Kordofan) iyo Liibiya (Jaamacadda Open University of Tripoli). Kaddib markii uu ku soo noqday dalka wuxuu macallin ka noqday Jowhar, wuxuuna 2006-dii noqday Guddoomiyihii Midowgii Maxkamadaha Islaamiga.\n\nBishii Janaayo 2009, shirkii dib-u-heshiisiinta Jabuuti ayaa Shariif Sheekh Axmed u doortay Madaxweynaha 7aad ee Soomaaliya. Intii uu xilka hayay, ciidamada dowladda iyo kuwa Midowga Afrika (AMISOM) waxay kooxda Al-Shabaab ka saareen magaalada Muqdisho sannadkii 2011-kii. Wuxuu ku guulaystay inuu soo gebagebeeyo xilligii ku-meel-gaarka, isagoo dalka gaarsiiyay ansixinta Dastuurka Federaalka (Agoosto 2012) iyo doorashadii nabadgelyada ahayd ee Sebtembar 2012.\n\nShariif Sheekh Axmed wuxuu si nabad ah oo sharaf leh xilka ugu wareejiyay Xasan Sheekh Maxamuud sannadkii 2012-kii. Wuxuu aasaasay xisbiga Himilo Qaran, waa nool yahay, wuxuuna weli ka mid yahay hoggaamiyeyaasha siyaasadeed ee ugu saamaynta badan Soomaaliya."
+        },
+        {
+          "order": 8,
+          "name": "Xasan Sheekh Maxamuud (Xilli-xileedka 1aad)",
+          "term": "2012 – 2017",
+          "highlights": [
+            "Dhalashada: 29 Nofeembar 1955, Jalalaqsi (Gobolka Hiiraan)",
+            "Bare Sare & Aasaasihii Jaamacadda SIMAD (Muqdisho)",
+            "Madaxweynihii 8aad & Madaxweynihii 1aad ee Jamhuuriyadda Federaalka (2012–2017)",
+            "Dhismaha dowlad-goboleedyada federaalka & dib-u-soo-celinta xiriirka caalamka"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada, Waxbarashada & Aqoonyahannimada (1955–2011)",
+              "body": "Xasan Sheekh Maxamuud wuxuu ku dhashay degmada Jalalaqsi ee gobolka Hiiraan taariikhdu markay ahayd 29-kii Nofeembar 1955. Wuxuu 1981-kii ka qalin-jabiyay Jaamacadda Ummadda Soomaaliyeed, isagoo 1988-kii shahaadada Master-ka ka qaatay Jaamacadda Bhopal ee dalka Hindiya. Intii burburku jiray wuxuu ku haray dalka isagoo ka shaqeeyay waxbarashada iyo bulshada rayidka, wuxuuna 1999-kii ka mid ahaa aasaasayaashii machadka iyo Jaamacadda SIMAD ee Muqdisho."
+            },
+            {
+              "heading": "Xilli-xileedkiisii 1aad ee Madaxtinimada (2012–2017)",
+              "body": "Taariikhdu markay ahayd 10-kii Sebtembar 2012, baarlamaanka federaalka ayaa Xasan Sheekh Maxamuud u doortay Madaxweynaha 8aad ee Soomaaliya iyo madaxweynihii ugu horreeyay ee Jamhuuriyadda Federaalka. Muddo-xileedkiisii koowaad waxaa la dhisay dowlad-goboleedyada Jubaland, Koonfur Galbeed, Galmudug, iyo Hirshabeelle, waxaa dib loo furay safaarado badan oo caalami ah (oo ay ku jirto aqoonsigii rasmiga ahaa ee Mareykanka 2013), waxaana Febraayo 2017 uu si nabad ah xilka ugu wareejiyay Maxamed Cabdullaahi Farmaajo."
+            }
+          ],
+          "biography": "Xasan Sheekh Maxamuud wuxuu ku dhashay degmada Jalalaqsi ee gobolka Hiiraan taariikhdu markay ahayd 29-kii Nofeembar 1955. Wuxuu 1981-kii ka qalin-jabiyay Jaamacadda Ummadda Soomaaliyeed, isagoo 1988-kii shahaadada Master-ka ka qaatay Jaamacadda Bhopal ee dalka Hindiya. Intii burburku jiray wuxuu ku haray dalka isagoo ka shaqeeyay waxbarashada iyo bulshada rayidka, wuxuuna 1999-kii ka mid ahaa aasaasayaashii machadka iyo Jaamacadda SIMAD ee Muqdisho.\n\nTaariikhdu markay ahayd 10-kii Sebtembar 2012, baarlamaanka federaalka ayaa Xasan Sheekh Maxamuud u doortay Madaxweynaha 8aad ee Soomaaliya iyo madaxweynihii ugu horreeyay ee Jamhuuriyadda Federaalka. Muddo-xileedkiisii koowaad waxaa la dhisay dowlad-goboleedyada Jubaland, Koonfur Galbeed, Galmudug, iyo Hirshabeelle, waxaa dib loo furay safaarado badan oo caalami ah (oo ay ku jirto aqoonsigii rasmiga ahaa ee Mareykanka 2013), waxaana Febraayo 2017 uu si nabad ah xilka ugu wareejiyay Maxamed Cabdullaahi Farmaajo."
+        },
+        {
+          "order": 9,
+          "name": "Maxamed Cabdullaahi Maxamed (Farmaajo)",
+          "term": "2017 – 2022",
+          "highlights": [
+            "Dhalashada: 11 Maarso 1962, Muqdisho (Gobolka Banaadir)",
+            "Ra'iisul Wasaarihii Soomaaliya (2010–2011)",
+            "Madaxweynihii 9aad ee Soomaaliya (8 Febraayo 2017 – 15 May 2022)",
+            "Xaaladda Maanta: Nool, Xildhibaan sharafeed (Mudane Joogto ah) & siyaasi"
+          ],
+          "sections": [
+            {
+              "heading": "Dhalashada, Waxbarashada & Shaqadii Diblomaasiyadda (1962–2010)",
+              "body": "Maxamed Cabdullaahi Maxamed (Farmaajo) wuxuu ku dhashay magaalada Muqdisho 11-kii Maarso 1962. Wuxuu 1985–1988 ka shaqeeyay Safaaradda Soomaaliya ee magaalada Washington, D.C. Kaddib burburkii dowladda wuxuu waxbarashadiisa sare (Bachelor iyo Master ee cilmiga siyaasadda iyo taariikhda) ka qaatay Jaamacadda Buffalo (SUNY) ee gobolka New York, halkaas oo uu muddo ka shaqeeyay maamulka gobolka."
+            },
+            {
+              "heading": "Ra'iisul Wasaarenimadii (2010–2011) & Madaxweynihii 9aad (2017–2022)",
+              "body": "Sannadkii 2010-kii waxaa loo magacaabay Ra'iisul Wasaaraha Soomaaliya halkaas oo uu ku kasbaday taageero shacab oo weyn bixinta mushaaraadka ciidamada iyo la-dagaallanka musuqmaasuqa. Taariikhdu markay ahayd 8-dii Febraayo 2017, waxaa loo doortay Madaxweynaha 9aad ee Soomaaliya. Xukunkiisu (2017–2022) wuxuu diiradda saaray dib-u-dhiska ciidanka Xoogga Dalka, joogteynta mushaaraadka shaqaalaha dowladda, la-wareegidda maamulka hawada Soomaaliya, iyo gaaridda marxaladda Decision Point ee cafinta deymaha (HIPC 2020), inkastoo ay jireen khilaafyo siyaasadeed oo u dhexeeyay dowladda dhexe iyo qaar ka mid ah dowlad-goboleedyada."
+            },
+            {
+              "heading": "Xil-wareejintii & Xaaladda Maanta (2022–Maanta)",
+              "body": "Taariikhdu markay ahayd 15-kii May 2022, kaddib doorashadii baarlamaanka, Maxamed Cabdullaahi Farmaajo wuxuu si nabad ah xilka ugu wareejiyay Xasan Sheekh Maxamuud. Waa nool yahay, wuxuuna si dastuuri ah u leeyahay kursiga xildhibaannimada joogtada ah ee Jamhuuriyadda Federaalka Soomaaliya."
+            }
+          ],
+          "biography": "Maxamed Cabdullaahi Maxamed (Farmaajo) wuxuu ku dhashay magaalada Muqdisho 11-kii Maarso 1962. Wuxuu 1985–1988 ka shaqeeyay Safaaradda Soomaaliya ee magaalada Washington, D.C. Kaddib burburkii dowladda wuxuu waxbarashadiisa sare (Bachelor iyo Master ee cilmiga siyaasadda iyo taariikhda) ka qaatay Jaamacadda Buffalo (SUNY) ee gobolka New York, halkaas oo uu muddo ka shaqeeyay maamulka gobolka.\n\nSannadkii 2010-kii waxaa loo magacaabay Ra'iisul Wasaaraha Soomaaliya halkaas oo uu ku kasbaday taageero shacab oo weyn bixinta mushaaraadka ciidamada iyo la-dagaallanka musuqmaasuqa. Taariikhdu markay ahayd 8-dii Febraayo 2017, waxaa loo doortay Madaxweynaha 9aad ee Soomaaliya. Xukunkiisu (2017–2022) wuxuu diiradda saaray dib-u-dhiska ciidanka Xoogga Dalka, joogteynta mushaaraadka shaqaalaha dowladda, la-wareegidda maamulka hawada Soomaaliya, iyo gaaridda marxaladda Decision Point ee cafinta deymaha (HIPC 2020), inkastoo ay jireen khilaafyo siyaasadeed oo u dhexeeyay dowladda dhexe iyo qaar ka mid ah dowlad-goboleedyada.\n\nTaariikhdu markay ahayd 15-kii May 2022, kaddib doorashadii baarlamaanka, Maxamed Cabdullaahi Farmaajo wuxuu si nabad ah xilka ugu wareejiyay Xasan Sheekh Maxamuud. Waa nool yahay, wuxuuna si dastuuri ah u leeyahay kursiga xildhibaannimada joogtada ah ee Jamhuuriyadda Federaalka Soomaaliya."
+        },
+        {
+          "order": 10,
+          "name": "Xasan Sheekh Maxamuud (Xilli-xileedka 2aad)",
+          "term": "2022 – Maanta",
+          "highlights": [
+            "Dib-u-doorashada: 15 May 2022 — Madaxweynihii 10aad ee Soomaaliya",
+            "Madaxweynihii ugu horreeyay ee taariikhda Soomaaliya ee mar labaad dib loo doorto",
+            "Diseembar 2023: Cafinta Deymaha (HIPC) & Qaadista Cunaqabateynta Hubka UN",
+            "2024–2026: Ku biirista EAC, Golaha Ammaanka UN (2025–2026) & 'Soomaali Heshiis ah'"
+          ],
+          "sections": [
+            {
+              "heading": "Dib-u-doorashada Taariikhiga ah (15 May 2022)",
+              "body": "Taariikhdu markay ahayd 15-kii May 2022, baarlamaanka Soomaaliya ayaa Xasan Sheekh Maxamuud mar labaad u doortay Madaxweynaha 10aad ee Jamhuuriyadda Federaalka Soomaaliya, taas oo ka dhigtay hoggaamiyihii ugu horreeyay ee taariikhda dalka ee laba jeer loo doorto xilka madaxweynaha. Wuxuu la yimid hal-ku-dhegga siyaasadeed ee 'Soomaali Heshiis ah, Dunidana Heshiis la ah'."
+            },
+            {
+              "heading": "Guulaha Waaweyn ee 2023–2026 (HIPC, EAC & Golaha Ammaanka)",
+              "body": "Intii lagu jiray xilli-xileedkiisa labaad (2022–Maanta), Soomaaliya waxay gaartay guulo taariikhi ah oo aan horay loo arag tan iyo 1991: dhammaystirka barnaamijka cafinta deymaha caalamiga ah (HIPC Completion Point, Diseembar 2023) oo dalka looga cafiyay in ka badan 4.5 bilyan oo doollar; qaadista cunaqabateyntii hubka ee Golaha Ammaanka Qaramada Midoobay (Diseembar 2023); ku biirista rasmiga ah ee Ururka Bulshada Bariga Afrika (EAC, 2024); iyo ku guulaysiga kursiga aan joogtada ahayn ee Golaha Ammaanka Qaramada Midoobay (2025–2026)."
+            },
+            {
+              "heading": "Hawlaha Socda & Xaaladda Maanta",
+              "body": "Madaxweyne Xasan Sheekh Maxamuud waa madaxweynaha talada haya ee Soomaaliya, isagoo hoggaaminaya hawlgallada xoreynta deegaannada, dhammaystirka dastuurka, iyo u diyaargarowga doorashooyin qof iyo cod ah oo ka dhaca guud ahaan dalka."
+            }
+          ],
+          "biography": "Taariikhdu markay ahayd 15-kii May 2022, baarlamaanka Soomaaliya ayaa Xasan Sheekh Maxamuud mar labaad u doortay Madaxweynaha 10aad ee Jamhuuriyadda Federaalka Soomaaliya, taas oo ka dhigtay hoggaamiyihii ugu horreeyay ee taariikhda dalka ee laba jeer loo doorto xilka madaxweynaha. Wuxuu la yimid hal-ku-dhegga siyaasadeed ee 'Soomaali Heshiis ah, Dunidana Heshiis la ah'.\n\nIntii lagu jiray xilli-xileedkiisa labaad (2022–Maanta), Soomaaliya waxay gaartay guulo taariikhi ah oo aan horay loo arag tan iyo 1991: dhammaystirka barnaamijka cafinta deymaha caalamiga ah (HIPC Completion Point, Diseembar 2023) oo dalka looga cafiyay in ka badan 4.5 bilyan oo doollar; qaadista cunaqabateyntii hubka ee Golaha Ammaanka Qaramada Midoobay (Diseembar 2023); ku biirista rasmiga ah ee Ururka Bulshada Bariga Afrika (EAC, 2024); iyo ku guulaysiga kursiga aan joogtada ahayn ee Golaha Ammaanka Qaramada Midoobay (2025–2026).\n\nMadaxweyne Xasan Sheekh Maxamuud waa madaxweynaha talada haya ee Soomaaliya, isagoo hoggaaminaya hawlgallada xoreynta deegaannada, dhammaystirka dastuurka, iyo u diyaargarowga doorashooyin qof iyo cod ah oo ka dhaca guud ahaan dalka."
+        }
+      ]
+    },
+    "dhaqanka_soomaaliyeed": {
+      "title": "Dhaqanka iyo Hiddaha Soomaaliyeed",
+      "total_categories": 8,
+      "categories": [
+        {
+          "category_number": 1,
+          "category": "Afka iyo Suugaanta (Ummaddii Gabayga)",
+          "content": "Afka Soomaaligu waa tiirka ugu weyn ee mideeya shacabka Soomaaliyeed meel kasta oo ay joogaan, waxayna Soomaaliya dunida caan ku tahay magaca 'Ummaddii Gabayga' (Nation of Poets). Ka hor inta aan farta Soomaaliga la qorin sannadkii 1972-kii, taariikhda, xeerarka, xikmadda, abtirsiinta, iyo dhacdooyinka bulshada waxaa lagu kaydin jiray suugaan afka laga tebiyo oo xusuus iyo cod-karnimo ku dhisan.\n\nSuugaanta Soomaaliyeed waxay u qaybsantaa noocyo badan oo leh miisaan iyo xaraf-raac gaar ah: Gabayga (oo loo arko boqorka maansada), Geeraarka (oo fardaha iyo geesinimada lagu amaano), Jiiftada, Buraanburka (oo ay haweenku tiriyaan xilliyada aroosyada, dhiirrigelinta, iyo nabadda), Heesaha hiddaha, iyo Maahmaahyada xikmadda fog xambaarsan. Abwaanno waaweyn sida Sayid Maxamed Cabdulle Xasan, Raage Ugaas, Cilmi Boodhari, Cabdullaahi Suldaan Timacadde, iyo Maxamed Ibraahim Warsame (Hadraawi) ayaa suugaanta u adeegsaday nabadeynta bulshada, falsafadda nolosha, iyo halgankii gobannimo-doonka.",
+          "highlights": [
+            "Ummaddii Gabayga (Nation of Poets)",
+            "Noocyada Maansada: Gabay, Geeraar, Jiifto, Buraanbur",
+            "Abwaannada caanka ah: Sayidka, Raage Ugaas, Cilmi Boodhari, Hadraawi"
+          ],
+          "sections": [
+            {
+              "heading": "Tiirka Midnimada & Kaydka Taariikhda",
+              "body": "Afka Soomaaligu waa tiirka ugu weyn ee mideeya shacabka Soomaaliyeed meel kasta oo ay joogaan, waxayna Soomaaliya dunida caan ku tahay magaca 'Ummaddii Gabayga' (Nation of Poets). Ka hor inta aan farta Soomaaliga la qorin sannadkii 1972-kii, taariikhda, xeerarka, xikmadda, abtirsiinta, iyo dhacdooyinka bulshada waxaa lagu kaydin jiray suugaan afka laga tebiyo oo xusuus iyo cod-karnimo ku dhisan."
+            },
+            {
+              "heading": "Noocyada Maansada & Abwaannada Waaweyn",
+              "body": "Suugaanta Soomaaliyeed waxay u qaybsantaa noocyo badan oo leh miisaan iyo xaraf-raac gaar ah: Gabayga (oo loo arko boqorka maansada), Geeraarka (oo fardaha iyo geesinimada lagu amaano), Jiiftada, Buraanburka (oo ay haweenku tiriyaan xilliyada aroosyada, dhiirrigelinta, iyo nabadda), Heesaha hiddaha, iyo Maahmaahyada xikmadda fog xambaarsan. Abwaanno waaweyn sida Sayid Maxamed Cabdulle Xasan, Raage Ugaas, Cilmi Boodhari, Cabdullaahi Suldaan Timacadde, iyo Maxamed Ibraahim Warsame (Hadraawi) ayaa suugaanta u adeegsaday nabadeynta bulshada, falsafadda nolosha, iyo halgankii gobannimo-doonka."
+            }
+          ]
+        },
+        {
+          "category_number": 2,
+          "category": "Martisoorka iyo Soo Dhaweynta",
+          "content": "Martisoorku waa mid ka mid ah tiirarka ugu sharafta badan ee dhaqanka Soomaaliyeed, waxaana loo arkaa waajib diini ah iyo mid dhaqan oo aan marnaba laga tegin. Qofka martida ah ama socotada ah ee soo booqda guri Soomaaliyeed—xitaa haddii aan horay loo aqoon ama uu ka yimid meel fog—waxaa loo soo dhaweeyaa si diirran oo sharaf leh.\n\nDhaqanka Soomaalida, martida waxaa loo diyaariyaa cuntada ugu fiican, waxaa loo qalaa neef ari ah ama waxaa loo keenaa hilib iyo caano geel oo cusub, waxaana la siiyaa gogosha iyo hoyga ugu nadiifsan iyo nabadgelyo buuxda. Bulshada dhexdeeda, ceeb weyn ayaa loo arkaa in martida la dayaco, waxaana maahmaahdu tiraahdaa: 'Marti waa mudan, marti-geliyena waa magan.'",
+          "highlights": [
+            "Martisoor: Waajib diini ah iyo sharaf dhaqan",
+            "Soo dhaweynta socotada xitaa haddii aan horay loo aqoon",
+            "Qalitaanka neefka & bixinta hoyga ugu wanaagsan"
+          ],
+          "sections": [
+            {
+              "heading": "Qiimaha Martisoorka ee Bulshada Soomaaliyeed",
+              "body": "Martisoorku waa mid ka mid ah tiirarka ugu sharafta badan ee dhaqanka Soomaaliyeed, waxaana loo arkaa waajib diini ah iyo mid dhaqan oo aan marnaba laga tegin. Qofka martida ah ama socotada ah ee soo booqda guri Soomaaliyeed—xitaa haddii aan horay loo aqoon ama uu ka yimid meel fog—waxaa loo soo dhaweeyaa si diirran oo sharaf leh."
+            },
+            {
+              "heading": "Hab-maamuuska Martida",
+              "body": "Dhaqanka Soomaalida, martida waxaa loo diyaariyaa cuntada ugu fiican, waxaa loo qalaa neef ari ah ama waxaa loo keenaa hilib iyo caano geel oo cusub, waxaana la siiyaa gogosha iyo hoyga ugu nadiifsan iyo nabadgelyo buuxda. Bulshada dhexdeeda, ceeb weyn ayaa loo arkaa in martida la dayaco, waxaana maahmaahdu tiraahdaa: 'Marti waa mudan, marti-geliyena waa magan.'"
+            }
+          ]
+        },
+        {
+          "category_number": 3,
+          "category": "Nidaamka Xeerka iyo Garsoorka Dhaqanka",
+          "content": "Ka hor dowladnimada casriga ah iyo xitaa maanta, bulshada Soomaaliyeed waxay ku dhaqantaa Xeer-dhaqameed, kaas oo ah nidaam garsoor oo aan qornayn balse jiilba jiilka kale u soo gudbiyo. Xeerku wuxuu leeyahay xeer-beegti aqoon durugsan u leh garsoorka iyo heshiisyada bulshada.\n\nOdayaasha dhaqanka (Odayaal, Ugaasyo, Suldaanno, ama Guurti) ayaa isugu yimaada geed hoostiis si ay si daahfuran oo wadatashi leh ugu xalliyaan khilaafaadka bulshada, bixinta magta (diyada), xaqa deriska, iyo heshiisyada beelaha dhexdeeda ah. Nidaamkani wuxuu ku dhisan yahay caddaalad, dulqaad, iyo ilaalinta wadajirka qoysaska.",
+          "highlights": [
+            "Xeer: Nidaam garsoor oo aan qornayn balse jiilal soo jiray",
+            "Shirka Geedka & Odayaasha Dhaqanka (Guurti)",
+            "Xallinta khilaafaadka, magta (diyada) & ilaalinta nabadda"
+          ],
+          "sections": [
+            {
+              "heading": "Asalka & Qaab-dhismeedka Xeerka Soomaaliyeed",
+              "body": "Ka hor dowladnimada casriga ah iyo xitaa maanta, bulshada Soomaaliyeed waxay ku dhaqantaa Xeer-dhaqameed, kaas oo ah nidaam garsoor oo aan qornayn balse jiilba jiilka kale u soo gudbiyo. Xeerku wuxuu leeyahay xeer-beegti aqoon durugsan u leh garsoorka iyo heshiisyada bulshada."
+            },
+            {
+              "heading": "Shirka Geedka & Nabadeynta",
+              "body": "Odayaasha dhaqanka (Odayaal, Ugaasyo, Suldaanno, ama Guurti) ayaa isugu yimaada geed hoostiis si ay si daahfuran oo wadatashi leh ugu xalliyaan khilaafaadka bulshada, bixinta magta (diyada), xaqa deriska, iyo heshiisyada beelaha dhexdeeda ah. Nidaamkani wuxuu ku dhisan yahay caddaalad, dulqaad, iyo ilaalinta wadajirka qoysaska."
+            }
+          ]
+        },
+        {
+          "category_number": 4,
+          "category": "Dharka Dhaqanka Soomaaliyeed",
+          "content": "Dharka dhaqanka ee Soomaalidu waa mid asturan, qurux badan, kuna habboon cimilada kulul ee dalka, waxaana si gaar ah loogu labistaa xilliyada ciidaha, aroosyada, iyo munaasabadaha hiddaha. Ragga Soomaaliyeed waxay xirtaan Macawiis midabyo iyo naqshado kala duwan leh, Go' shaal ah oo garabka la saarto, Cimaamad madaxa lagu duubto, iyo Khamiis cad, iyagoo mararka qaar qaata bakoorad (ul) iyo toorrey dhaqameed.\n\nHaweenka Soomaaliyeed waxay xirtaan Guntiino—maro dheer oo garabka laga xiro oo ah dharka ugu faca weyn ee haweenka Soomaaliyeed—Dirac khafiif ah oo qurux badan, Garbasaar garabka la saarto, iyo Shash ama Gambe madow oo ay madaxa ku xirtaan haweenka la qabo, iyadoo lagu qurxiyo dahab iyo kuul dhaqameed.",
+          "highlights": [
+            "Dharka Ragga: Macawiis, Go' shaal, Cimaamad, Khamiis",
+            "Dharka Haweenka: Guntiino, Dirac, Garbasaar, Shash",
+            "Asturnaanta & ku habboonaanta cimilada dalka"
+          ],
+          "sections": [
+            {
+              "heading": "Labiska Dhaqanka ee Ragga Soomaaliyeed",
+              "body": "Dharka dhaqanka ee Soomaalidu waa mid asturan, qurux badan, kuna habboon cimilada kulul ee dalka, waxaana si gaar ah loogu labistaa xilliyada ciidaha, aroosyada, iyo munaasabadaha hiddaha. Ragga Soomaaliyeed waxay xirtaan Macawiis midabyo iyo naqshado kala duwan leh, Go' shaal ah oo garabka la saarto, Cimaamad madaxa lagu duubto, iyo Khamiis cad, iyagoo mararka qaar qaata bakoorad (ul) iyo toorrey dhaqameed."
+            },
+            {
+              "heading": "Labiska Dhaqanka ee Haweenka Soomaaliyeed",
+              "body": "Haweenka Soomaaliyeed waxay xirtaan Guntiino—maro dheer oo garabka laga xiro oo ah dharka ugu faca weyn ee haweenka Soomaaliyeed—Dirac khafiif ah oo qurux badan, Garbasaar garabka la saarto, iyo Shash ama Gambe madow oo ay madaxa ku xirtaan haweenka la qabo, iyadoo lagu qurxiyo dahab iyo kuul dhaqameed."
+            }
+          ]
+        },
+        {
+          "category_number": 5,
+          "category": "Cuntada iyo Cabitaanka Dhaqanka",
+          "content": "Cuntada Soomaaliyeed waxay caan ku tahay nafaqada, dhadhanka udgoon, iyo xawaashka dabiiciga ah. Nolosha reer guuraaga waxay si dhow ugu xiran tahay xoolaha nool, gaar ahaan Geela, oo hilibkiisa iyo caanihiisa loo arko cuntada ugu sharafta badan. Cuntooyinka ugu caansan waxaa ka mid ah Bariiska iyo Hilibka (oo lagu kariyo xawaash udgoon oo soomaali ah), Canjeerada (oo la cuno subaxdii), Soor iyo Caano, Muufo lagu dubay tinaar dhagax ah, Cambuulo (digir iyo galley la isku kariyay oo subag iyo sonkor lagu daray), iyo Xalwada oo ah macmacaanka ugu caansan ee la bixiyo xilliyada farxadda iyo aroosyada.\n\nDhanka cabitaanka, Shaaha cadayska ah ee lagu kariyo hayl, qorfe, sinjibiil, iyo dhegayare ayaa ah cabitaanka ugu caansan ee bulshadu ku sheekaysato subaxdii iyo galabtii, iyadoo qaxwaha iyo caanaha geelana meel sare ka joogaan martisoorka.",
+          "highlights": [
+            "Xoolaha & Geela: Hilibka iyo caanaha geela",
+            "Cuntooyinka caanka ah: Bariis, Canjeero, Soor, Muufo, Cambuulo, Xalwo",
+            "Cabitaanka: Shaah Cadays leh hayl, qorfe & dhegayare"
+          ],
+          "sections": [
+            {
+              "heading": "Cuntada Dhaqanka & Xawaashka Udgoon",
+              "body": "Cuntada Soomaaliyeed waxay caan ku tahay nafaqada, dhadhanka udgoon, iyo xawaashka dabiiciga ah. Nolosha reer guuraaga waxay si dhow ugu xiran tahay xoolaha nool, gaar ahaan Geela, oo hilibkiisa iyo caanihiisa loo arko cuntada ugu sharafta badan. Cuntooyinka ugu caansan waxaa ka mid ah Bariiska iyo Hilibka (oo lagu kariyo xawaash udgoon oo soomaali ah), Canjeerada (oo la cuno subaxdii), Soor iyo Caano, Muufo lagu dubay tinaar dhagax ah, Cambuulo (digir iyo galley la isku kariyay oo subag iyo sonkor lagu daray), iyo Xalwada oo ah macmacaanka ugu caansan ee la bixiyo xilliyada farxadda iyo aroosyada."
+            },
+            {
+              "heading": "Shaaha Cadayska & Dhaqanka Sheekada",
+              "body": "Dhanka cabitaanka, Shaaha cadayska ah ee lagu kariyo hayl, qorfe, sinjibiil, iyo dhegayare ayaa ah cabitaanka ugu caansan ee bulshadu ku sheekaysato subaxdii iyo galabtii, iyadoo qaxwaha iyo caanaha geelana meel sare ka joogaan martisoorka."
+            }
+          ]
+        },
+        {
+          "category_number": 6,
+          "category": "Ciyaaraha Hiddaha iyo Dhaqanka",
+          "content": "Ciyaaraha hiddaha iyo dhaqanku waa habka ay bulshada Soomaaliyeed ku muujiso farxadda, geesinimada, guusha, roob-doonka, iyo is-dhexgalka dhallinyarada. Gobol kasta wuxuu leeyahay ciyaaro u gaar ah oo lagu ciyaaro durbaanka, sacabka, cagaha oo dhulka lagu garaaco, iyo heeso dhaqameed.\n\nCiyaaraha ugu caansan waxaa ka mid ah Dhaantada (oo laga ciyaaro gobollada galbeedka, bartamaha, iyo koonfurta), Sayliciga (oo caan ka ah waqooyi-galbeed sida Awdal), Batar-ka iyo Jaandheerta (waqooyiga iyo bari), Shiribka iyo Wiliso (gobollada dhexe iyo Banaadir), iyo Kabeebeyda iyo Beerreyga (gobollada koonfureed).",
+          "highlights": [
+            "Dhaantada: Galbeedka, bartamaha & koonfurta",
+            "Sayliciga, Batar-ka & Jaandheerta: Waqooyiga & Bari",
+            "Shiribka, Wiliso, Kabeebey & Beerrey: Dhexe & Koonfur"
+          ],
+          "sections": [
+            {
+              "heading": "Kaalinta Ciyaaraha Hiddaha ee Farxadda Bulshada",
+              "body": "Ciyaaraha hiddaha iyo dhaqanku waa habka ay bulshada Soomaaliyeed ku muujiso farxadda, geesinimada, guusha, roob-doonka, iyo is-dhexgalka dhallinyarada. Gobol kasta wuxuu leeyahay ciyaaro u gaar ah oo lagu ciyaaro durbaanka, sacabka, cagaha oo dhulka lagu garaaco, iyo heeso dhaqameed."
+            },
+            {
+              "heading": "Noocyada Ciyaaraha ee Gobollada Soomaaliya",
+              "body": "Ciyaaraha ugu caansan waxaa ka mid ah Dhaantada (oo laga ciyaaro gobollada galbeedka, bartamaha, iyo koonfurta), Sayliciga (oo caan ka ah waqooyi-galbeed sida Awdal), Batar-ka iyo Jaandheerta (waqooyiga iyo bari), Shiribka iyo Wiliso (gobollada dhexe iyo Banaadir), iyo Kabeebeyda iyo Beerreyga (gobollada koonfureed)."
+            }
+          ]
+        },
+        {
+          "category_number": 7,
+          "category": "Farshaxanka iyo Qalabka Hiddaha",
+          "content": "Farshaxanka Soomaaliyeed wuxuu ka tarjumayaa xirfadda gacanta iyo hal-abuurka bulshada miyiga iyo magaalada. Haweenka Soomaaliyeed waxay caan ku yihiin falkinta Dambiilaha, Salliga, Cawda, Kebedda Aqalka Soomaaliga, iyo Haamaha caanaha lagu shubto oo laga sameeyo cawda iyo mayraxda geedaha iyadoo lagu xardho midabyo dabiici ah.\n\nRaggu waxay qoraan qalabka alwaaxa iyo dhagaxa laga sameeyo sida Kooraha geela lagu xiro, Fandhaalada, Xeerooyinka, Barkinta alwaaxa ah, iyo Burjikooyinka dhagaxa cad laga qoro ee caanka ku ah degmada Ceelbuur ee gobolka Galguduud.",
+          "highlights": [
+            "Falkinta Haweenka: Dambiilo, Salli, Caw & Haamo caano",
+            "Qorista Alwaaxa & Dhagaxa: Koor, Fandhaal, Barkin",
+            "Burjikooyinka dhagaxa cad ee degmada Ceelbuur"
+          ],
+          "sections": [
+            {
+              "heading": "Farshaxanka Falkinta & Aqalka Soomaaliga",
+              "body": "Farshaxanka Soomaaliyeed wuxuu ka tarjumayaa xirfadda gacanta iyo hal-abuurka bulshada miyiga iyo magaalada. Haweenka Soomaaliyeed waxay caan ku yihiin falkinta Dambiilaha, Salliga, Cawda, Kebedda Aqalka Soomaaliga, iyo Haamaha caanaha lagu shubto oo laga sameeyo cawda iyo mayraxda geedaha iyadoo lagu xardho midabyo dabiici ah."
+            },
+            {
+              "heading": "Qorista Alwaaxa & Burjikooyinka Ceelbuur",
+              "body": "Raggu waxay qoraan qalabka alwaaxa iyo dhagaxa laga sameeyo sida Kooraha geela lagu xiro, Fandhaalada, Xeerooyinka, Barkinta alwaaxa ah, iyo Burjikooyinka dhagaxa cad laga qoro ee caanka ku ah degmada Ceelbuur ee gobolka Galguduud."
+            }
+          ]
+        },
+        {
+          "category_number": 8,
+          "category": "Guurka iyo Hab-maamuuska Arooska",
+          "content": "Guurka dhaqanka Soomaaliyeed waa munaasabad bulsho oo weyn oo xoojisa xididnimada iyo is-dhexgalka labada qoys iyo ehelada. Geeddi-socodku wuxuu ku bilowdaa Doonis iyo Geed-fadhiisi ay odayaasha labada dhinac ku kulmaan kuna heshiiyaan, waxaana la bixiyaa Yarad (xoolo ama hanti sharaf ah oo la siiyo qoyska gabadha) iyo Meher (oo ah xaqa diiniga ah ee gabadha).\n\nXilliga arooska, haweenku waxay tiriyaan Buraanbur iyo mashxarad, dhallinyaraduna waxay ciyaaraan ciyaaraha hiddaha sida Dhaantada ama Sayliciga. Lamaanaha cusub waxaa lagu soo dhaweeyaa duco, hambalyo, iyo todobabax ay eheladu ku sharfaan qoyska cusub.",
+          "highlights": [
+            "Doonis & Geed-fadhiisi odayaasha labada qoys",
+            "Yarad & Meher (xaqa diiniga ah ee gabadha)",
+            "Buraanbur, ciyaaraha hiddaha, duco & hambalyo"
+          ],
+          "sections": [
+            {
+              "heading": "Geeddi-socodka Doonista & Heshiiska Qoysaska",
+              "body": "Guurka dhaqanka Soomaaliyeed waa munaasabad bulsho oo weyn oo xoojisa xididnimada iyo is-dhexgalka labada qoys iyo ehelada. Geeddi-socodku wuxuu ku bilowdaa Doonis iyo Geed-fadhiisi ay odayaasha labada dhinac ku kulmaan kuna heshiiyaan, waxaana la bixiyaa Yarad (xoolo ama hanti sharaf ah oo la siiyo qoyska gabadha) iyo Meher (oo ah xaqa diiniga ah ee gabadha)."
+            },
+            {
+              "heading": "Munaasabadda Arooska & Todobabaxa",
+              "body": "Xilliga arooska, haweenku waxay tiriyaan Buraanbur iyo mashxarad, dhallinyaraduna waxay ciyaaraan ciyaaraha hiddaha sida Dhaantada ama Sayliciga. Lamaanaha cusub waxaa lagu soo dhaweeyaa duco, hambalyo, iyo todobabax ay eheladu ku sharfaan qoyska cusub."
+            }
+          ]
+        }
+      ]
+    },
+    "gobollada_soomaaliya": {
+      "title": "18-ka Gobol ee Soomaaliya iyo 93-da Degmo",
+      "total_regions": 18,
+      "total_districts": 93,
+      "regions": [
+        {
+          "region": "Awdal",
+          "capital": "Boorama",
+          "description": "Gobolka Awdal waa gobol taariikhi ah oo leh cimilo qabow, buuraley qurux badan, iyo ilbaxnimo fac weyn oo soo jirtay qarniyo badan, caasimaddiisuna waa magaalada Boorama.",
+          "location": "Wuxuu ku yaallaa cidhifka waqooyi-galbeed ee Soomaaliya, isagoo xuduud la leh dalka Jabuuti, Itoobiya, Badda Cas, iyo Gobolka Woqooyi Galbeed.",
+          "district_count": 4,
+          "districts": [
+            "Baki",
+            "Boorama",
+            "Lughaya",
+            "Saylac"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay waxbarashada sare (gaar ahaan Jaamacadda Camuud oo ahayd jaamacaddii ugu horreysay ee la furo burburkii kaddib), beeraha khudaarta iyo miraha, iyo dalxiiska taariikhiga ah ee magaalada qadiimiga ah ee Saylac."
+        },
+        {
+          "region": "Woqooyi Galbeed (Maroodi Jeex)",
+          "capital": "Hargeisa",
+          "description": "Gobolka Woqooyi Galbeed waa xudunta ganacsiga, dhaqaalaha, iyo suugaanta ee gobollada waqooyi ee Soomaaliya, caasimaddiisuna waa magaalada Hargeisa.",
+          "location": "Wuxuu ku yaallaa waqooyi-galbeed ee dalka, isagoo u dhexeeya Gobolka Awdal, Togdheer, Itoobiya, iyo Gacanka Cadmeed (Badda Cas).",
+          "district_count": 3,
+          "districts": [
+            "Berbera",
+            "Gabiley",
+            "Hargeisa"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay ganacsiga badda oo ay u sahasho Dekedda caalamiga ah ee Berbera, beeraha wax-soo-saarka badan ee dhulka Gabiley (oo soo saara badarka iyo khudaarta ugu badan waqooyiga), iyo dalxiiska taariikhiga ah ee farshaxanka Laas Geel."
+        },
+        {
+          "region": "Togdheer",
+          "capital": "Burco",
+          "description": "Gobolka Togdheer waa gobol muhiim u ah isku-xirka ganacsiga gudaha iyo dhoofinta xoolaha nool ee waqooyiga Soomaaliya, caasimaddiisuna waa magaalada Burco.",
+          "location": "Wuxuu ku yaallaa bartamaha gobollada waqooyi ee dalka, isagoo xuduud la leh Itoobiya dhinaca koonfureed, waxaana dhinacyada ka xiga Woqooyi Galbeed, Sanaag, iyo Sool.",
+          "district_count": 4,
+          "districts": [
+            "Buuhoodle",
+            "Burco",
+            "Oodweyne",
+            "Sheekh"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay ganacsiga iyo dhoofinta xoolaha nool (iyadoo Burco ay tahay sayladda ugu weyn ee lagu kala iibsado ariga iyo geela waqooyiga), dalxiiska buuraleyda cagaaran ee Sheekh, iyo taariikhda suugaanta Soomaaliyeed."
+        },
+        {
+          "region": "Sool",
+          "capital": "Laascaanood",
+          "description": "Gobolka Sool waa gobol caan ku ah taariikhda halgankii gobannimo-doonka iyo dhaqanka reer guuraaga, caasimaddiisuna waa magaalada Laascaanood.",
+          "location": "Wuxuu ku yaallaa waqooyiga-bari ee dalka, isagoo u dhexeeya Sanaag, Togdheer, Nugaal, iyo Itoobiya.",
+          "district_count": 4,
+          "districts": [
+            "Caynabo",
+            "Laascaanood",
+            "Taleex",
+            "Xudun"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay taariikhda halgankii Daraawiishta (waxaana ku yaalla qalcadaha dhagaxa ah ee Taleex oo ahaa xaruntii Sayid Maxamed Cabdulle Xasan), dhaqashada geela iyo fardaha, iyo dhul-daaqsimeedka ballaaran ee Dooxada Nugaal."
+        },
+        {
+          "region": "Sanaag",
+          "capital": "Ceerigaabo",
+          "description": "Gobolka Sanaag waa gobol leh dabeecad aad u qurux badan, buuraley dhaadheer, iyo kaymo dabiici ah oo cagaaran, caasimaddiisuna waa magaalada Ceerigaabo.",
+          "location": "Wuxuu ku yaallaa waqooyi-bari ee Soomaaliya, isagoo xeeb dheer ku leh Badda Cas, waxaana dhinacyada ka xiga Bari, Sool, iyo Togdheer.",
+          "district_count": 5,
+          "districts": [
+            "Badhan",
+            "Ceel Afweyn",
+            "Ceerigaabo",
+            "Dhahar",
+            "Laasqoray"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay soo saarista fooxa iyo beeyada ugu tayada wanaagsan caalamka, dalxiiska buuraleyda (waxaana ku yaalla buurta ugu dheer Soomaaliya ee Surad/Shimbiris iyo kaymaha Daallo), iyo kalluumaysiga badda."
+        },
+        {
+          "region": "Bari",
+          "capital": "Boosaaso",
+          "description": "Gobolka Bari waa gobolka ugu weyn xagga baaxadda dhulka ee Soomaaliya, waana xudunta ganacsiga waqooyi-bari, caasimaddiisuna waa magaalada Boosaaso.",
+          "location": "Wuxuu ku yaallaa geeska ugu fog ee waqooyi-bari (Cidhifka Geeska Afrika), halkaas oo ay ku kulmaan Badda Cas iyo Badweynta Hindiya.",
+          "district_count": 6,
+          "districts": [
+            "Bandarbeyla",
+            "Boosaaso",
+            "Caluula",
+            "Iskushuban",
+            "Qandala",
+            "Qardho"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay ganacsiga badda oo ay u sahasho Dekedda Boosaaso, kalluumaysiga xeebaha dhaadheer, soo saarista fooxa iyo maydiga, iyo goobaha dalxiiska dabiiciga ah sida biyaha kulul ee Iskushuban iyo xeebta Xaafuun."
+        },
+        {
+          "region": "Nugaal",
+          "capital": "Garoowe",
+          "description": "Gobolka Nugaal waa xarunta maamulka iyo siyaasadda ee Puntland, waxaana lagu yaqaannaa xasillooni iyo horumar maamul, caasimaddiisuna waa magaalada Garoowe.",
+          "location": "Wuxuu ku yaallaa waqooyi-bari ee dalka, isagoo dhinaca bari ka xiga Badweynta Hindiya, dhinacyada kalena ka xiga Bari, Sool, Mudug, iyo Itoobiya.",
+          "district_count": 3,
+          "districts": [
+            "Burtinle",
+            "Eyl",
+            "Garoowe"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay maamul-wanaagga iyo xasilloonida, dhaqashada xoolaha nool ee Dooxada Nugaal, iyo kalluumaysiga iyo taariikhda xeebta Eyl."
+        },
+        {
+          "region": "Mudug",
+          "capital": "Gaalkacyo",
+          "description": "Gobolka Mudug waa gobol ganacsi oo muhiim ah oo u dhexeeya koonfurta iyo waqooyiga dalka, caasimaddiisuna waa magaalada Gaalkacyo.",
+          "location": "Wuxuu ku yaallaa bartamaha Soomaaliya, isagoo dhinaca bari ka xiga Badweynta Hindiya, dhinaca galbeedna ka xiga Itoobiya.",
+          "district_count": 5,
+          "districts": [
+            "Gaalkacyo",
+            "Galdogob",
+            "Hobyo",
+            "Jariiban",
+            "Xarardheere"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay ganacsiga xorta ah iyo isku-xirka gaadiidka koonfurta iyo waqooyiga, dhaqashada geela iyo ariga, iyo dekedda taariikhiga ah ee Hobyo."
+        },
+        {
+          "region": "Galguduud",
+          "capital": "Dhuusamareeb",
+          "description": "Gobolka Galguduud waa xarunta maamulka Galmudug, waana gobol caan ku ah dhaqashada xoolaha iyo farshaxanka gacanta, caasimaddiisuna waa magaalada Dhuusamareeb.",
+          "location": "Wuxuu ku yaallaa bartamaha dalka, isagoo u dhexeeya Mudug, Hiiraan, Badweynta Hindiya, iyo Itoobiya.",
+          "district_count": 5,
+          "districts": [
+            "Caabudwaaq",
+            "Cadaado",
+            "Ceelbuur",
+            "Ceeldheer",
+            "Dhuusamareeb"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay dhaqashada xoolaha nool, ganacsiga gaadiidka, iyo farshaxanka qadiimiga ah ee qorista dhagaxa cad ee burjikooyinka oo caan ku ah degmada Ceelbuur."
+        },
+        {
+          "region": "Hiiraan",
+          "capital": "Beledweyne",
+          "description": "Gobolka Hiiraan waa gobol barwaaqo ah oo isku darsaday dhul beereed iyo dhul daaqsimeed, waxaana dhex mara Webiga Shabeelle, caasimaddiisuna waa magaalada Beledweyne.",
+          "location": "Wuxuu ku yaallaa bartamaha koonfureed ee Soomaaliya, isagoo xuduud la leh Itoobiya, waxaana dhinacyada kale ka xiga Galguduud, Shabeellaha Dhexe, Baay, iyo Bakool.",
+          "district_count": 5,
+          "districts": [
+            "Beledweyne",
+            "Buuloburde",
+            "Jalalaqsi",
+            "Matabaan",
+            "Maxaas"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay beeraha waraabka ee Webiga Shabeelle (gaar ahaan soo saarista yaanyada, basasha, iyo khudaarta), dhaqashada xoolaha, iyo ganacsiga xuduudda ee u dhexeeya Soomaaliya iyo Itoobiya."
+        },
+        {
+          "region": "Shabeellaha Dhexe",
+          "capital": "Jowhar",
+          "description": "Gobolka Shabeellaha Dhexe waa xarunta maamulka Hirshabeelle, waana gobol hodan ku ah beeraha iyo xeebaha dalxiiska, caasimaddiisuna waa magaalada Jowhar.",
+          "location": "Wuxuu ku yaallaa koonfur-bari ee dalka, isagoo waqooyi ka xiga Caasimadda Muqdisho, dhinaca barina ay kaga teedsan tahay Badweynta Hindiya.",
+          "district_count": 7,
+          "districts": [
+            "Aadan Yabaal",
+            "Balcad",
+            "Cadale",
+            "Jowhar",
+            "Mahadaay",
+            "Ruun-Nirgood",
+            "Warsheekh"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay wax-soo-saarka beeraha uu waraabiyo Webiga Shabeelle (gaar ahaan bariiska, sonkorta, sisinta, iyo galleyda) iyo dalxiiska iyo kalluumaysiga xeebaha Warsheekh iyo Cadale."
+        },
+        {
+          "region": "Banaadir",
+          "capital": "Muqdisho",
+          "description": "Gobolka Banaadir waa caasimadda qaranka Soomaaliyeed iyo xudunta siyaasadda, dhaqaalaha, waxbarashada, iyo isgaarsiinta dalka, caasimaddiisuna waa Muqdisho.",
+          "location": "Wuxuu ku yaallaa xeebta koonfur-bari ee Badweynta Hindiya, isagoo dhinacyada kale ay ka xigaan Shabeellaha Dhexe iyo Shabeellaha Hoose.",
+          "district_count": 20,
+          "districts": [
+            "Cabdicasiis",
+            "Boondheere",
+            "Daarusalaam",
+            "Dayniile",
+            "Dharkenley",
+            "Garasbaaleey",
+            "Gubadleey",
+            "Xamar Jajab",
+            "Xamar Weyne",
+            "Hodan",
+            "Howlwadaag",
+            "Huriwaa",
+            "Kaaraan",
+            "Kaxda",
+            "Shangaani",
+            "Shibis",
+            "Waaberi",
+            "Wadajir",
+            "Warta Nabadda",
+            "Yaaqshiid"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay ganacsiga waaweyn, isgaarsiinta, iyo adeegyada caalamiga ah, wuxuuna leeyahay Dekedda Caalamiga ah ee Muqdisho, Garoonka Diyaaradaha ee Aadan Cadde, suuqyada ganacsiga sida Bakaaraha, iyo dhismayaal taariikhi ah."
+        },
+        {
+          "region": "Shabeellaha Hoose",
+          "capital": "Marka",
+          "description": "Gobolka Shabeellaha Hoose waa gobolka ugu wax-soo-saarka badan xagga beeraha Soomaaliya, waxaana loogu yeeraa 'Dambiisha Cuntada ee Soomaaliya', caasimaddiisuna waa magaalada Marka.",
+          "location": "Wuxuu ku yaallaa koonfurta Soomaaliya, isagoo dhinaca waqooyi-bari ka xiga Muqdisho, dhinaca barina ay kaga teedsan tahay Badweynta Hindiya.",
+          "district_count": 8,
+          "districts": [
+            "Afgooye",
+            "Awdheegle",
+            "Baraawe",
+            "Kurtunwaarey",
+            "Marka",
+            "Qoryooley",
+            "Sablaale",
+            "Wanlaweyn"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay beeraha waraabka ee Webiga Shabeelle (sida mooska dhoofka, liinta, canbaha, galleyda, iyo khudaarta), dhaqashada lo'da, iyo xeebaha taariikhiga ah ee Baraawe iyo Marka."
+        },
+        {
+          "region": "Baay",
+          "capital": "Baydhabo",
+          "description": "Gobolka Baay waa xarunta maamulka Koonfur Galbeed, waana gobol caan ku ah wax-soo-saarka dalagyada roobka ku baxa, caasimaddiisuna waa magaalada Baydhabo.",
+          "location": "Wuxuu ku yaallaa koonfur-galbeed ee Soomaaliya, isagoo u dhexeeya Bakool, Hiiraan, Shabeellaha Hoose, Jubbada Dhexe, iyo Gedo.",
+          "district_count": 4,
+          "districts": [
+            "Baydhabo",
+            "Buurhakaba",
+            "Diinsoor",
+            "Qansaxdheere"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay beeraha roobka ku baxa—gaar ahaan soo saarista masagada (hadhuudhka) ugu badan Soomaaliya, digirta, iyo sisinta—sidoo kale wuxuu ku fiican yahay dhaqashada lo'da iyo geela."
+        },
+        {
+          "region": "Bakool",
+          "capital": "Xudur",
+          "description": "Gobolka Bakool waa gobol xoolo-dhaqato iyo beeraley ah oo ku yaalla koonfur-galbeed ee dalka, caasimaddiisuna waa magaalada Xudur.",
+          "location": "Wuxuu ku yaallaa koonfur-galbeed ee Soomaaliya, isagoo xuduud dheer la leh Itoobiya dhinaca waqooyi, waxaana dhinacyada kale ka xiga Hiiraan, Baay, iyo Gedo.",
+          "district_count": 5,
+          "districts": [
+            "Ceelbarde",
+            "Rabdhuure",
+            "Tiyeeglow",
+            "Waajid",
+            "Xudur"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay dhaqashada xoolaha nool (geela, ariga, iyo lo'da), beeraha roobka ku baxa, iyo ganacsiga xuduudda ee isku xira gobollada koonfur-galbeed iyo Itoobiya."
+        },
+        {
+          "region": "Gedo",
+          "capital": "Garbahaarey",
+          "description": "Gobolka Gedo waa gobol istiraatiiji ah oo isku xira ganacsiga saddex dal, waxaana dhex mara Webiga Jubba, caasimaddiisuna waa magaalada Garbahaarey.",
+          "location": "Wuxuu ku yaallaa cidhifka koonfur-galbeed ee dalka, isagoo xuduud la leh labada dal ee Itoobiya iyo Kenya.",
+          "district_count": 7,
+          "districts": [
+            "Baardheere",
+            "Beled Xaawo",
+            "Buurdhuubo",
+            "Ceelwaaq",
+            "Doolow",
+            "Garbahaarey",
+            "Luuq"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay ganacsiga xuduudaha (Soomaaliya, Kenya, iyo Itoobiya), beeraha waraabka ee Webiga Jubba (gaar ahaan basasha iyo miraha degmada Baardheere), iyo dhaqashada geela iyo ariga."
+        },
+        {
+          "region": "Jubbada Dhexe",
+          "capital": "Bu'aale",
+          "description": "Gobolka Jubbada Dhexe waa gobol hodan ku ah dhul beereedka bacriminta ah ee Webiga Jubba, caasimaddiisuna waa magaalada Bu'aale.",
+          "location": "Wuxuu ku yaallaa koonfurta Soomaaliya, isagoo u dhexeeya Gedo, Baay, Shabeellaha Hoose, iyo Jubbada Hoose, waxaana dhex mara Webiga Jubba.",
+          "district_count": 3,
+          "districts": [
+            "Bu'aale",
+            "Jilib",
+            "Saakow"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay beeraha waraabka ee Webiga Jubba (gaar ahaan sisinta, galleyda, mooska, iyo sonkorta) iyo dhaqashada lo'da."
+        },
+        {
+          "region": "Jubbada Hoose",
+          "capital": "Kismaayo",
+          "description": "Gobolka Jubbada Hoose waa gobol leh kheyraad dabiici ah oo aad u badan oo isugu jira bad, webi, beero, xoolo, iyo keymo, caasimaddiisuna waa magaalada Kismaayo.",
+          "location": "Wuxuu ku yaallaa cidhifka ugu hooseeya ee koonfurta Soomaaliya, isagoo xuduud la leh dalka Kenya iyo Badweynta Hindiya, waxaana badda kaga darsama Webiga Jubba.",
+          "district_count": 4,
+          "districts": [
+            "Afmadow",
+            "Badhaadhe",
+            "Jamaame",
+            "Kismaayo"
+          ],
+          "strengths": "Gobolku wuxuu ku fiican yahay ganacsiga Dekedda caalamiga ah ee Kismaayo, kalluumaysiga badda, beeraha Webiga Jubba (Jamaame), dhaqashada lo'da ugu badan Soomaaliya (Afmadow), iyo dalxiiska jasiiradaha quruxda badan ee Baajuuni iyo keymaha duurjoogta ah."
+        }
+      ]
+    }
+  }
+}

@@ -1,428 +1,420 @@
 <?xml version="1.0" encoding="utf-8"?>
 <androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/attractionDetailMain"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:background="@color/surface_background">
+    android:background="@color/travel_background">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarAttraction"
+        android:layout_width="match_parent"
+        android:layout_height="310dp"
+        android:background="@android:color/transparent"
+        app:elevation="0dp">
+
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:id="@+id/collapsingToolbarAttraction"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:collapsedTitleTextColor="@color/travel_text_primary"
+            app:contentScrim="@color/travel_surface"
+            app:expandedTitleGravity="bottom|start"
+            app:expandedTitleMarginBottom="20dp"
+            app:expandedTitleMarginStart="20dp"
+            app:expandedTitleTextColor="@color/white"
+            app:layout_scrollFlags="scroll|exitUntilCollapsed|snap">
+
+            <ImageView
+                android:id="@+id/ivAttractionHero"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Destination cover photograph"
+                android:scaleType="centerCrop"
+                app:layout_collapseMode="parallax" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/scrim_hero_bottom" />
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbarAttraction"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:layout_collapseMode="pin"
+                app:navigationIcon="@drawable/ic_arrow_back"
+                app:navigationIconTint="@color/white">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnBookmarkDetail"
+                    style="@style/Widget.Material3.Button.IconButton"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_gravity="end"
+                    android:layout_marginEnd="8dp"
+                    android:contentDescription="Save to favorites"
+                    app:backgroundTint="#4D000000"
+                    app:icon="@drawable/ic_bookmark_outline"
+                    app:iconTint="@color/white" />
+            </com.google.android.material.appbar.MaterialToolbar>
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
 
     <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollAttractionDetail"
         android:layout_width="match_parent"
         android:layout_height="match_parent"
-        android:fillViewport="true">
+        android:clipToPadding="false"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
 
         <LinearLayout
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:orientation="vertical">
+            android:orientation="vertical"
+            android:padding="20dp">
 
-            <!-- Hero Image Header Section (260dp) -->
-            <RelativeLayout
-                android:layout_width="match_parent"
-                android:layout_height="260dp">
-
-                <ImageView
-                    android:id="@+id/ivAttractionHero"
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:contentDescription="Attraction Hero"
-                    android:scaleType="centerCrop"
-                    android:src="@drawable/liido_beach" />
-
-                <!-- Bottom Scrim Gradient for text contrast -->
-                <View
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent"
-                    android:background="@drawable/scrim_gradient_bottom" />
-
-                <!-- Floating Top Action Bar: Back & Share -->
-                <RelativeLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_alignParentTop="true"
-                    android:padding="16dp">
-
-                    <com.google.android.material.card.MaterialCardView
-                        android:layout_width="40dp"
-                        android:layout_height="40dp"
-                        android:layout_alignParentStart="true"
-                        app:cardBackgroundColor="#80000000"
-                        app:cardCornerRadius="20dp"
-                        app:cardElevation="0dp"
-                        app:strokeWidth="0dp">
-
-                        <ImageButton
-                            android:id="@+id/btnBackDetail"
-                            android:layout_width="match_parent"
-                            android:layout_height="match_parent"
-                            android:background="?attr/selectableItemBackgroundBorderless"
-                            android:contentDescription="@string/back"
-                            android:padding="10dp"
-                            android:src="@drawable/ic_arrow_back"
-                            app:tint="@color/white" />
-                    </com.google.android.material.card.MaterialCardView>
-
-                    <com.google.android.material.card.MaterialCardView
-                        android:layout_width="40dp"
-                        android:layout_height="40dp"
-                        android:layout_alignParentEnd="true"
-                        app:cardBackgroundColor="#80000000"
-                        app:cardCornerRadius="20dp"
-                        app:cardElevation="0dp"
-                        app:strokeWidth="0dp">
-
-                        <ImageButton
-                            android:id="@+id/btnBookmark"
-                            android:layout_width="match_parent"
-                            android:layout_height="match_parent"
-                            android:background="?attr/selectableItemBackgroundBorderless"
-                            android:contentDescription="Bookmark"
-                            android:padding="10dp"
-                            android:src="@drawable/ic_bookmark"
-                            app:tint="@color/white" />
-                    </com.google.android.material.card.MaterialCardView>
-                </RelativeLayout>
-
-                <!-- Hero Bottom Overlay (Badge, Title, Location) -->
-                <LinearLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="wrap_content"
-                    android:layout_alignParentBottom="true"
-                    android:orientation="vertical"
-                    android:paddingHorizontal="20dp"
-                    android:paddingBottom="20dp">
-
-                    <TextView
-                        android:id="@+id/tvDetailCategoryBadge"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:background="@drawable/bg_tag_pill"
-                        android:paddingHorizontal="10dp"
-                        android:paddingVertical="3dp"
-                        android:text="Beautiful Beaches"
-                        android:textColor="#059669"
-                        android:textSize="11sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:id="@+id/tvDetailAttractionTitle"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="6dp"
-                        android:shadowColor="#CC000000"
-                        android:shadowDx="0"
-                        android:shadowDy="2"
-                        android:shadowRadius="4"
-                        android:text="Liido Beach"
-                        android:textColor="@color/white"
-                        android:textSize="26sp"
-                        android:textStyle="bold" />
-
-                    <TextView
-                        android:id="@+id/tvDetailLocationBanner"
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_marginTop="2dp"
-                        android:drawableStart="@drawable/ic_location_pin"
-                        android:drawablePadding="5dp"
-                        android:drawableTint="#D1FAE5"
-                        android:gravity="center_vertical"
-                        android:shadowColor="#B3000000"
-                        android:shadowDx="0"
-                        android:shadowDy="1"
-                        android:shadowRadius="3"
-                        android:text="Mogadishu, Banaadir, Somalia"
-                        android:textColor="#D1FAE5"
-                        android:textSize="13.5sp"
-                        android:textStyle="bold" />
-                </LinearLayout>
-
-            </RelativeLayout>
-
-            <!-- Content Container -->
+            <!-- Category + Location Row -->
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="vertical"
-                android:padding="20dp">
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
 
-                <!-- 2-Stat Row: Location & GPS Coordinates -->
+                <TextView
+                    android:id="@+id/tvDetailType"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_tag_pill"
+                    android:fontFamily="@font/inter_medium"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="5dp"
+                    android:text="Beaches"
+                    android:textColor="@color/travel_text_primary"
+                    android:textSize="12sp" />
+
+                <TextView
+                    android:id="@+id/tvDetailLocationBanner"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="10dp"
+                    android:layout_weight="1"
+                    android:ellipsize="end"
+                    android:fontFamily="@font/inter_medium"
+                    android:maxLines="1"
+                    android:text="Mogadishu, Banaadir"
+                    android:textColor="@color/travel_primary"
+                    android:textSize="13sp" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvPhotoAttribution"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter_regular"
+                android:text="Photo: Wikimedia Commons"
+                android:textColor="@color/travel_text_secondary"
+                android:textSize="11sp" />
+
+            <!-- Audio Overview Bar -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Travel.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp">
+
                 <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="16dp"
-                    android:baselineAligned="false"
-                    android:orientation="horizontal">
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal"
+                    android:padding="12dp">
 
-                    <!-- Stat 1: Category -->
-                    <com.google.android.material.card.MaterialCardView
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/btnPlayAudioGuide"
+                        style="@style/Widget.Material3.Button.IconButton.Filled"
+                        android:layout_width="48dp"
+                        android:layout_height="48dp"
+                        android:contentDescription="Play audio overview"
+                        app:backgroundTint="@color/travel_primary"
+                        app:icon="@drawable/ic_play"
+                        app:iconTint="@color/white" />
+
+                    <LinearLayout
                         android:layout_width="0dp"
                         android:layout_height="wrap_content"
-                        android:layout_marginEnd="6dp"
+                        android:layout_marginStart="12dp"
                         android:layout_weight="1"
-                        app:cardBackgroundColor="@color/card_background"
-                        app:cardCornerRadius="18dp"
-                        app:cardElevation="2dp"
-                        app:strokeColor="@color/card_stroke"
-                        app:strokeWidth="1dp">
+                        android:orientation="vertical">
 
-                        <LinearLayout
-                            android:layout_width="match_parent"
+                        <TextView
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            android:padding="14dp">
+                            android:fontFamily="@font/plus_jakarta_sans_semibold"
+                            android:text="Audio Destination Overview"
+                            android:textColor="@color/travel_text_primary"
+                            android:textSize="14sp" />
 
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:drawableStart="@drawable/ic_capitol_building"
-                                android:drawablePadding="6dp"
-                                android:drawableTint="@color/color_active_green"
-                                android:gravity="center_vertical"
-                                android:text="Attraction Type"
-                                android:textColor="@color/color_active_green"
-                                android:textSize="11.5sp"
-                                android:textStyle="bold" />
-
-                            <TextView
-                                android:id="@+id/tvDetailType"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_marginTop="4dp"
-                                android:ellipsize="end"
-                                android:maxLines="1"
-                                android:text="Coastal Beach"
-                                android:textColor="@color/text_primary"
-                                android:textSize="15sp"
-                                android:textStyle="bold" />
-                        </LinearLayout>
-                    </com.google.android.material.card.MaterialCardView>
-
-                    <!-- Stat 2: Coordinates -->
-                    <com.google.android.material.card.MaterialCardView
-                        android:layout_width="0dp"
-                        android:layout_height="wrap_content"
-                        android:layout_marginStart="6dp"
-                        android:layout_weight="1"
-                        app:cardBackgroundColor="@color/card_background"
-                        app:cardCornerRadius="18dp"
-                        app:cardElevation="2dp"
-                        app:strokeColor="@color/card_stroke"
-                        app:strokeWidth="1dp">
-
-                        <LinearLayout
-                            android:layout_width="match_parent"
+                        <TextView
+                            android:id="@+id/tvAudioSubtitle"
+                            android:layout_width="wrap_content"
                             android:layout_height="wrap_content"
-                            android:orientation="vertical"
-                            android:padding="14dp">
-
-                            <TextView
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:drawableStart="@drawable/ic_location_pin"
-                                android:drawablePadding="6dp"
-                                android:drawableTint="@color/color_active_blue"
-                                android:gravity="center_vertical"
-                                android:text="GPS Coordinates"
-                                android:textColor="@color/color_active_blue"
-                                android:textSize="11.5sp"
-                                android:textStyle="bold" />
-
-                            <TextView
-                                android:id="@+id/tvDetailCoordinates"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:layout_marginTop="4dp"
-                                android:ellipsize="end"
-                                android:maxLines="1"
-                                android:text="2.0371° N, 45.3638° E"
-                                android:textColor="@color/text_primary"
-                                android:textSize="14sp"
-                                android:textStyle="bold" />
-                        </LinearLayout>
-                    </com.google.android.material.card.MaterialCardView>
-
+                            android:fontFamily="@font/inter_regular"
+                            android:text="Tap play to listen offline"
+                            android:textColor="@color/travel_text_secondary"
+                            android:textSize="12sp" />
+                    </LinearLayout>
                 </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
-                <!-- Detailed Description & History Card -->
-                <com.google.android.material.card.MaterialCardView
+            <!-- Overview Description -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:text="Overview"
+                android:textColor="@color/travel_text_primary"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/tvDetailFullDescription"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter_regular"
+                android:lineSpacingMultiplier="1.35"
+                android:textColor="@color/travel_text_primary"
+                android:textSize="15sp" />
+
+            <!-- Photo Gallery -->
+            <TextView
+                android:id="@+id/tvGalleryHeading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="22dp"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:text="Photo Gallery"
+                android:textColor="@color/travel_text_primary"
+                android:textSize="18sp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvDetailGallery"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:clipToPadding="false" />
+
+            <!-- Historical Background -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Travel.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp">
+
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="20dp"
-                    app:cardBackgroundColor="@color/card_background"
-                    app:cardCornerRadius="20dp"
-                    app:cardElevation="2dp"
-                    app:strokeColor="@color/card_stroke"
-                    app:strokeWidth="1dp">
+                    android:orientation="vertical"
+                    android:padding="16dp">
 
-                    <LinearLayout
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_bold"
+                        android:text="Historical Background"
+                        android:textColor="@color/travel_primary"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/tvDetailHistory"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="18dp">
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="@font/inter_regular"
+                        android:lineSpacingMultiplier="1.35"
+                        android:textColor="@color/travel_text_primary"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
-                        <TextView
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:drawableStart="@drawable/ic_book_open"
-                            android:drawablePadding="6dp"
-                            android:drawableTint="@color/color_active_green"
-                            android:gravity="center_vertical"
-                            android:text="About &amp; Historical Significance"
-                            android:textColor="@color/color_active_green"
-                            android:textSize="14sp"
-                            android:textStyle="bold" />
+            <!-- Cultural Information -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Travel.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
 
-                        <TextView
-                            android:id="@+id/tvDetailFullDescription"
-                            android:layout_width="wrap_content"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="10dp"
-                            android:lineSpacingExtra="5dp"
-                            android:text="Detailed description of the attraction goes here..."
-                            android:textColor="@color/text_primary"
-                            android:textSize="14.5sp" />
-
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
-
-                <!-- Audio Guide Walking Tour Preview Card -->
-                <com.google.android.material.card.MaterialCardView
+                <LinearLayout
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:layout_marginBottom="20dp"
-                    app:cardBackgroundColor="@color/dalxiis_card_bg"
-                    app:cardCornerRadius="20dp"
-                    app:cardElevation="2dp"
-                    app:strokeColor="@color/card_stroke"
-                    app:strokeWidth="1dp">
+                    android:orientation="vertical"
+                    android:padding="16dp">
 
-                    <LinearLayout
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_bold"
+                        android:text="Cultural Information"
+                        android:textColor="@color/travel_primary"
+                        android:textSize="16sp" />
+
+                    <TextView
+                        android:id="@+id/tvDetailCulture"
                         android:layout_width="match_parent"
                         android:layout_height="wrap_content"
-                        android:orientation="vertical"
-                        android:padding="18dp">
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="@font/inter_regular"
+                        android:lineSpacingMultiplier="1.35"
+                        android:textColor="@color/travel_text_primary"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:gravity="center_vertical"
-                            android:orientation="horizontal">
+            <!-- Best Time to Visit & Location -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Travel.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
 
-                            <TextView
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_weight="1"
-                                android:drawableStart="@drawable/ic_play"
-                                android:drawablePadding="6dp"
-                                android:drawableTint="@color/dalxiis_teal"
-                                android:gravity="center_vertical"
-                                android:text="Audio Tour Guide Preview"
-                                android:textColor="@color/dalxiis_teal"
-                                android:textSize="14sp"
-                                android:textStyle="bold" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
 
-                            <TextView
-                                android:id="@+id/tvAudioDuration"
-                                android:layout_width="wrap_content"
-                                android:layout_height="wrap_content"
-                                android:background="@drawable/bg_tag_pill"
-                                android:paddingHorizontal="8dp"
-                                android:paddingVertical="3dp"
-                                android:text="04:30 Walking Tour"
-                                android:textColor="#059669"
-                                android:textSize="11sp"
-                                android:textStyle="bold" />
-                        </LinearLayout>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_bold"
+                        android:text="Best Time to Visit"
+                        android:textColor="@color/travel_primary"
+                        android:textSize="15sp" />
 
-                        <!-- Audio Player Progress Bar & Controls -->
-                        <LinearLayout
-                            android:layout_width="match_parent"
-                            android:layout_height="wrap_content"
-                            android:layout_marginTop="14dp"
-                            android:gravity="center_vertical"
-                            android:orientation="horizontal">
+                    <TextView
+                        android:id="@+id/tvDetailBestTime"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:fontFamily="@font/inter_regular"
+                        android:lineSpacingMultiplier="1.3"
+                        android:textColor="@color/travel_text_primary"
+                        android:textSize="14sp" />
 
-                            <ImageButton
-                                android:id="@+id/btnPlayAudioGuide"
-                                android:layout_width="44dp"
-                                android:layout_height="44dp"
-                                android:background="@drawable/bg_status_pill_ready"
-                                android:contentDescription="Play Audio Guide"
-                                android:src="@drawable/ic_play"
-                                app:tint="@color/dalxiis_teal" />
+                    <View
+                        android:layout_width="match_parent"
+                        android:layout_height="1dp"
+                        android:layout_marginVertical="12dp"
+                        android:background="@color/travel_outline" />
 
-                            <LinearLayout
-                                android:layout_width="0dp"
-                                android:layout_height="wrap_content"
-                                android:layout_marginStart="12dp"
-                                android:layout_weight="1"
-                                android:orientation="vertical">
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_bold"
+                        android:text="Location &amp; Coordinates"
+                        android:textColor="@color/travel_primary"
+                        android:textSize="15sp" />
 
-                                <SeekBar
-                                    android:id="@+id/seekBarAudio"
-                                    android:layout_width="match_parent"
-                                    android:layout_height="wrap_content"
-                                    android:max="100"
-                                    android:progress="0"
-                                    android:progressTint="@color/dalxiis_teal"
-                                    android:thumbTint="@color/dalxiis_teal" />
+                    <TextView
+                        android:id="@+id/tvDetailCoordinates"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="6dp"
+                        android:fontFamily="@font/inter_regular"
+                        android:textColor="@color/travel_text_secondary"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
-                                <RelativeLayout
-                                    android:layout_width="match_parent"
-                                    android:layout_height="wrap_content"
-                                    android:paddingHorizontal="10dp">
+            <!-- Travel Recommendations -->
+            <com.google.android.material.card.MaterialCardView
+                style="@style/Widget.Travel.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp">
 
-                                    <TextView
-                                        android:id="@+id/tvAudioCurrentTime"
-                                        android:layout_width="wrap_content"
-                                        android:layout_height="wrap_content"
-                                        android:layout_alignParentStart="true"
-                                        android:text="00:00"
-                                        android:textColor="@color/text_secondary"
-                                        android:textSize="11sp" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
 
-                                    <TextView
-                                        android:id="@+id/tvAudioTotalTime"
-                                        android:layout_width="wrap_content"
-                                        android:layout_height="wrap_content"
-                                        android:layout_alignParentEnd="true"
-                                        android:text="04:30"
-                                        android:textColor="@color/text_secondary"
-                                        android:textSize="11sp" />
-                                </RelativeLayout>
-                            </LinearLayout>
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:fontFamily="@font/plus_jakarta_sans_bold"
+                        android:text="Travel Recommendations"
+                        android:textColor="@color/travel_primary"
+                        android:textSize="16sp" />
 
-                        </LinearLayout>
+                    <TextView
+                        android:id="@+id/tvDetailRecommendations"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:fontFamily="@font/inter_regular"
+                        android:lineSpacingMultiplier="1.35"
+                        android:textColor="@color/travel_text_primary"
+                        android:textSize="14sp" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
 
-                    </LinearLayout>
-                </com.google.android.material.card.MaterialCardView>
+            <!-- Primary Actions: Save to Favorites + View on Map -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="horizontal">
 
-                <!-- Open in Google Maps Button -->
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnSaveFavoriteAction"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_marginEnd="8dp"
+                    android:layout_weight="1"
+                    android:text="Save"
+                    android:textAllCaps="false"
+                    app:backgroundTint="@color/travel_primary_container"
+                    app:cornerRadius="16dp"
+                    app:icon="@drawable/ic_bookmark_outline"
+                    app:iconGravity="textStart" />
+
                 <com.google.android.material.button.MaterialButton
                     android:id="@+id/btnOpenGoogleMaps"
-                    android:layout_width="match_parent"
-                    android:layout_height="56dp"
-                    android:layout_marginBottom="12dp"
-                    android:backgroundTint="#0284C7"
-                    android:elevation="3dp"
-                    android:gravity="center"
-                    android:letterSpacing="0.02"
-                    android:text="Open in Google Maps"
+                    style="@style/Widget.Material3.Button"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_marginStart="8dp"
+                    android:layout_weight="1.3"
+                    android:text="View on Map"
                     android:textAllCaps="false"
-                    android:textColor="@color/white"
-                    android:textSize="15.5sp"
-                    android:textStyle="bold"
+                    app:backgroundTint="@color/travel_primary"
                     app:cornerRadius="16dp"
-                    app:icon="@drawable/ic_location_pin"
-                    app:iconGravity="textStart"
-                    app:iconPadding="10dp"
-                    app:iconTint="@color/white" />
-
+                    app:icon="@drawable/ic_map"
+                    app:iconGravity="textStart" />
             </LinearLayout>
+
+            <!-- Nearby Attractions -->
+            <TextView
+                android:id="@+id/tvNearbyHeading"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:text="Nearby &amp; Related Places"
+                android:textColor="@color/travel_text_primary"
+                android:textSize="18sp" />
+
+            <androidx.recyclerview.widget.RecyclerView
+                android:id="@+id/rvNearbyDestinations"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:clipToPadding="false" />
 
         </LinearLayout>
     </androidx.core.widget.NestedScrollView>
 
 </androidx.coordinatorlayout.widget.CoordinatorLayout>
-

@@ -37,6 +37,8 @@ public class SomaliaInteractiveMapView extends View {
     private Paint paintStroke;
     private Paint paintSelected;
     private Paint paintText;
+    private Paint paintTextHalo;
+    private boolean isNightMode = false;
     
     private Matrix scaleMatrix;
     private final RectF originalBounds = new RectF();
@@ -72,24 +74,34 @@ public class SomaliaInteractiveMapView extends View {
     }
 
     private void init() {
+        int nightFlags = getResources().getConfiguration().uiMode & android.content.res.Configuration.UI_MODE_NIGHT_MASK;
+        isNightMode = nightFlags == android.content.res.Configuration.UI_MODE_NIGHT_YES;
+
         paintFill = new Paint(Paint.ANTI_ALIAS_FLAG);
-        paintFill.setColor(Color.parseColor("#E6F4EA"));
+        paintFill.setColor(Color.parseColor(isNightMode ? "#1E3A4C" : "#CBE7F5"));
         paintFill.setStyle(Paint.Style.FILL);
 
         paintSelected = new Paint(Paint.ANTI_ALIAS_FLAG);
-        paintSelected.setColor(Color.parseColor("#059669"));
+        paintSelected.setColor(Color.parseColor("#E09F3E"));
         paintSelected.setStyle(Paint.Style.FILL);
 
         paintStroke = new Paint(Paint.ANTI_ALIAS_FLAG);
-        paintStroke.setColor(Color.WHITE);
+        paintStroke.setColor(Color.parseColor(isNightMode ? "#48B4E8" : "#0077B6"));
         paintStroke.setStyle(Paint.Style.STROKE);
-        paintStroke.setStrokeWidth(2f);
-        
+        paintStroke.setStrokeWidth(2.6f);
+
         paintText = new Paint(Paint.ANTI_ALIAS_FLAG);
-        paintText.setColor(Color.parseColor("#0F766E"));
+        paintText.setColor(Color.parseColor(isNightMode ? "#EFF4F7" : "#00263D"));
         paintText.setTextSize(20f);
         paintText.setTextAlign(Paint.Align.CENTER);
         paintText.setFakeBoldText(true);
+
+        paintTextHalo = new Paint(Paint.ANTI_ALIAS_FLAG);
+        paintTextHalo.setColor(Color.parseColor(isNightMode ? "#CC12181B" : "#D9FFFFFF"));
+        paintTextHalo.setStyle(Paint.Style.STROKE);
+        paintTextHalo.setStrokeJoin(Paint.Join.ROUND);
+        paintTextHalo.setTextAlign(Paint.Align.CENTER);
+        paintTextHalo.setFakeBoldText(true);
 
         scaleMatrix = new Matrix();
 
@@ -219,7 +231,12 @@ public class SomaliaInteractiveMapView extends View {
                     originalBounds.union(bounds);
                 }
 
-                postInvalidate();
+                post(() -> {
+                    if (getWidth() > 0 && getHeight() > 0) {
+                        onSizeChanged(getWidth(), getHeight(), 0, 0);
+                    }
+                    invalidate();
+                });
 
             } catch (Exception e) {
                 e.printStackTrace();
@@ -267,7 +284,9 @@ public class SomaliaInteractiveMapView extends View {
     protected void onDraw(Canvas canvas) {
         super.onDraw(canvas);
 
-        if (originalBounds.isEmpty() && !regionPaths.isEmpty()) {
+        if (!regionPaths.isEmpty() && !originalBounds.isEmpty()
+                && regionPaths.get(0).scaledPath.isEmpty()
+                && getWidth() > 0 && getHeight() > 0) {
             onSizeChanged(getWidth(), getHeight(), 0, 0);
         }
 
@@ -284,22 +303,27 @@ public class SomaliaInteractiveMapView extends View {
         }
         canvas.restore();
         
-        // Draw labels dynamically ONLY when zoomed in
-        if (scaleFactor >= 1.8f) {
-            paintText.setTextSize(26f); 
-            Paint.FontMetrics fm = paintText.getFontMetrics();
-            float yOffset = (fm.descent - fm.ascent) / 2 - fm.descent;
+        // Always draw region labels at every zoom level with adaptive sizing and high-contrast halo
+        float density = getResources().getDisplayMetrics().density;
+        float textSizePx = Math.min(13f * density, (8.2f + (scaleFactor - 1f) * 2.4f) * density);
+        paintText.setTextSize(textSizePx);
+        paintTextHalo.setTextSize(textSizePx);
+        paintTextHalo.setStrokeWidth(2.2f * density);
 
-            for (LabelPoint lp : labelPoints) {
-                if (lp.x > 0 && lp.y > 0) {
-                    float screenX = lp.x * scaleFactor + translateX;
-                    float screenY = lp.y * scaleFactor + translateY;
-                    
-                    boolean isSelected = lp.id != null && lp.id.equals(selectedRegionId);
-                    paintText.setColor(isSelected ? Color.WHITE : Color.parseColor("#0F766E"));
-                    
-                    canvas.drawText(lp.name, screenX, screenY + yOffset, paintText);
-                }
+        Paint.FontMetrics fm = paintText.getFontMetrics();
+        float yOffset = (fm.descent - fm.ascent) / 2f - fm.descent;
+        int defaultTextColor = Color.parseColor(isNightMode ? "#EFF4F7" : "#00263D");
+
+        for (LabelPoint lp : labelPoints) {
+            if (lp.x > 0 && lp.y > 0) {
+                float screenX = lp.x * scaleFactor + translateX;
+                float screenY = lp.y * scaleFactor + translateY;
+
+                boolean isSelected = lp.id != null && lp.id.equals(selectedRegionId);
+                paintText.setColor(isSelected ? Color.WHITE : defaultTextColor);
+
+                canvas.drawText(lp.name, screenX, screenY + yOffset, paintTextHalo);
+                canvas.drawText(lp.name, screenX, screenY + yOffset, paintText);
             }
         }
     }
@@ -307,10 +331,11 @@ public class SomaliaInteractiveMapView extends View {
     @SuppressLint("ClickableViewAccessibility")
     @Override
     public boolean onTouchEvent(MotionEvent event) {
-        // Disallow the NestedScrollView from intercepting touch events
-        // so the map can properly consume panning and zooming gestures.
+        // Only intercept parent NestedScrollView when zoomed in or pinching (2+ fingers)
+        // so single-finger vertical scrolling smoothly reaches the Regions list below.
         if (getParent() != null) {
-            getParent().requestDisallowInterceptTouchEvent(true);
+            boolean shouldIntercept = scaleFactor > 1.05f || event.getPointerCount() > 1;
+            getParent().requestDisallowInterceptTouchEvent(shouldIntercept);
         }
 
         // Pass event to detectors for zooming and panning

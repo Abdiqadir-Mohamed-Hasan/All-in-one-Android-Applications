@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/storyDetailMain"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/somalia_background"
+    android:fitsSystemWindows="false">
+
+    <com.google.android.material.appbar.AppBarLayout
+        android:id="@+id/appBarStory"
+        android:layout_width="match_parent"
+        android:layout_height="296dp"
+        android:background="@color/somalia_primary"
+        android:theme="@style/ThemeOverlay.Material3.Dark">
+
+        <com.google.android.material.appbar.CollapsingToolbarLayout
+            android:id="@+id/collapsingToolbarStory"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            app:collapsedTitleTextAppearance="@style/TextAppearance.Somalia.CollapsingCollapsed"
+            app:contentScrim="@color/somalia_surface"
+            app:expandedTitleGravity="bottom|start"
+            app:expandedTitleMarginBottom="42dp"
+            app:expandedTitleMarginEnd="20dp"
+            app:expandedTitleMarginStart="20dp"
+            app:expandedTitleTextAppearance="@style/TextAppearance.Somalia.CollapsingExpanded"
+            app:layout_scrollFlags="scroll|exitUntilCollapsed|snap">
+
+            <!-- Clean editorial fallback backdrop when no photo exists -->
+            <LinearLayout
+                android:id="@+id/layoutStoryHeroFallback"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@color/somalia_primary"
+                android:gravity="center"
+                android:orientation="vertical"
+                app:layout_collapseMode="parallax">
+
+                <TextView
+                    android:id="@+id/tvStoryHeroMonogram"
+                    android:layout_width="84dp"
+                    android:layout_height="84dp"
+                    android:background="@drawable/bg_tag_pill"
+                    android:backgroundTint="#2EFFFFFF"
+                    android:fontFamily="@font/plus_jakarta_sans_bold"
+                    android:gravity="center"
+                    android:text="01"
+                    android:textColor="@color/white"
+                    android:textSize="30sp" />
+            </LinearLayout>
+
+            <!-- Verified Real Photograph from Internet -->
+            <ImageView
+                android:id="@+id/ivStoryHero"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Historical photograph"
+                android:scaleType="centerCrop"
+                android:visibility="gone"
+                app:layout_collapseMode="parallax"
+                app:layout_collapseParallaxMultiplier="0.65" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="104dp"
+                android:background="@drawable/scrim_hero_top"
+                app:layout_collapseMode="parallax" />
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="176dp"
+                android:layout_gravity="bottom"
+                android:background="@drawable/scrim_hero_bottom"
+                app:layout_collapseMode="parallax" />
+
+            <TextView
+                android:id="@+id/tvStoryHeroBadge"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_gravity="bottom|start"
+                android:layout_marginStart="20dp"
+                android:layout_marginBottom="14dp"
+                android:fontFamily="@font/inter_medium"
+                android:text="Qarnigii 10aad – Qarnigii 17aad"
+                android:textColor="#FDECCF"
+                android:textSize="13sp"
+                app:layout_collapseMode="parallax" />
+
+            <com.google.android.material.appbar.MaterialToolbar
+                android:id="@+id/toolbarStory"
+                android:layout_width="match_parent"
+                android:layout_height="?attr/actionBarSize"
+                app:layout_collapseMode="pin"
+                app:navigationIcon="@drawable/ic_arrow_back"
+                app:navigationIconTint="@color/white">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnShareStory"
+                    style="@style/Widget.Material3.Button.IconButton.Filled.Tonal"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_gravity="end"
+                    android:layout_marginEnd="12dp"
+                    android:contentDescription="Share article"
+                    app:backgroundTint="#59000000"
+                    app:icon="@drawable/ic_share"
+                    app:iconTint="@color/white" />
+            </com.google.android.material.appbar.MaterialToolbar>
+
+        </com.google.android.material.appbar.CollapsingToolbarLayout>
+    </com.google.android.material.appbar.AppBarLayout>
+
+    <androidx.core.widget.NestedScrollView
+        android:id="@+id/scrollStoryDetail"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:clipToPadding="false"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingHorizontal="16dp"
+            android:paddingTop="16dp"
+            android:paddingBottom="24dp">
+
+            <!-- Section Pill + Era Progress -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:id="@+id/tvStoryDetailSection"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:background="@drawable/bg_tag_pill"
+                    android:backgroundTint="@color/somalia_secondary_container"
+                    android:fontFamily="@font/inter_medium"
+                    android:paddingHorizontal="12dp"
+                    android:paddingVertical="5dp"
+                    android:text="Taariikhda Soomaaliya"
+                    android:textColor="@color/somalia_on_secondary_container"
+                    android:textSize="12sp" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <TextView
+                    android:id="@+id/tvStageStepIndicator"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:fontFamily="@font/inter_medium"
+                    android:textColor="@color/somalia_on_surface_variant"
+                    android:textSize="12.5sp"
+                    android:visibility="gone" />
+            </LinearLayout>
+
+            <TextView
+                android:id="@+id/tvStoryDetailTitle"
+                style="@style/TextAppearance.Somalia.HeadlineMedium"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:textColor="@color/somalia_on_surface" />
+
+            <!-- Interactive Reader Toolbar: Listen + Text Size -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStoryListen"
+                    style="@style/Widget.Material3.Button.TonalButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:text="Dhageyso"
+                    app:cornerRadius="14dp"
+                    app:icon="@drawable/ic_volume_up" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnStoryLanguage"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="wrap_content"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:text="English"
+                    android:textAllCaps="false"
+                    app:cornerRadius="14dp"
+                    app:icon="@drawable/ic_translate"
+                    app:strokeColor="@color/somalia_primary" />
+
+                <View
+                    android:layout_width="0dp"
+                    android:layout_height="1dp"
+                    android:layout_weight="1" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnTextSmaller"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:contentDescription="Decrease text size"
+                    android:insetLeft="0dp"
+                    android:insetRight="0dp"
+                    android:padding="0dp"
+                    android:text="A-"
+                    app:cornerRadius="12dp"
+                    app:strokeColor="@color/somalia_outline_variant" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnTextLarger"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="48dp"
+                    android:layout_height="48dp"
+                    android:layout_marginStart="8dp"
+                    android:contentDescription="Increase text size"
+                    android:insetLeft="0dp"
+                    android:insetRight="0dp"
+                    android:padding="0dp"
+                    android:text="A+"
+                    app:cornerRadius="12dp"
+                    app:strokeColor="@color/somalia_outline_variant" />
+            </LinearLayout>
+
+            <!-- Key Highlights Card (Qodobbo Muhiim ah) -->
+            <com.google.android.material.card.MaterialCardView
+                android:id="@+id/cardKeyHighlights"
+                style="@style/Widget.Somalia.Card"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:visibility="gone"
+                app:cardBackgroundColor="@color/somalia_primary_container"
+                app:cardCornerRadius="20dp"
+                app:strokeWidth="0dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="18dp">
+
+                    <TextView
+                        android:id="@+id/tvHighlightsHeader"
+                        style="@style/TextAppearance.Somalia.TitleMedium"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Qodobbo Muhiim ah"
+                        android:textColor="@color/somalia_on_primary_container" />
+
+                    <LinearLayout
+                        android:id="@+id/containerHighlights"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="10dp"
+                        android:orientation="vertical" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <!-- Structured Reading Sections Container -->
+            <LinearLayout
+                android:id="@+id/containerStructuredSections"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:orientation="vertical" />
+
+            <!-- Fallback Single Body (used only when no sections exist) -->
+            <TextView
+                android:id="@+id/tvStoryDetailBody"
+                style="@style/TextAppearance.Somalia.BodyLarge"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="12dp"
+                android:lineSpacingMultiplier="1.45"
+                android:textColor="@color/somalia_on_surface_variant"
+                android:textSize="16sp"
+                android:visibility="gone" />
+
+            <!-- Interactive Timeline Navigation (Prev / Next Stage for Taariikhda) -->
+            <LinearLayout
+                android:id="@+id/layoutStageNavigation"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:orientation="horizontal"
+                android:visibility="gone">
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnPrevStage"
+                    style="@style/Widget.Material3.Button.OutlinedButton"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_marginEnd="6dp"
+                    android:layout_weight="1"
+                    android:text="Hore"
+                    app:cornerRadius="16dp"
+                    app:strokeColor="@color/somalia_outline_variant" />
+
+                <com.google.android.material.button.MaterialButton
+                    android:id="@+id/btnNextStage"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_marginStart="6dp"
+                    android:layout_weight="1"
+                    android:text="Xiga"
+                    app:backgroundTint="@color/somalia_primary"
+                    app:cornerRadius="16dp" />
+            </LinearLayout>
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout>

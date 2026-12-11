@@ -1,7 +1,6 @@
 <resources xmlns:tools="http://schemas.android.com/tools">
-    <!-- Base application theme. -->
+    <!-- Base application theme (preserved for Assignment Hub & legacy assignments) -->
     <style name="Base.Theme.AllinoneController" parent="Theme.Material3.DayNight.NoActionBar">
-        <!-- Transparent status and navigation bar for edge-to-edge support -->
         <item name="android:statusBarColor">@android:color/transparent</item>
         <item name="android:navigationBarColor">@android:color/transparent</item>
         <item name="android:windowLightStatusBar">true</item>
@@ -10,9 +9,189 @@
 
     <style name="Theme.AllinoneController" parent="Base.Theme.AllinoneController" />
 
+    <!-- ================================================================ -->
+    <!-- Material Design 3 Theme: Learn Somalia & Somali Tour Guide       -->
+    <!-- ================================================================ -->
+    <style name="Base.Theme.SomaliaApp" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/somalia_primary</item>
+        <item name="colorOnPrimary">@color/somalia_on_primary</item>
+        <item name="colorPrimaryContainer">@color/somalia_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/somalia_on_primary_container</item>
+
+        <item name="colorSecondary">@color/somalia_secondary</item>
+        <item name="colorOnSecondary">@color/somalia_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/somalia_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/somalia_on_secondary_container</item>
+
+        <item name="colorTertiary">@color/somalia_tertiary</item>
+        <item name="colorOnTertiary">@color/somalia_on_tertiary</item>
+        <item name="colorTertiaryContainer">@color/somalia_tertiary_container</item>
+        <item name="colorOnTertiaryContainer">@color/somalia_on_tertiary_container</item>
+
+        <item name="android:colorBackground">@color/somalia_background</item>
+        <item name="colorSurface">@color/somalia_surface</item>
+        <item name="colorSurfaceContainerLowest">@color/somalia_surface_card</item>
+        <item name="colorSurfaceContainerLow">@color/somalia_surface_container_low</item>
+        <item name="colorSurfaceContainer">@color/somalia_surface_container</item>
+        <item name="colorSurfaceContainerHigh">@color/somalia_surface_container_high</item>
+        <item name="colorOnSurface">@color/somalia_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/somalia_on_surface_variant</item>
+        <item name="colorOutline">@color/somalia_outline</item>
+        <item name="colorOutlineVariant">@color/somalia_outline_variant</item>
+
+        <!-- Typography defaults -->
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+
+        <!-- Edge-to-Edge transparent system bars -->
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+    </style>
+
+    <style name="Theme.SomaliaApp" parent="Base.Theme.SomaliaApp" />
+
+    <!-- ================================================================ -->
+    <!-- Material Design 3 Theme: Somalia Travel Guide                    -->
+    <!-- ================================================================ -->
+    <style name="Base.Theme.SomaliaTravelGuide" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/travel_primary</item>
+        <item name="colorOnPrimary">@color/travel_on_primary</item>
+        <item name="colorPrimaryContainer">@color/travel_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/travel_on_primary_container</item>
+
+        <item name="colorSecondary">@color/travel_secondary</item>
+        <item name="colorOnSecondary">@color/travel_on_secondary</item>
+        <item name="colorSecondaryContainer">@color/travel_secondary_container</item>
+        <item name="colorOnSecondaryContainer">@color/travel_on_secondary_container</item>
+
+        <item name="android:colorBackground">@color/travel_background</item>
+        <item name="colorSurface">@color/travel_surface</item>
+        <item name="colorSurfaceContainer">@color/travel_surface_container</item>
+        <item name="colorOnSurface">@color/travel_on_surface</item>
+        <item name="colorOnSurfaceVariant">@color/travel_on_surface_variant</item>
+        <item name="colorOutlineVariant">@color/travel_outline_variant</item>
+
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar" tools:targetApi="o_mr1">true</item>
+    </style>
+
+    <style name="Theme.SomaliaTravelGuide" parent="Base.Theme.SomaliaTravelGuide" />
+
+    <style name="Widget.Travel.FilterChip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">16dp</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/travel_outline_variant</item>
+        <item name="chipBackgroundColor">@color/selector_travel_chip_bg</item>
+        <item name="android:textColor">@color/selector_travel_chip_text</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <style name="Widget.Travel.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/travel_outline_variant</item>
+        <item name="cardBackgroundColor">@color/travel_surface</item>
+    </style>
+
+    <!-- Typography Hierarchy (Plus Jakarta Sans headers + Inter body) -->
+    <style name="TextAppearance.Somalia.HeadlineLarge" parent="TextAppearance.Material3.HeadlineLarge">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="android:textSize">28sp</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.HeadlineMedium" parent="TextAppearance.Material3.HeadlineMedium">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="android:textSize">22sp</item>
+        <item name="android:letterSpacing">-0.015</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.TitleLarge" parent="TextAppearance.Material3.TitleLarge">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="fontFamily">@font/plus_jakarta_sans_bold</item>
+        <item name="android:textSize">18sp</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.TitleMedium" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:fontFamily">@font/plus_jakarta_sans_semibold</item>
+        <item name="fontFamily">@font/plus_jakarta_sans_semibold</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.BodyLarge" parent="TextAppearance.Material3.BodyLarge">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:lineSpacingMultiplier">1.35</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.BodyMedium" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:fontFamily">@font/inter_regular</item>
+        <item name="fontFamily">@font/inter_regular</item>
+        <item name="android:textSize">13.5sp</item>
+        <item name="android:lineSpacingMultiplier">1.3</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.LabelLarge" parent="TextAppearance.Material3.LabelLarge">
+        <item name="android:fontFamily">@font/inter_medium</item>
+        <item name="fontFamily">@font/inter_medium</item>
+        <item name="android:textSize">13sp</item>
+    </style>
+
+    <!-- Material 3 Filter Chip Style -->
+    <style name="Widget.Somalia.FilterChip" parent="Widget.Material3.Chip.Filter">
+        <item name="chipCornerRadius">16dp</item>
+        <item name="chipStrokeWidth">1dp</item>
+        <item name="chipStrokeColor">@color/somalia_outline_variant</item>
+        <item name="chipBackgroundColor">@color/selector_somalia_chip_bg</item>
+        <item name="android:textColor">@color/selector_somalia_chip_text</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="android:fontFamily">@font/inter_medium</item>
+    </style>
+
+    <!-- Material 3 Card Style (20dp rounded) -->
+    <style name="Widget.Somalia.Card" parent="Widget.Material3.CardView.Elevated">
+        <item name="cardCornerRadius">20dp</item>
+        <item name="cardElevation">0dp</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="strokeColor">@color/somalia_outline_variant</item>
+        <item name="cardBackgroundColor">@color/somalia_surface_card</item>
+    </style>
+
+    <!-- Collapsing Toolbar Title Styles -->
+    <style name="TextAppearance.Somalia.CollapsingExpanded" parent="TextAppearance.Somalia.HeadlineLarge">
+        <item name="android:textColor">@color/white</item>
+        <item name="android:textSize">26sp</item>
+    </style>
+
+    <style name="TextAppearance.Somalia.CollapsingCollapsed" parent="TextAppearance.Somalia.TitleLarge">
+        <item name="android:textColor">@color/somalia_on_surface</item>
+        <item name="android:textSize">18sp</item>
+    </style>
+
     <!-- Circle shape for ShapeableImageView sheikh photos -->
     <style name="CircleImageView" parent="">
         <item name="cornerFamily">rounded</item>
         <item name="cornerSize">50%</item>
+    </style>
+
+    <!-- Rounded 16dp ImageView shape -->
+    <style name="RoundedImage16" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">16dp</item>
     </style>
 </resources>

@@ -1,0 +1,409 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/travel_background"
+    android:clipToPadding="false"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp">
+
+        <!-- Header Bar -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBackTourExplore"
+            style="@style/Widget.Material3.Button.IconButton.Outlined"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:contentDescription="Back to Assignment Hub"
+            app:icon="@drawable/ic_arrow_back"
+            app:iconTint="@color/travel_on_surface"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:strokeColor="@color/travel_outline_variant" />
+
+        <TextView
+            android:id="@+id/tvWelcomeGreeting"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="16dp"
+            android:fontFamily="@font/inter_medium"
+            android:text="Soo dhawoow • Welcome"
+            android:textColor="@color/travel_primary"
+            android:textSize="12.5sp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/btnBackTourExplore"
+            app:layout_constraintTop_toTopOf="@id/btnBackTourExplore" />
+
+        <TextView
+            android:id="@+id/tvExploreTitle"
+            style="@style/TextAppearance.Somalia.HeadlineMedium"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="16dp"
+            android:text="Somalia Travel Guide"
+            android:textColor="@color/travel_on_surface"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/btnBackTourExplore"
+            app:layout_constraintTop_toBottomOf="@id/tvWelcomeGreeting" />
+
+        <!-- Search Bar Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardHomeSearchBar"
+            style="@style/Widget.Travel.Card"
+            android:layout_width="0dp"
+            android:layout_height="52dp"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardCornerRadius="16dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvExploreTitle">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:paddingHorizontal="16dp">
+
+                <ImageView
+                    android:layout_width="20dp"
+                    android:layout_height="20dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_search"
+                    app:tint="@color/travel_on_surface_variant" />
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="12dp"
+                    android:layout_weight="1"
+                    android:fontFamily="@font/inter_regular"
+                    android:text="Search beaches, Laas Geel, Berbera, cities..."
+                    android:textColor="@color/travel_on_surface_variant"
+                    android:textSize="14sp" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- Featured Destinations Carousel -->
+        <TextView
+            android:id="@+id/tvFeaturedHeader"
+            style="@style/TextAppearance.Somalia.TitleLarge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:text="Featured Destinations"
+            android:textColor="@color/travel_on_surface"
+            app:layout_constraintEnd_toStartOf="@id/btnSeeAllFeatured"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cardHomeSearchBar" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSeeAllFeatured"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="48dp"
+            android:layout_marginEnd="8dp"
+            android:text="See all"
+            android:textColor="@color/travel_primary"
+            app:layout_constraintBottom_toBottomOf="@id/tvFeaturedHeader"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tvFeaturedHeader" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvFeaturedCarousel"
+            android:layout_width="0dp"
+            android:layout_height="232dp"
+            android:layout_marginTop="10dp"
+            android:clipToPadding="false"
+            android:orientation="horizontal"
+            android:paddingStart="16dp"
+            android:paddingEnd="8dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvFeaturedHeader" />
+
+        <!-- Explore by Category -->
+        <TextView
+            android:id="@+id/tvCategoryHeader"
+            style="@style/TextAppearance.Somalia.TitleLarge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="24dp"
+            android:text="Explore by Category"
+            android:textColor="@color/travel_on_surface"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rvFeaturedCarousel" />
+
+        <HorizontalScrollView
+            android:id="@+id/hsvHomeCategories"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:clipToPadding="false"
+            android:paddingHorizontal="16dp"
+            android:scrollbars="none"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvCategoryHeader">
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupHomeCategories"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="8dp"
+                app:singleLine="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipHomeBeaches"
+                    style="@style/Widget.Travel.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Beaches" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipHomeHistory"
+                    style="@style/Widget.Travel.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Historical Places" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipHomeNature"
+                    style="@style/Widget.Travel.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Mountains &amp; Nature" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipHomeParks"
+                    style="@style/Widget.Travel.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="National Parks" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipHomeCities"
+                    style="@style/Widget.Travel.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Cities &amp; Landmarks" />
+            </com.google.android.material.chip.ChipGroup>
+        </HorizontalScrollView>
+
+        <!-- Popular Destinations -->
+        <TextView
+            android:id="@+id/tvPopularHeader"
+            style="@style/TextAppearance.Somalia.TitleLarge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="24dp"
+            android:text="Popular Destinations"
+            android:textColor="@color/travel_on_surface"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/hsvHomeCategories" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvPopularDestinations"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="10dp"
+            android:nestedScrollingEnabled="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvPopularHeader" />
+
+        <!-- Explore by Region -->
+        <TextView
+            android:id="@+id/tvRegionHeader"
+            style="@style/TextAppearance.Somalia.TitleLarge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="20dp"
+            android:text="Explore by Region"
+            android:textColor="@color/travel_on_surface"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rvPopularDestinations" />
+
+        <HorizontalScrollView
+            android:id="@+id/hsvHomeRegions"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:clipToPadding="false"
+            android:paddingHorizontal="16dp"
+            android:scrollbars="none"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvRegionHeader">
+
+            <com.google.android.material.chip.ChipGroup
+                android:id="@+id/chipGroupHomeRegions"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                app:chipSpacingHorizontal="8dp"
+                app:singleLine="true">
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipRegBanaadir"
+                    style="@style/Widget.Travel.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Banaadir" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipRegSomaliland"
+                    style="@style/Widget.Travel.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Somaliland" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipRegPuntland"
+                    style="@style/Widget.Travel.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Puntland" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipRegJubaland"
+                    style="@style/Widget.Travel.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Jubaland" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipRegLowerShabelle"
+                    style="@style/Widget.Travel.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Lower Shabelle" />
+
+                <com.google.android.material.chip.Chip
+                    android:id="@+id/chipRegSanaag"
+                    style="@style/Widget.Travel.FilterChip"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:checkable="false"
+                    android:text="Sanaag" />
+            </com.google.android.material.chip.ChipGroup>
+        </HorizontalScrollView>
+
+        <!-- Recently Added -->
+        <TextView
+            android:id="@+id/tvRecentHeader"
+            style="@style/TextAppearance.Somalia.TitleLarge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="24dp"
+            android:text="Recently Added"
+            android:textColor="@color/travel_on_surface"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/hsvHomeRegions" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvRecentDestinations"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="10dp"
+            android:nestedScrollingEnabled="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvRecentHeader" />
+
+        <!-- Travel Tips Section Card -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardTravelEssentials"
+            style="@style/Widget.Travel.Card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            android:clickable="true"
+            android:focusable="true"
+            app:cardBackgroundColor="@color/travel_secondary_container"
+            app:cardCornerRadius="22dp"
+            app:strokeColor="@color/travel_secondary"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/rvRecentDestinations">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal"
+                android:padding="18dp">
+
+                <ImageView
+                    android:layout_width="36dp"
+                    android:layout_height="36dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_shield"
+                    app:tint="@color/travel_on_secondary_container" />
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginStart="14dp"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        style="@style/TextAppearance.Somalia.TitleMedium"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="Travel Tips &amp; Preparation"
+                        android:textColor="@color/travel_on_secondary_container" />
+
+                    <TextView
+                        style="@style/TextAppearance.Somalia.BodyMedium"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Transport, local customs, seasons, clothing &amp; safety advice"
+                        android:textColor="@color/travel_on_secondary_container" />
+                </LinearLayout>
+
+                <ImageView
+                    android:layout_width="24dp"
+                    android:layout_height="24dp"
+                    android:contentDescription="@null"
+                    android:src="@drawable/ic_chevron_right"
+                    app:tint="@color/travel_on_secondary_container" />
+            </LinearLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

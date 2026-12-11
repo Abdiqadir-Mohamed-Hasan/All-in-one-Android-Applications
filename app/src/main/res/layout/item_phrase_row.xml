@@ -1,0 +1,89 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.Somalia.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="20dp"
+    app:rippleColor="@color/somalia_primary_container">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvPhraseCategory"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:background="@drawable/bg_tag_pill"
+            android:backgroundTint="@color/somalia_primary_container"
+            android:fontFamily="@font/inter_medium"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="3dp"
+            android:text="Greetings"
+            android:textColor="@color/somalia_on_primary_container"
+            android:textSize="11sp"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvPhraseSomali"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:layout_marginEnd="12dp"
+            android:fontFamily="@font/plus_jakarta_sans_bold"
+            android:text="Soo dhawoow"
+            android:textColor="@color/somalia_on_surface"
+            android:textSize="18sp"
+            app:layout_constraintEnd_toStartOf="@id/btnPhraseAudio"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvPhraseCategory" />
+
+        <TextView
+            android:id="@+id/tvPhraseEnglish"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="12dp"
+            android:fontFamily="@font/inter_medium"
+            android:text="Welcome"
+            android:textColor="@color/somalia_primary"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toStartOf="@id/btnPhraseAudio"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvPhraseSomali" />
+
+        <TextView
+            android:id="@+id/tvPhrasePhonetic"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="12dp"
+            android:fontFamily="@font/inter_regular"
+            android:text="Pronunciation: Soo dha-wow"
+            android:textColor="@color/somalia_on_surface_variant"
+            android:textSize="12.5sp"
+            app:layout_constraintEnd_toStartOf="@id/btnPhraseAudio"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvPhraseEnglish" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnPhraseAudio"
+            style="@style/Widget.Material3.Button.IconButton.Filled.Tonal"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Play audio pronunciation"
+            app:backgroundTint="@color/somalia_secondary_container"
+            app:icon="@drawable/ic_volume_up"
+            app:iconTint="@color/somalia_on_secondary_container"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

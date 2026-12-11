@@ -1,117 +1,96 @@
 <?xml version="1.0" encoding="utf-8"?>
 <com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:app="http://schemas.android.com/apk/res-auto"
-    android:id="@+id/cardAttractionItem"
+    style="@style/Widget.Somalia.Card"
     android:layout_width="match_parent"
     android:layout_height="wrap_content"
-    android:layout_marginHorizontal="16dp"
-    android:layout_marginVertical="7dp"
+    android:layout_marginBottom="12dp"
     android:clickable="true"
     android:focusable="true"
-    android:foreground="?attr/selectableItemBackground"
-    android:stateListAnimator="@animator/card_click_animator"
-    app:cardBackgroundColor="@color/card_background"
     app:cardCornerRadius="20dp"
-    app:cardElevation="2dp"
-    app:strokeColor="@color/card_stroke"
-    app:strokeWidth="1dp">
+    app:rippleColor="@color/somalia_primary_container">
 
-    <RelativeLayout
+    <androidx.constraintlayout.widget.ConstraintLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:padding="14dp">
+        android:padding="12dp">
 
-        <!-- Thumbnail Image Container with Rounded Corners -->
-        <com.google.android.material.card.MaterialCardView
-            android:id="@+id/cardThumbContainer"
-            android:layout_width="82dp"
-            android:layout_height="82dp"
-            android:layout_alignParentStart="true"
-            android:layout_centerVertical="true"
-            app:cardCornerRadius="16dp"
-            app:cardElevation="0dp"
-            app:strokeColor="@color/card_stroke"
-            app:strokeWidth="0.5dp">
+        <com.google.android.material.imageview.ShapeableImageView
+            android:id="@+id/ivAttractionThumb"
+            android:layout_width="88dp"
+            android:layout_height="88dp"
+            android:contentDescription="Destination thumbnail"
+            android:scaleType="centerCrop"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:shapeAppearanceOverlay="@style/RoundedImage16" />
 
-            <ImageView
-                android:id="@+id/ivAttractionThumb"
-                android:layout_width="match_parent"
-                android:layout_height="match_parent"
-                android:contentDescription="Attraction Thumbnail"
-                android:scaleType="centerCrop"
-                android:src="@drawable/liido_beach" />
-
-        </com.google.android.material.card.MaterialCardView>
-
-        <!-- Information Column -->
-        <LinearLayout
-            android:layout_width="match_parent"
+        <TextView
+            android:id="@+id/tvAttractionBadge"
+            android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_centerVertical="true"
-            android:layout_marginStart="14dp"
+            android:layout_marginStart="16dp"
+            android:background="@drawable/bg_tag_pill"
+            android:backgroundTint="@color/somalia_primary_container"
+            android:fontFamily="@font/inter_medium"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="3dp"
+            android:text="Beaches"
+            android:textColor="@color/somalia_on_primary_container"
+            android:textSize="11sp"
+            app:layout_constraintStart_toEndOf="@id/ivAttractionThumb"
+            app:layout_constraintTop_toTopOf="@id/ivAttractionThumb" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnAttractionBookmark"
+            style="@style/Widget.Material3.Button.IconButton"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:contentDescription="Bookmark place"
+            app:icon="@drawable/ic_bookmark_outline"
+            app:iconTint="@color/somalia_on_surface_variant"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvAttractionName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="6dp"
             android:layout_marginEnd="8dp"
-            android:layout_toStartOf="@id/imgChevronAttraction"
-            android:layout_toEndOf="@id/cardThumbContainer"
-            android:orientation="vertical">
+            android:ellipsize="end"
+            android:fontFamily="@font/plus_jakarta_sans_bold"
+            android:maxLines="1"
+            android:text="Liido Beach"
+            android:textColor="@color/somalia_on_surface"
+            android:textSize="16sp"
+            app:layout_constraintEnd_toStartOf="@id/btnAttractionBookmark"
+            app:layout_constraintStart_toEndOf="@id/ivAttractionThumb"
+            app:layout_constraintTop_toBottomOf="@id/tvAttractionBadge" />
 
-            <!-- Category Badge -->
-            <TextView
-                android:id="@+id/tvAttractionBadge"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:background="@drawable/bg_tag_pill"
-                android:paddingHorizontal="8dp"
-                android:paddingVertical="2dp"
-                android:text="Beach"
-                android:textColor="#059669"
-                android:textSize="10.5sp"
-                android:textStyle="bold" />
+        <TextView
+            android:id="@+id/tvAttractionLocation"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="8dp"
+            android:drawablePadding="4dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/inter_regular"
+            android:gravity="center_vertical"
+            android:maxLines="1"
+            android:text="Mogadishu, Banaadir"
+            android:textColor="@color/somalia_on_surface_variant"
+            android:textSize="13sp"
+            app:drawableStartCompat="@drawable/ic_location_pin"
+            app:drawableTint="@color/somalia_secondary"
+            app:layout_constraintBottom_toBottomOf="@id/ivAttractionThumb"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/ivAttractionThumb"
+            app:layout_constraintTop_toBottomOf="@id/tvAttractionName" />
 
-            <!-- Attraction Title -->
-            <TextView
-                android:id="@+id/tvAttractionName"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="4dp"
-                android:ellipsize="end"
-                android:maxLines="1"
-                android:text="Liido Beach"
-                android:textColor="@color/text_primary"
-                android:textSize="16.5sp"
-                android:textStyle="bold" />
-
-            <!-- Location with Location Pin Vector Icon -->
-            <TextView
-                android:id="@+id/tvAttractionLocation"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:layout_marginTop="3dp"
-                android:drawableStart="@drawable/ic_location_pin"
-                android:drawablePadding="4dp"
-                android:drawableTint="@color/text_secondary"
-                android:ellipsize="end"
-                android:gravity="center_vertical"
-                android:maxLines="1"
-                android:text="Mogadishu, Somalia"
-                android:textColor="@color/text_secondary"
-                android:textSize="12.5sp" />
-
-        </LinearLayout>
-
-        <!-- Chevron Right Navigation Pill -->
-        <ImageView
-            android:id="@+id/imgChevronAttraction"
-            android:layout_width="28dp"
-            android:layout_height="28dp"
-            android:layout_alignParentEnd="true"
-            android:layout_centerVertical="true"
-            android:background="@drawable/bg_status_pill_ready"
-            android:contentDescription="View Details"
-            android:padding="6dp"
-            android:src="@drawable/ic_chevron_right"
-            app:tint="@color/color_active_green" />
-
-    </RelativeLayout>
-
+    </androidx.constraintlayout.widget.ConstraintLayout>
 </com.google.android.material.card.MaterialCardView>
-

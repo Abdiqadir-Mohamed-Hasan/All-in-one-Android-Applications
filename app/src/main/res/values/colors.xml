@@ -3,30 +3,28 @@
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 
-    <!-- Theme Modern Colors -->
-    <color name="primary">#4F46E5</color> <!-- Indigo Accent -->
+    <!-- Existing Assignment Hub & Legacy Feature Colors (preserved for compatibility) -->
+    <color name="primary">#4F46E5</color>
     <color name="primary_dark">#3730A3</color>
     <color name="primary_container">#EEF2FF</color>
     <color name="on_primary_container">#312E81</color>
 
-    <color name="surface_background">#F8FAFC</color> <!-- Slate 50 background -->
+    <color name="surface_background">#F8FAFC</color>
     <color name="card_background">#FFFFFF</color>
     <color name="card_stroke">#E2E8F0</color>
 
-    <color name="text_primary">#0F172A</color> <!-- Dark Slate Text -->
+    <color name="text_primary">#0F172A</color>
     <color name="text_secondary">#64748B</color>
 
-    <!-- Active State Colors -->
-    <color name="color_active_green">#10B981</color> <!-- Emerald Green -->
+    <color name="color_active_green">#10B981</color>
     <color name="color_active_green_bg">#ECFDF5</color>
 
-    <color name="color_active_amber">#F59E0B</color> <!-- Amber Flashlight -->
+    <color name="color_active_amber">#F59E0B</color>
     <color name="color_active_amber_bg">#FEF3C7</color>
 
-    <color name="color_active_blue">#3B82F6</color> <!-- Wi-Fi / Bluetooth Blue -->
+    <color name="color_active_blue">#3B82F6</color>
     <color name="color_active_blue_bg">#EFF6FF</color>
 
-    <!-- Distinct Feature Card Icon Containers -->
     <color name="icon_bg_phone">#EEF2FF</color>
     <color name="icon_color_phone">#4F46E5</color>
 
@@ -42,18 +40,79 @@
     <color name="icon_bg_tourguide">#E0F2FE</color>
     <color name="icon_color_tourguide">#0284C7</color>
 
-    <color name="color_inactive">#94A3B8</color> <!-- Slate 400 -->
+    <color name="color_inactive">#94A3B8</color>
     <color name="color_inactive_bg">#F1F5F9</color>
 
     <color name="power_on">#10B981</color>
     <color name="power_off">#EF4444</color>
     <color name="power_off_bg">#FEF2F2</color>
 
-    <!-- Dalxiis Somalia Theme Colors -->
-    <color name="dalxiis_teal">#0E5A6D</color>
-    <color name="dalxiis_sand">#F4EFE6</color>
-    <color name="dalxiis_terracotta">#D96B43</color>
-    <color name="dalxiis_dark_slate">#1E293B</color>
+    <!-- ================================================================ -->
+    <!-- Somalia Design System (Material Design 3 - Light Mode)           -->
+    <!-- Indian Ocean Blue/Teal + Sunlit Gold + Warm Desert Sand          -->
+    <!-- ================================================================ -->
+    <color name="somalia_primary">#0077B6</color>
+    <color name="somalia_on_primary">#FFFFFF</color>
+    <color name="somalia_primary_container">#D0ECF8</color>
+    <color name="somalia_on_primary_container">#00263D</color>
+
+    <color name="somalia_secondary">#E09F3E</color>
+    <color name="somalia_on_secondary">#2B1B00</color>
+    <color name="somalia_secondary_container">#FDECCF</color>
+    <color name="somalia_on_secondary_container">#3F2900</color>
+
+    <color name="somalia_tertiary">#0096C7</color>
+    <color name="somalia_on_tertiary">#FFFFFF</color>
+    <color name="somalia_tertiary_container">#D4F1FA</color>
+    <color name="somalia_on_tertiary_container">#002A3A</color>
+
+    <color name="somalia_background">#F8F5F0</color>
+    <color name="somalia_surface">#F8F5F0</color>
+    <color name="somalia_surface_card">#FFFFFF</color>
+    <color name="somalia_surface_container_low">#F3EFE7</color>
+    <color name="somalia_surface_container">#ECE7DD</color>
+    <color name="somalia_surface_container_high">#E5DFD3</color>
+
+    <color name="somalia_on_surface">#141C21</color>
+    <color name="somalia_on_surface_variant">#4D5C66</color>
+    <color name="somalia_outline">#85929B</color>
+    <color name="somalia_outline_variant">#DDD6C9</color>
+
+    <color name="somalia_scrim_start">#00000000</color>
+    <color name="somalia_scrim_end">#B3000000</color>
+    <color name="somalia_chip_bg">#FFFFFF</color>
+    <color name="somalia_nav_bg">#FFFFFF</color>
+
+    <!-- ================================================================ -->
+    <!-- Somalia Travel Guide Palette (Light Mode)                        -->
+    <!-- Emerald Teal (#087E70) + Coastal Gold (#D6A85F) + Warm Alabaster -->
+    <!-- ================================================================ -->
+    <color name="travel_primary">#087E70</color>
+    <color name="travel_on_primary">#FFFFFF</color>
+    <color name="travel_primary_container">#D5EFEA</color>
+    <color name="travel_on_primary_container">#03332D</color>
+
+    <color name="travel_secondary">#D6A85F</color>
+    <color name="travel_on_secondary">#2B1E08</color>
+    <color name="travel_secondary_container">#FAF0DC</color>
+    <color name="travel_on_secondary_container">#3D2B0B</color>
+
+    <color name="travel_background">#F7F8F6</color>
+    <color name="travel_surface">#FFFFFF</color>
+    <color name="travel_surface_container">#EEF1EE</color>
+    <color name="travel_on_surface">#172B29</color>
+    <color name="travel_on_surface_variant">#77827E</color>
+    <color name="travel_outline_variant">#DCE3E0</color>
+    <color name="travel_text_primary">@color/travel_on_surface</color>
+    <color name="travel_text_secondary">@color/travel_on_surface_variant</color>
+    <color name="travel_outline">@color/travel_outline_variant</color>
+    <color name="travel_nav_bg">#FFFFFF</color>
+
+    <!-- Updated Dalxiis aliases mapped to Somalia Design System -->
+    <color name="dalxiis_teal">#0077B6</color>
+    <color name="dalxiis_sand">#F8F5F0</color>
+    <color name="dalxiis_terracotta">#E09F3E</color>
+    <color name="dalxiis_dark_slate">#12181B</color>
     <color name="dalxiis_card_bg">#FFFFFF</color>
-    <color name="dalxiis_light_teal">#E0F2F1</color>
+    <color name="dalxiis_light_teal">#D0ECF8</color>
 </resources>

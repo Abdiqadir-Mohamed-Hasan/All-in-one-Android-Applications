@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    style="@style/Widget.Travel.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="16dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <ImageView
+            android:id="@+id/ivCulturePhoto"
+            android:layout_width="match_parent"
+            android:layout_height="190dp"
+            android:contentDescription="Somali culture photograph"
+            android:scaleType="centerCrop" />
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/tvCultureSubtitle"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:fontFamily="@font/inter_medium"
+                android:text="TRADITION"
+                android:textAllCaps="true"
+                android:textColor="@color/travel_primary"
+                android:textSize="11sp" />
+
+            <TextView
+                android:id="@+id/tvCultureTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="4dp"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:text="Somali Culture &amp; Hospitality"
+                android:textColor="@color/travel_text_primary"
+                android:textSize="18sp" />
+
+            <TextView
+                android:id="@+id/tvCultureContent"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:fontFamily="@font/inter_regular"
+                android:lineSpacingMultiplier="1.38"
+                android:textColor="@color/travel_text_primary"
+                android:textSize="14sp" />
+
+            <TextView
+                android:id="@+id/tvCultureAttribution"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="10dp"
+                android:fontFamily="@font/inter_regular"
+                android:text="Photo: Wikimedia Commons"
+                android:textColor="@color/travel_text_secondary"
+                android:textSize="11sp" />
+        </LinearLayout>
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>

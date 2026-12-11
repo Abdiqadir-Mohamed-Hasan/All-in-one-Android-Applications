@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.Somalia.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="20dp"
+    app:rippleColor="@color/somalia_primary_container">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="12dp">
+
+        <!-- Media Slot: Verified Real Wikimedia Photo OR Clean Regional Flag Card (no AI images) -->
+        <FrameLayout
+            android:id="@+id/flRegionMedia"
+            android:layout_width="84dp"
+            android:layout_height="84dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <LinearLayout
+                android:id="@+id/layoutRegionFallback"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_tag_pill"
+                android:backgroundTint="@color/somalia_primary_container"
+                android:gravity="center"
+                android:orientation="vertical"
+                android:padding="8dp">
+
+                <ImageView
+                    android:id="@+id/ivJsonRegionFlag"
+                    android:layout_width="40dp"
+                    android:layout_height="26dp"
+                    android:contentDescription="Regional flag"
+                    android:scaleType="centerCrop" />
+
+                <TextView
+                    android:id="@+id/tvJsonRegionCode"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="4dp"
+                    android:fontFamily="@font/plus_jakarta_sans_bold"
+                    android:text="BAN"
+                    android:textColor="@color/somalia_on_primary_container"
+                    android:textSize="11sp" />
+            </LinearLayout>
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivJsonRegionThumb"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Region photograph"
+                android:scaleType="centerCrop"
+                android:visibility="gone"
+                app:shapeAppearanceOverlay="@style/RoundedImage16" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvJsonRegionZone"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:background="@drawable/bg_tag_pill"
+            android:backgroundTint="@color/somalia_primary_container"
+            android:fontFamily="@font/inter_medium"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="3dp"
+            android:text="Waqooyi"
+            android:textColor="@color/somalia_on_primary_container"
+            android:textSize="11sp"
+            app:layout_constraintStart_toEndOf="@id/flRegionMedia"
+            app:layout_constraintTop_toTopOf="@id/flRegionMedia" />
+
+        <TextView
+            android:id="@+id/tvJsonRegionDistricts"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:background="@drawable/bg_tag_pill"
+            android:backgroundTint="@color/somalia_secondary_container"
+            android:fontFamily="@font/inter_medium"
+            android:paddingHorizontal="10dp"
+            android:paddingVertical="3dp"
+            android:text="4 Degmo"
+            android:textColor="@color/somalia_on_secondary_container"
+            android:textSize="11sp"
+            app:layout_constraintStart_toEndOf="@id/tvJsonRegionZone"
+            app:layout_constraintTop_toTopOf="@id/flRegionMedia" />
+
+        <TextView
+            android:id="@+id/tvJsonRegionName"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="6dp"
+            android:layout_marginEnd="8dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/plus_jakarta_sans_bold"
+            android:maxLines="1"
+            android:text="Banaadir"
+            android:textColor="@color/somalia_on_surface"
+            android:textSize="16.5sp"
+            app:layout_constraintEnd_toStartOf="@id/ivJsonRegionChevron"
+            app:layout_constraintStart_toEndOf="@id/flRegionMedia"
+            app:layout_constraintTop_toBottomOf="@id/tvJsonRegionZone" />
+
+        <TextView
+            android:id="@+id/tvJsonRegionCapital"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="2dp"
+            android:layout_marginEnd="8dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/inter_regular"
+            android:maxLines="1"
+            android:text="Caasimadda: Muqdisho"
+            android:textColor="@color/somalia_on_surface_variant"
+            android:textSize="13sp"
+            app:layout_constraintBottom_toBottomOf="@id/flRegionMedia"
+            app:layout_constraintEnd_toStartOf="@id/ivJsonRegionChevron"
+            app:layout_constraintStart_toEndOf="@id/flRegionMedia"
+            app:layout_constraintTop_toBottomOf="@id/tvJsonRegionName" />
+
+        <ImageView
+            android:id="@+id/ivJsonRegionChevron"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_chevron_right"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/somalia_on_surface_variant" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

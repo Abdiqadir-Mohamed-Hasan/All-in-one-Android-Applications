@@ -1,0 +1,148 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/somalia_background"
+    android:fillViewport="true">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:paddingBottom="24dp">
+
+        <!-- Header -->
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnBackBaroHome"
+            style="@style/Widget.Material3.Button.IconButton.Outlined"
+            android:layout_width="48dp"
+            android:layout_height="48dp"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="16dp"
+            android:contentDescription="Back to Assignment Hub"
+            app:icon="@drawable/ic_arrow_back"
+            app:iconTint="@color/somalia_on_surface"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:strokeColor="@color/somalia_outline_variant" />
+
+        <TextView
+            android:id="@+id/tvBaroTitle"
+            style="@style/TextAppearance.Somalia.HeadlineMedium"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="16dp"
+            android:text="Baro Dalkaga"
+            android:textColor="@color/somalia_on_surface"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/btnBackBaroHome"
+            app:layout_constraintTop_toTopOf="@id/btnBackBaroHome" />
+
+        <TextView
+            android:id="@+id/tvBaroSubtitle"
+            style="@style/TextAppearance.Somalia.BodyMedium"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="12dp"
+            android:layout_marginEnd="16dp"
+            android:text="Learn about Somalia"
+            android:textColor="@color/somalia_on_surface_variant"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toEndOf="@id/btnBackBaroHome"
+            app:layout_constraintTop_toBottomOf="@id/tvBaroTitle" />
+
+        <!-- FIRST THING: Large Interactive Somalia Map showing all 18 regions clearly -->
+        <com.google.android.material.card.MaterialCardView
+            android:id="@+id/cardInteractiveMap"
+            style="@style/Widget.Somalia.Card"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="16dp"
+            app:cardCornerRadius="24dp"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvBaroSubtitle">
+
+            <androidx.constraintlayout.widget.ConstraintLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:padding="16dp">
+
+                <TextView
+                    android:id="@+id/tvMapTitle"
+                    style="@style/TextAppearance.Somalia.TitleLarge"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:text="Khariidadda Soomaaliya"
+                    android:textColor="@color/somalia_on_surface"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toTopOf="parent" />
+
+                <TextView
+                    android:id="@+id/tvMapHint"
+                    style="@style/TextAppearance.Somalia.BodyMedium"
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="2dp"
+                    android:text="Taabo gobol kasta ama fidi khariidadda si aad u aragto 18-ka gobol"
+                    android:textColor="@color/somalia_on_surface_variant"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvMapTitle" />
+
+                <com.example.all_in_onecontroller.features.barodalkaga.SomaliaInteractiveMapView
+                    android:id="@+id/ivSomaliaMapHome"
+                    android:layout_width="0dp"
+                    android:layout_height="360dp"
+                    android:layout_marginTop="12dp"
+                    android:contentDescription="Interactive map of Somalia showing all 18 regions. Tap any region to open details."
+                    android:importantForAccessibility="yes"
+                    app:layout_constraintEnd_toEndOf="parent"
+                    app:layout_constraintStart_toStartOf="parent"
+                    app:layout_constraintTop_toBottomOf="@id/tvMapHint" />
+
+            </androidx.constraintlayout.widget.ConstraintLayout>
+        </com.google.android.material.card.MaterialCardView>
+
+        <!-- BELOW THE MAP: All Regions with real photos / regional flag cards -->
+        <TextView
+            android:id="@+id/tvHomeRegionsHeader"
+            style="@style/TextAppearance.Somalia.TitleLarge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="24dp"
+            android:text="Gobollada Soomaaliya"
+            android:textColor="@color/somalia_on_surface"
+            app:layout_constraintEnd_toStartOf="@id/btnSeeAllRegionsHome"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/cardInteractiveMap" />
+
+        <com.google.android.material.button.MaterialButton
+            android:id="@+id/btnSeeAllRegionsHome"
+            style="@style/Widget.Material3.Button.TextButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            android:text="Dhammaan"
+            android:textColor="@color/somalia_primary"
+            app:layout_constraintBottom_toBottomOf="@id/tvHomeRegionsHeader"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="@id/tvHomeRegionsHeader" />
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rvHomeRegions"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginHorizontal="16dp"
+            android:layout_marginTop="12dp"
+            android:nestedScrollingEnabled="false"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toBottomOf="@id/tvHomeRegionsHeader" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</androidx.core.widget.NestedScrollView>

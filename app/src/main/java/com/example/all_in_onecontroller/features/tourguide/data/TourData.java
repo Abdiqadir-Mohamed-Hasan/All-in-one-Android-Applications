@@ -48,6 +48,15 @@ public class TourData {
                 10.4396, 45.0143
         ));
 
+        list.add(new Attraction(
+                "Eyl Historic Coast",
+                CATEGORY_BEACHES,
+                "Eyl, Nugaal",
+                "A breathtaking cliffside coastal town where the Nugaal Valley meets the Indian Ocean. Known for crystal-clear turquoise waters, ancient stone watchtowers, and peaceful fishing coves.",
+                R.drawable.hero_garowe,
+                7.9803, 49.8164
+        ));
+
         // --- Historical Sites ---
         list.add(new Attraction(
                 "Laas Geel Cave Paintings",

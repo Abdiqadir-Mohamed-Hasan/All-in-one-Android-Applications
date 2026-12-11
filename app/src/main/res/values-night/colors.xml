@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- ================================================================ -->
+    <!-- Somalia Design System (Material Design 3 - Dark Mode)            -->
+    <!-- Deep Slate (#12181B) + Luminous Ocean Blue + Warm Sunlit Gold    -->
+    <!-- ================================================================ -->
+    <color name="somalia_primary">#48B4E8</color>
+    <color name="somalia_on_primary">#00263D</color>
+    <color name="somalia_primary_container">#004B75</color>
+    <color name="somalia_on_primary_container">#D0ECF8</color>
+
+    <color name="somalia_secondary">#F0B962</color>
+    <color name="somalia_on_secondary">#3A2500</color>
+    <color name="somalia_secondary_container">#5C3E0B</color>
+    <color name="somalia_on_secondary_container">#FDECCF</color>
+
+    <color name="somalia_tertiary">#52C4E8</color>
+    <color name="somalia_on_tertiary">#002A3A</color>
+    <color name="somalia_tertiary_container">#004D66</color>
+    <color name="somalia_on_tertiary_container">#D4F1FA</color>
+
+    <color name="somalia_background">#12181B</color>
+    <color name="somalia_surface">#12181B</color>
+    <color name="somalia_surface_card">#1A2328</color>
+    <color name="somalia_surface_container_low">#172025</color>
+    <color name="somalia_surface_container">#1E292F</color>
+    <color name="somalia_surface_container_high">#26333B</color>
+
+    <color name="somalia_on_surface">#EFF4F7</color>
+    <color name="somalia_on_surface_variant">#A3B4BF</color>
+    <color name="somalia_outline">#6B7D88</color>
+    <color name="somalia_outline_variant">#2C3A42</color>
+
+    <color name="somalia_chip_bg">#1A2328</color>
+    <color name="somalia_nav_bg">#161F24</color>
+
+    <!-- Somalia Travel Guide Palette (Dark Mode) -->
+    <color name="travel_primary">#2AB5A3</color>
+    <color name="travel_on_primary">#032823</color>
+    <color name="travel_primary_container">#074B43</color>
+    <color name="travel_on_primary_container">#D5EFEA</color>
+
+    <color name="travel_secondary">#E3B870</color>
+    <color name="travel_on_secondary">#2B1E08</color>
+    <color name="travel_secondary_container">#4F3B15</color>
+    <color name="travel_on_secondary_container">#FAF0DC</color>
+
+    <color name="travel_background">#101716</color>
+    <color name="travel_surface">#172220</color>
+    <color name="travel_surface_container">#1E2C29</color>
+    <color name="travel_on_surface">#EDF3F1</color>
+    <color name="travel_on_surface_variant">#9AA8A4</color>
+    <color name="travel_outline_variant">#2A3A37</color>
+    <color name="travel_text_primary">@color/travel_on_surface</color>
+    <color name="travel_text_secondary">@color/travel_on_surface_variant</color>
+    <color name="travel_outline">@color/travel_outline_variant</color>
+    <color name="travel_nav_bg">#141E1C</color>
+</resources>

@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/somalia_primary">
+
+    <!-- Subtle Somalia Flag Badge at Top -->
+    <ImageView
+        android:id="@+id/ivBaroSplashFlag"
+        android:layout_width="48dp"
+        android:layout_height="32dp"
+        android:layout_marginTop="56dp"
+        android:contentDescription="Flag of Somalia"
+        android:src="@drawable/ic_somalia_flag"
+        app:layout_constraintBottom_toTopOf="@id/cardBaroSplashMap"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_chainStyle="packed" />
+
+    <!-- Somalia Map Hero -->
+    <com.google.android.material.card.MaterialCardView
+        android:id="@+id/cardBaroSplashMap"
+        android:layout_width="240dp"
+        android:layout_height="260dp"
+        android:layout_marginTop="20dp"
+        app:cardBackgroundColor="#24FFFFFF"
+        app:cardCornerRadius="28dp"
+        app:cardElevation="0dp"
+        app:layout_constraintBottom_toTopOf="@id/tvBaroSplashTitle"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/ivBaroSplashFlag"
+        app:strokeColor="#4DFFFFFF"
+        app:strokeWidth="1dp">
+
+        <com.example.all_in_onecontroller.features.barodalkaga.SomaliaInteractiveMapView
+            android:id="@+id/somaliaSplashMapView"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:clickable="false"
+            android:focusable="false"
+            android:padding="12dp" />
+    </com.google.android.material.card.MaterialCardView>
+
+    <TextView
+        android:id="@+id/tvBaroSplashTitle"
+        style="@style/TextAppearance.Somalia.HeadlineLarge"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="Baro Dalkaga"
+        android:textColor="@color/white"
+        app:layout_constraintBottom_toTopOf="@id/tvBaroSplashTagline"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/cardBaroSplashMap" />
+
+    <TextView
+        android:id="@+id/tvBaroSplashTagline"
+        style="@style/TextAppearance.Somalia.BodyLarge"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginHorizontal="36dp"
+        android:layout_marginTop="8dp"
+        android:layout_marginBottom="48dp"
+        android:gravity="center"
+        android:text="Learn About Somalia · 18 Regions, History &amp; Culture"
+        android:textColor="#E6FFFFFF"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@id/tvBaroSplashTitle" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>

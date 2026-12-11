@@ -1,0 +1,110 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    style="@style/Widget.Somalia.Card"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    android:clickable="true"
+    android:focusable="true"
+    app:cardCornerRadius="20dp"
+    app:rippleColor="@color/somalia_primary_container">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="14dp">
+
+        <!-- Media Slot: Real Wikimedia Photo OR Clean Typographic Number Badge (no AI images) -->
+        <FrameLayout
+            android:id="@+id/flStoryMedia"
+            android:layout_width="76dp"
+            android:layout_height="76dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent">
+
+            <TextView
+                android:id="@+id/tvStoryOrder"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="@drawable/bg_tag_pill"
+                android:backgroundTint="@color/somalia_primary_container"
+                android:fontFamily="@font/plus_jakarta_sans_bold"
+                android:gravity="center"
+                android:text="01"
+                android:textColor="@color/somalia_on_primary_container"
+                android:textSize="22sp" />
+
+            <com.google.android.material.imageview.ShapeableImageView
+                android:id="@+id/ivStoryThumb"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:contentDescription="Authentic photo"
+                android:scaleType="centerCrop"
+                android:visibility="gone"
+                app:shapeAppearanceOverlay="@style/RoundedImage16" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvStoryBadge"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginEnd="8dp"
+            android:ellipsize="end"
+            android:fontFamily="@font/inter_medium"
+            android:maxLines="1"
+            android:text="1960 – 1967"
+            android:textColor="@color/somalia_secondary"
+            android:textSize="12sp"
+            app:layout_constraintEnd_toStartOf="@id/ivStoryChevron"
+            app:layout_constraintStart_toEndOf="@id/flStoryMedia"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <TextView
+            android:id="@+id/tvStoryTitle"
+            style="@style/TextAppearance.Somalia.TitleMedium"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="8dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:text="Title"
+            android:textColor="@color/somalia_on_surface"
+            app:layout_constraintEnd_toStartOf="@id/ivStoryChevron"
+            app:layout_constraintStart_toEndOf="@id/flStoryMedia"
+            app:layout_constraintTop_toBottomOf="@id/tvStoryBadge" />
+
+        <TextView
+            android:id="@+id/tvStoryBody"
+            style="@style/TextAppearance.Somalia.BodyMedium"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="14dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="8dp"
+            android:ellipsize="end"
+            android:maxLines="2"
+            android:text="Short description..."
+            android:textColor="@color/somalia_on_surface_variant"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@id/ivStoryChevron"
+            app:layout_constraintStart_toEndOf="@id/flStoryMedia"
+            app:layout_constraintTop_toBottomOf="@id/tvStoryTitle" />
+
+        <ImageView
+            android:id="@+id/ivStoryChevron"
+            android:layout_width="22dp"
+            android:layout_height="22dp"
+            android:contentDescription="@null"
+            android:src="@drawable/ic_chevron_right"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent"
+            app:tint="@color/somalia_on_surface_variant" />
+
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

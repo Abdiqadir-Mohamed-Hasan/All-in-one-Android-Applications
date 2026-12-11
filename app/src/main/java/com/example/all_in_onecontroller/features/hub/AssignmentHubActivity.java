@@ -11,11 +11,11 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import com.example.all_in_onecontroller.R;
-import com.example.all_in_onecontroller.features.barodalkaga.BaroDalkagaActivity;
+import com.example.all_in_onecontroller.features.barodalkaga.BaroSplashActivity;
 import com.example.all_in_onecontroller.features.phonecontroller.PhoneControllerActivity;
 import com.example.all_in_onecontroller.features.projectorcontroller.ProjectorControllerActivity;
 import com.example.all_in_onecontroller.features.quran.ui.QuranHomeActivity;
-import com.example.all_in_onecontroller.features.tourguide.TourGuideHomeActivity;
+import com.example.all_in_onecontroller.features.tourguide.TourSplashActivity;
 import com.google.android.material.card.MaterialCardView;
 
 public class AssignmentHubActivity extends AppCompatActivity {
@@ -78,7 +78,7 @@ public class AssignmentHubActivity extends AppCompatActivity {
         // Baro Dalkaga
         cardBaroDalkaga.setOnClickListener(v -> {
             if (isFastDoubleClick()) return;
-            Intent intent = new Intent(AssignmentHubActivity.this, BaroDalkagaActivity.class);
+            Intent intent = new Intent(AssignmentHubActivity.this, BaroSplashActivity.class);
             startActivity(intent);
         });
 
@@ -92,7 +92,7 @@ public class AssignmentHubActivity extends AppCompatActivity {
         // Somalia Tour Guide
         cardTourGuide.setOnClickListener(v -> {
             if (isFastDoubleClick()) return;
-            Intent intent = new Intent(AssignmentHubActivity.this, TourGuideHomeActivity.class);
+            Intent intent = new Intent(AssignmentHubActivity.this, TourSplashActivity.class);
             startActivity(intent);
         });
     }
